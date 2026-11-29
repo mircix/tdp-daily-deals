@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-29T07:41:11Z",
+ "generatedAt": "2026-11-29T17:58:03Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 36,
+   "count": 32,
    "errors": []
   },
   {
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "errors": []
   }
  ],
@@ -70,7 +70,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "1996°",
+    "2219°",
     "FREE"
    ],
    "merchant": "Tesco",
@@ -80,37 +80,12 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 1995.5,
+   "heat": 2218.8,
    "rating": null,
    "published": "2026-11-24T17:33:53Z",
    "expires": null,
    "venue": "",
    "score": 93
-  },
-  {
-   "id": "olt-witness-for-the-prosecution-397188",
-   "source": "olt",
-   "title": "Witness For The Prosecution",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 64%",
-    "From £20"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
-   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
-   "price": 20.0,
-   "priceText": "from £20",
-   "discount": 64,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-09-19T23:59:00Z",
-   "venue": "London",
-   "score": 90
   },
   {
    "id": "hukd-5045684",
@@ -120,7 +95,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "391°",
+    "407°",
     "FREE"
    ],
    "merchant": "Tesco",
@@ -130,7 +105,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 390.7,
+   "heat": 406.6,
    "rating": null,
    "published": "2026-11-24T17:18:30Z",
    "expires": null,
@@ -210,31 +185,6 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Troubadour Wembley Park Theatre, London",
-   "score": 87
-  },
-  {
-   "id": "olt-oliver-111446304",
-   "source": "olt",
-   "title": "Oliver!",
-   "subtitle": "Musical, Family",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 55%",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
-   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
-   "price": 23.0,
-   "priceText": "from £23",
-   "discount": 55,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-01T23:59:00Z",
-   "venue": "London",
    "score": 87
   },
   {
@@ -386,6 +336,31 @@
    "score": 86
   },
   {
+   "id": "olt-oliver-111446304",
+   "source": "olt",
+   "title": "Oliver!",
+   "subtitle": "Musical, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 52%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
+   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 52,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-01T23:59:00Z",
+   "venue": "London",
+   "score": 86
+  },
+  {
    "id": "todaytix-48131",
    "source": "todaytix",
    "title": "Club NVRLND",
@@ -456,6 +431,31 @@
    "expires": "2027-03-12T23:59:00Z",
    "venue": "London Coliseum, London",
    "score": 85
+  },
+  {
+   "id": "olt-beetlejuice-the-musical-111465049",
+   "source": "olt",
+   "title": "Beetlejuice The Musical",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 49%",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/beetlejuice-the-musical-111465049/",
+   "image": "https://officiallondontheatre.com/app/uploads/2025/09/BJ-2026-09-bb-NewCreative-62401SGA-SOLT-1200x600-1-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 49,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-10T23:59:00Z",
+   "venue": "London",
+   "score": 84
   },
   {
    "id": "todaytix-47885",
@@ -724,31 +724,6 @@
    "published": null,
    "expires": "2027-07-17T23:59:00Z",
    "venue": "Young Vic (Main House), London",
-   "score": 82
-  },
-  {
-   "id": "olt-beetlejuice-the-musical-111465049",
-   "source": "olt",
-   "title": "Beetlejuice The Musical",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 45%",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/beetlejuice-the-musical-111465049/",
-   "image": "https://officiallondontheatre.com/app/uploads/2025/09/BJ-2026-09-bb-NewCreative-62401SGA-SOLT-1200x600-1-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 45,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-10T23:59:00Z",
-   "venue": "London",
    "score": 82
   },
   {
@@ -1459,31 +1434,6 @@
    "score": 78
   },
   {
-   "id": "olt-high-school-musical-111473306",
-   "source": "olt",
-   "title": "High School Musical",
-   "subtitle": "Family, Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 39%",
-    "From £43.40"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
-   "price": 43.4,
-   "priceText": "from £43.40",
-   "discount": 39,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-11-29T23:59:00Z",
-   "venue": "London",
-   "score": 78
-  },
-  {
    "id": "todaytix-48252",
    "source": "todaytix",
    "title": "Little Dancer: A New Musical",
@@ -1505,31 +1455,6 @@
    "published": null,
    "expires": "2027-03-27T23:59:00Z",
    "venue": "Theatre Royal Haymarket, London",
-   "score": 78
-  },
-  {
-   "id": "todaytix-47555",
-   "source": "todaytix",
-   "title": "Million Dollar Quartet",
-   "subtitle": "The Arts at Marble Arch Powered by TodayTix",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 44%",
-    "£25 Rush tickets"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/47555-million-dollar-quartet",
-   "image": "https://images.ctfassets.net/6pezt69ih962/TaKNVnyj20df4edOaFM73/0fef5f9aef76994b327d54e0afaac150/260805_MDQ_TTG_1080_x_1080.jpg?w=400&h=400&fit=fill",
-   "price": 21.0,
-   "priceText": "from £21",
-   "discount": 44,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-06T23:59:00Z",
-   "venue": "The Arts at Marble Arch Powered by TodayTix, London",
    "score": 78
   },
   {
@@ -1557,31 +1482,6 @@
    "score": 78
   },
   {
-   "id": "olt-speculations-111477147",
-   "source": "olt",
-   "title": "Speculations",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 39%",
-    "From £13.65"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
-   "price": 13.65,
-   "priceText": "from £13.65",
-   "discount": 39,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-17T23:59:00Z",
-   "venue": "London",
-   "score": 78
-  },
-  {
    "id": "todaytix-48492",
    "source": "todaytix",
    "title": "The LOve Book",
@@ -1603,31 +1503,6 @@
    "published": null,
    "expires": "2027-02-20T23:59:00Z",
    "venue": "Sadler's Wells East, London",
-   "score": 78
-  },
-  {
-   "id": "olt-the-play-that-goes-wrong-228430",
-   "source": "olt",
-   "title": "The Play That Goes Wrong",
-   "subtitle": "Comedy, Family, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 39%",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-play-that-goes-wrong-228430/",
-   "image": "https://officiallondontheatre.com/app/uploads/2014/05/PT26078_OLT_1200x600pxls-768x384.jpg",
-   "price": 23.0,
-   "priceText": "from £23",
-   "discount": 39,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-06T23:59:00Z",
-   "venue": "London",
    "score": 78
   },
   {
@@ -1776,6 +1651,31 @@
    "score": 77
   },
   {
+   "id": "olt-the-play-that-goes-wrong-228430",
+   "source": "olt",
+   "title": "The Play That Goes Wrong",
+   "subtitle": "Comedy, Family, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 38%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-play-that-goes-wrong-228430/",
+   "image": "https://officiallondontheatre.com/app/uploads/2014/05/PT26078_OLT_1200x600pxls-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 38,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-06T23:59:00Z",
+   "venue": "London",
+   "score": 77
+  },
+  {
    "id": "todaytix-313",
    "source": "todaytix",
    "title": "Wicked",
@@ -1870,30 +1770,6 @@
    "published": null,
    "expires": "2026-12-06T23:59:00Z",
    "venue": "London",
-   "score": 76
-  },
-  {
-   "id": "hukd-5040648",
-   "source": "hukd",
-   "title": "£5 Cinema Tickets - Dune Part One or Part Two - All Seats (Including iSense, Laser, VIP Beds & Recliners) 4th & 6th Dec",
-   "subtitle": "ODEON",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "276°"
-   ],
-   "merchant": "ODEON",
-   "url": "https://www.hotukdeals.com/deals/ps5-cinema-tickets-dune-part-one-two-all-seats-including-isense-laser-vip-beds-recliners-5040648",
-   "image": "https://images.hotukdeals.com/threads/raw/lsj7l/5040648_1/re/768x768/qt/60/5040648_1.jpg",
-   "price": 5,
-   "priceText": "£5",
-   "discount": null,
-   "code": "",
-   "heat": 276.1,
-   "rating": null,
-   "published": "2026-11-20T13:34:10Z",
-   "expires": "2026-12-06T23:59:00Z",
-   "venue": "",
    "score": 76
   },
   {
@@ -2062,6 +1938,31 @@
    "published": null,
    "expires": "2027-07-11T23:59:00Z",
    "venue": "Adelphi Theatre, London",
+   "score": 75
+  },
+  {
+   "id": "todaytix-47555",
+   "source": "todaytix",
+   "title": "Million Dollar Quartet",
+   "subtitle": "The Arts at Marble Arch Powered by TodayTix",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 40%",
+    "£25 Rush tickets"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/47555-million-dollar-quartet",
+   "image": "https://images.ctfassets.net/6pezt69ih962/TaKNVnyj20df4edOaFM73/0fef5f9aef76994b327d54e0afaac150/260805_MDQ_TTG_1080_x_1080.jpg?w=400&h=400&fit=fill",
+   "price": 21.0,
+   "priceText": "from £21",
+   "discount": 40,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-06T23:59:00Z",
+   "venue": "The Arts at Marble Arch Powered by TodayTix, London",
    "score": 75
   },
   {
@@ -2353,6 +2254,30 @@
    "published": null,
    "expires": "2027-04-10T23:59:00Z",
    "venue": "Charing Cross Theatre, London",
+   "score": 75
+  },
+  {
+   "id": "hukd-5040648",
+   "source": "hukd",
+   "title": "£5 Cinema Tickets - Dune Part One or Part Two - All Seats (Including iSense, Laser, VIP Beds & Recliners) 4th & 6th Dec",
+   "subtitle": "ODEON",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "276°"
+   ],
+   "merchant": "ODEON",
+   "url": "https://www.hotukdeals.com/deals/ps5-cinema-tickets-dune-part-one-two-all-seats-including-isense-laser-vip-beds-recliners-5040648",
+   "image": "https://images.hotukdeals.com/threads/raw/lsj7l/5040648_1/re/768x768/qt/60/5040648_1.jpg",
+   "price": 5,
+   "priceText": "£5",
+   "discount": null,
+   "code": "",
+   "heat": 276.1,
+   "rating": null,
+   "published": "2026-11-20T13:34:10Z",
+   "expires": "2026-12-06T23:59:00Z",
+   "venue": "",
    "score": 75
   },
   {
@@ -2797,31 +2722,6 @@
    "score": 72
   },
   {
-   "id": "olt-stranger-things-first-shadow-111441218",
-   "source": "olt",
-   "title": "Stranger Things: The First Shadow",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 29%",
-    "From £38"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/stranger-things-first-shadow-111441218/",
-   "image": "https://officiallondontheatre.com/app/uploads/2023/06/PRJONE25_Q4_021_Ticket-agent-buttons-SOLT-1200x600_AW-768x384.jpg",
-   "price": 38.0,
-   "priceText": "from £38",
-   "discount": 29,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-04T23:59:00Z",
-   "venue": "London",
-   "score": 72
-  },
-  {
    "id": "todaytix-29263",
    "source": "todaytix",
    "title": "Stranger Things: The First Shadow",
@@ -2835,8 +2735,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/29263-stranger-things-the-first-shadow",
    "image": "https://images.ctfassets.net/6pezt69ih962/5v27KBqrCj9XpNtrn7Y2k2/5dfec6890a9fd17f760dbf57f7e0cf85/PRJONE25_Q4_021_TTG_Minimum_1080x1080_AW__2_.jpg?w=400&h=400&fit=fill",
-   "price": 50.0,
-   "priceText": "from £50",
+   "price": 45.0,
+   "priceText": "from £45",
    "discount": 35,
    "code": "",
    "heat": null,
@@ -3353,31 +3253,6 @@
    "score": 67
   },
   {
-   "id": "hukd-5034880",
-   "source": "hukd",
-   "title": "£20 Amazon Voucher Included with New Odeon Limitless Memberships (£17.99 Per Month / 3 Months Minimum) - Using Code",
-   "subtitle": "ODEON",
-   "category": "cinema",
-   "kind": "voucher",
-   "badges": [
-    "183°",
-    "Code BF2026"
-   ],
-   "merchant": "ODEON",
-   "url": "https://www.hotukdeals.com/deals/ps20-amazon-voucher-included-with-new-odeon-limitless-memberships-3-months-minimum-5034880",
-   "image": "https://images.hotukdeals.com/threads/raw/kxznP/5034880_1/re/768x768/qt/60/5034880_1.jpg",
-   "price": 53.97,
-   "priceText": "£53.97",
-   "discount": null,
-   "code": "BF2026",
-   "heat": 183.1,
-   "rating": null,
-   "published": "2026-11-16T13:50:52Z",
-   "expires": "2026-11-30T23:59:00Z",
-   "venue": "",
-   "score": 67
-  },
-  {
    "id": "olt-six-vaudeville-theatre-111428236",
    "source": "olt",
    "title": "Six",
@@ -3425,6 +3300,31 @@
    "published": null,
    "expires": "2026-12-23T23:59:00Z",
    "venue": "London",
+   "score": 66
+  },
+  {
+   "id": "hukd-5034880",
+   "source": "hukd",
+   "title": "£20 Amazon Voucher Included with New Odeon Limitless Memberships (£17.99 Per Month / 3 Months Minimum) - Using Code",
+   "subtitle": "ODEON",
+   "category": "cinema",
+   "kind": "voucher",
+   "badges": [
+    "183°",
+    "Code BF2026"
+   ],
+   "merchant": "ODEON",
+   "url": "https://www.hotukdeals.com/deals/ps20-amazon-voucher-included-with-new-odeon-limitless-memberships-3-months-minimum-5034880",
+   "image": "https://images.hotukdeals.com/threads/raw/kxznP/5034880_1/re/768x768/qt/60/5034880_1.jpg",
+   "price": 53.97,
+   "priceText": "£53.97",
+   "discount": null,
+   "code": "BF2026",
+   "heat": 183.1,
+   "rating": null,
+   "published": "2026-11-16T13:50:52Z",
+   "expires": "2026-11-30T23:59:00Z",
+   "venue": "",
    "score": 66
   },
   {
@@ -3555,7 +3455,7 @@
    "category": "cinema",
    "kind": "voucher",
    "badges": [
-    "255°",
+    "257°",
     "20% off"
    ],
    "merchant": "Cineworld",
@@ -3565,7 +3465,7 @@
    "priceText": "",
    "discount": 20,
    "code": "",
-   "heat": 254.6,
+   "heat": 256.7,
    "rating": null,
    "published": "2026-11-23T12:20:44Z",
    "expires": "2026-11-30T23:59:00Z",
@@ -3604,7 +3504,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "58°"
+    "59°"
    ],
    "merchant": "Amazon",
    "url": "https://www.hotukdeals.com/deals/cineworld-physical-gift-card-15-off-5049180",
@@ -3613,7 +3513,7 @@
    "priceText": "£21.25",
    "discount": null,
    "code": "",
-   "heat": 57.7,
+   "heat": 59.5,
    "rating": null,
    "published": "2026-11-27T08:11:56Z",
    "expires": "2026-11-30T23:59:00Z",
@@ -3815,30 +3715,6 @@
    "expires": null,
    "venue": "",
    "score": 48
-  },
-  {
-   "id": "news-eight-ways-to-save-money-on-christmas-theatre-tickets-including-1-best-day-to-go",
-   "source": "news",
-   "title": "Eight ways to save money on Christmas theatre tickets - including 1 best day to go",
-   "subtitle": "Daily Express",
-   "category": "cinema",
-   "kind": "news",
-   "badges": [
-    "Daily Express"
-   ],
-   "merchant": "Daily Express",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObWVIZmcwMUFXTDZuUklMSFNERHEySWI0QWp3cEFDQ0JKbGNidFJ3MXNmc0NmTXlGWTFnV1pDaFI5NjhHVEFYdzEzZHdsWFFUdHdGN0xGcFhnZmUxc045Z1hWTk0wN2JaSF9ranBtZFdITDZpcXlvUFp6ZkJ6aHh6X1YydkdDeFY3Uks5YVhSVHduck9KTjRJZjNCaG5WN0hLUU5zVU5ubkE?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-11-15T08:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 47
   }
  ]
 }
