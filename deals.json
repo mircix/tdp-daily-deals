@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30T00:27:45Z",
+ "generatedAt": "2026-11-30T13:58:30Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 32,
+   "count": 36,
    "errors": []
   },
   {
@@ -17,7 +17,7 @@
    "url": "https://www.todaytix.com/london",
    "about": "A major official ticket seller — discounts, daily £ Rush seats, Lottery tickets and no-fee offers.",
    "ok": true,
-   "count": 93,
+   "count": 94,
    "errors": []
   },
   {
@@ -70,7 +70,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "2255°",
+    "2288°",
     "FREE"
    ],
    "merchant": "Tesco",
@@ -80,7 +80,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 2254.6,
+   "heat": 2288.3,
    "rating": null,
    "published": "2026-11-24T17:33:53Z",
    "expires": null,
@@ -185,6 +185,31 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Troubadour Wembley Park Theatre, London",
+   "score": 87
+  },
+  {
+   "id": "olt-oliver-111446304",
+   "source": "olt",
+   "title": "Oliver!",
+   "subtitle": "Musical, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 55%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
+   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 55,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-02T23:59:00Z",
+   "venue": "London",
    "score": 87
   },
   {
@@ -306,7 +331,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-05T23:59:00Z",
+   "expires": "2026-12-07T23:59:00Z",
    "venue": "London",
    "score": 86
   },
@@ -332,31 +357,6 @@
    "rating": null,
    "published": null,
    "expires": "2027-01-17T23:59:00Z",
-   "venue": "London",
-   "score": 86
-  },
-  {
-   "id": "olt-oliver-111446304",
-   "source": "olt",
-   "title": "Oliver!",
-   "subtitle": "Musical, Family",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 52%",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
-   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
-   "price": 23.0,
-   "priceText": "from £23",
-   "discount": 52,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-01T23:59:00Z",
    "venue": "London",
    "score": 86
   },
@@ -826,6 +826,31 @@
    "score": 81
   },
   {
+   "id": "olt-rent-111473523",
+   "source": "olt",
+   "title": "Rent",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 44%",
+    "From £22.51"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/rent-111473523/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/05/6a0740e541c80e555922bed5_RENT_ATG_ON-SALE-ASSETS-MAY26_1920x1080-TITLE-TREATMENT-768x432.jpg",
+   "price": 22.51,
+   "priceText": "from £22.51",
+   "discount": 44,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-11-30T23:59:00Z",
+   "venue": "London",
+   "score": 81
+  },
+  {
    "id": "todaytix-47170",
    "source": "todaytix",
    "title": "Scrooge: Cirque Extravaganza",
@@ -1228,8 +1253,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/45447-oh-mary",
    "image": "https://images.ctfassets.net/6pezt69ih962/6awwHL3N70d3fX9Q8W9a3W/63c3b3f6c31bd2521c4d7aa1977875d9/8447_127_OHM_Lolly_TTG_1080x1080_v1.jpg?w=400&h=400&fit=fill",
-   "price": 33.0,
-   "priceText": "from £33",
+   "price": 30.0,
+   "priceText": "from £30",
    "discount": 47,
    "code": "",
    "heat": null,
@@ -1431,6 +1456,31 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Sadler's Wells East, London",
+   "score": 78
+  },
+  {
+   "id": "olt-high-school-musical-111473306",
+   "source": "olt",
+   "title": "High School Musical",
+   "subtitle": "Family, Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 39%",
+    "From £31.40"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
+   "price": 31.4,
+   "priceText": "from £31.40",
+   "discount": 39,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-06T23:59:00Z",
+   "venue": "London",
    "score": 78
   },
   {
@@ -1938,6 +1988,30 @@
    "published": null,
    "expires": "2027-07-11T23:59:00Z",
    "venue": "Adelphi Theatre, London",
+   "score": 75
+  },
+  {
+   "id": "todaytix-47964",
+   "source": "todaytix",
+   "title": "Matthew Bourne’s New Adventures - Cinderella",
+   "subtitle": "Sadler's Wells",
+   "category": "theatre",
+   "kind": "rush",
+   "badges": [
+    "£25 Rush tickets"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/47964-matthew-bournes-new-adventures-cinderella",
+   "image": "https://images.ctfassets.net/6pezt69ih962/304PCr8LCtsACvBnA0cdBx/44301693485f6eff64ba16770b5a54cf/8429_40_CIND_Social_1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-17T23:59:00Z",
+   "venue": "Sadler's Wells, London",
    "score": 75
   },
   {
@@ -2526,6 +2600,31 @@
    "score": 73
   },
   {
+   "id": "olt-pride-111469360",
+   "source": "olt",
+   "title": "Pride",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £24"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/pride-111469360/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/02/PRIDE_SOLT-ASSETS_AUG26_AW_1200x600-768x384.jpg",
+   "price": 24.0,
+   "priceText": "from £24",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-showstopper-111424735",
    "source": "olt",
    "title": "Showstopper! The Improvised Musical",
@@ -2541,6 +2640,31 @@
    "image": "https://officiallondontheatre.com/app/uploads/2020/10/1200x600_osh9mo-1-1-768x384.jpg",
    "price": 18.3,
    "priceText": "from £18.30",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
+   "id": "olt-the-mousetrap-92715",
+   "source": "olt",
+   "title": "The Mousetrap",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-mousetrap-92715/",
+   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MT-SEPT26-SOLT-1200x600px-copy-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2647,6 +2771,30 @@
    "published": null,
    "expires": "2026-12-03T23:59:00Z",
    "venue": "London",
+   "score": 72
+  },
+  {
+   "id": "todaytix-47108",
+   "source": "todaytix",
+   "title": "Nine Night",
+   "subtitle": "Kiln Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 35%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/47108-nine-night",
+   "image": "https://images.ctfassets.net/6pezt69ih962/MUFgqW1QPECRBOtJlKZfN/f8ed7300aed7717f09bff22ecd556608/NineNight_Kiln_1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 15.0,
+   "priceText": "from £15",
+   "discount": 35,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-09T23:59:00Z",
+   "venue": "Kiln Theatre, London",
    "score": 72
   },
   {
@@ -2936,30 +3084,6 @@
    "published": "2026-10-28T17:17:03Z",
    "expires": null,
    "venue": "",
-   "score": 70
-  },
-  {
-   "id": "todaytix-47108",
-   "source": "todaytix",
-   "title": "Nine Night",
-   "subtitle": "Kiln Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 31%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/47108-nine-night",
-   "image": "https://images.ctfassets.net/6pezt69ih962/MUFgqW1QPECRBOtJlKZfN/f8ed7300aed7717f09bff22ecd556608/NineNight_Kiln_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 15.0,
-   "priceText": "from £15",
-   "discount": 31,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-09T23:59:00Z",
-   "venue": "Kiln Theatre, London",
    "score": 70
   },
   {
@@ -3407,7 +3531,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "228°"
+    "234°"
    ],
    "merchant": "ODEON",
    "url": "https://www.hotukdeals.com/deals/odeon-ps100-gift-card-for-ps75-5034669",
@@ -3416,7 +3540,7 @@
    "priceText": "£75",
    "discount": null,
    "code": "",
-   "heat": 228.2,
+   "heat": 233.6,
    "rating": null,
    "published": "2026-11-16T11:25:54Z",
    "expires": "2026-11-30T23:59:00Z",
