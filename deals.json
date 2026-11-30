@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-29T17:58:03Z",
+ "generatedAt": "2026-11-30T00:27:45Z",
  "sources": [
   {
    "id": "olt",
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 23,
+   "count": 22,
    "errors": []
   },
   {
@@ -70,7 +70,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "2219°",
+    "2255°",
     "FREE"
    ],
    "merchant": "Tesco",
@@ -80,7 +80,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 2218.8,
+   "heat": 2254.6,
    "rating": null,
    "published": "2026-11-24T17:33:53Z",
    "expires": null,
@@ -2279,30 +2279,6 @@
    "expires": "2026-12-06T23:59:00Z",
    "venue": "",
    "score": 75
-  },
-  {
-   "id": "hukd-5044540",
-   "source": "hukd",
-   "title": "2 Cineworld tickets + 1 Extra Free via Three+ Rewards App",
-   "subtitle": "Three",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "148°"
-   ],
-   "merchant": "Three",
-   "url": "https://www.hotukdeals.com/deals/2-cineworld-tickets-1-extra-free-5044540",
-   "image": "https://images.hotukdeals.com/threads/raw/CppJD/5044540_1/re/768x768/qt/60/5044540_1.jpg",
-   "price": 10,
-   "priceText": "£10",
-   "discount": null,
-   "code": "",
-   "heat": 148.2,
-   "rating": null,
-   "published": "2026-11-23T18:41:43Z",
-   "expires": "2026-11-29T23:59:00Z",
-   "venue": "",
-   "score": 74
   },
   {
    "id": "todaytix-48181",
