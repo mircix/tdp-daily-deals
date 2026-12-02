@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T05:53:22Z",
+ "generatedAt": "2026-12-02T03:02:27Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 37,
+   "count": 38,
    "errors": []
   },
   {
@@ -17,7 +17,7 @@
    "url": "https://www.todaytix.com/london",
    "about": "A major official ticket seller — discounts, daily £ Rush seats, Lottery tickets and no-fee offers.",
    "ok": true,
-   "count": 93,
+   "count": 94,
    "errors": []
   },
   {
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "errors": []
   },
   {
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "errors": []
   }
  ],
@@ -70,7 +70,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "2310°",
+    "2321°",
     "FREE"
    ],
    "merchant": "Tesco",
@@ -80,7 +80,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 2310.4,
+   "heat": 2321.1,
    "rating": null,
    "published": "2026-11-24T17:33:53Z",
    "expires": null,
@@ -95,7 +95,7 @@
    "category": "theatre",
    "kind": "offer",
    "badges": [
-    "Save up to 67%",
+    "Save up to 65%",
     "From £20"
    ],
    "merchant": "Official London Theatre",
@@ -103,7 +103,7 @@
    "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
    "price": 20.0,
    "priceText": "from £20",
-   "discount": 67,
+   "discount": 65,
    "code": "",
    "heat": null,
    "rating": null,
@@ -138,6 +138,31 @@
    "score": 88
   },
   {
+   "id": "olt-jack-and-the-beanstalk-111477429",
+   "source": "olt",
+   "title": "Jack And The Beanstalk",
+   "subtitle": "Christmas, Comedy, Entertainment, Pantomime",
+   "category": "comedy",
+   "kind": "offer",
+   "badges": [
+    "Save up to 56%",
+    "From £20"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/jack-and-the-beanstalk-111477429/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/09/Jack_landscape_plain1200x600-768x384.jpg",
+   "price": 20.0,
+   "priceText": "from £20",
+   "discount": 56,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-10T23:59:00Z",
+   "venue": "London",
+   "score": 88
+  },
+  {
    "id": "olt-million-dollar-quartet-111475900",
    "source": "olt",
    "title": "Million Dollar Quartet",
@@ -158,7 +183,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-04T23:59:00Z",
+   "expires": "2026-12-06T23:59:00Z",
    "venue": "London",
    "score": 88
   },
@@ -201,8 +226,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/45407-beetlejuice-the-musical",
    "image": "https://images.ctfassets.net/6pezt69ih962/7tLPMJqA9wBrcqyhLuslPX/076e861a1b2546361b5dc4963c930db8/BJ-2026-09-b_b-NewCreative-62401SGA-TTG-1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 20.0,
-   "priceText": "from £20",
+   "price": 25.0,
+   "priceText": "from £25",
    "discount": 60,
    "code": "",
    "heat": null,
@@ -210,6 +235,31 @@
    "published": null,
    "expires": "2027-01-02T23:59:00Z",
    "venue": "Prince Edward Theatre, London",
+   "score": 87
+  },
+  {
+   "id": "todaytix-45447",
+   "source": "todaytix",
+   "title": "Oh, Mary!",
+   "subtitle": "Trafalgar Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 62%",
+    "£30 Rush tickets"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/45447-oh-mary",
+   "image": "https://images.ctfassets.net/6pezt69ih962/6awwHL3N70d3fX9Q8W9a3W/63c3b3f6c31bd2521c4d7aa1977875d9/8447_127_OHM_Lolly_TTG_1080x1080_v1.jpg?w=400&h=400&fit=fill",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 62,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "Trafalgar Theatre, London",
    "score": 87
   },
   {
@@ -356,7 +406,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-07T23:59:00Z",
+   "expires": "2026-12-08T23:59:00Z",
    "venue": "London",
    "score": 86
   },
@@ -398,8 +448,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/48131-club-nvrlnd",
    "image": "https://images.ctfassets.net/6pezt69ih962/Gb9vZYR4CDPnrvLNBx9xO/164ababf239cf7fdb6f92cc58e587412/CN26_TTG_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 25.0,
-   "priceText": "from £25",
+   "price": 15.0,
+   "priceText": "from £15",
    "discount": 56,
    "code": "",
    "heat": null,
@@ -478,32 +528,8 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-07T23:59:00Z",
+   "expires": "2026-12-08T23:59:00Z",
    "venue": "London",
-   "score": 84
-  },
-  {
-   "id": "todaytix-47885",
-   "source": "todaytix",
-   "title": "Johannes Radebe: Finally Home",
-   "subtitle": "London Palladium",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 55%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/47885-johannes-radebe-finally-home",
-   "image": "https://images.ctfassets.net/6pezt69ih962/7l6uuAadRFmXQ6TsHItnRh/4923b4be183314809e42415687f5df45/ROYO_JOJO_2026018_TTG_Digital_Assets1080x1080.png?w=400&h=400&fit=fill",
-   "price": 15.0,
-   "priceText": "from £15",
-   "discount": 55,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-05-09T23:59:00Z",
-   "venue": "London Palladium, London",
    "score": 84
   },
   {
@@ -649,7 +675,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-07T23:59:00Z",
+   "expires": "2026-12-08T23:59:00Z",
    "venue": "London",
    "score": 83
   },
@@ -752,6 +778,30 @@
    "score": 82
   },
   {
+   "id": "todaytix-47885",
+   "source": "todaytix",
+   "title": "Johannes Radebe: Finally Home",
+   "subtitle": "London Palladium",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 52%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/47885-johannes-radebe-finally-home",
+   "image": "https://images.ctfassets.net/6pezt69ih962/7l6uuAadRFmXQ6TsHItnRh/4923b4be183314809e42415687f5df45/ROYO_JOJO_2026018_TTG_Digital_Assets1080x1080.png?w=400&h=400&fit=fill",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": 52,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-05-09T23:59:00Z",
+   "venue": "London Palladium, London",
+   "score": 82
+  },
+  {
    "id": "todaytix-45732",
    "source": "todaytix",
    "title": "Avenue Q",
@@ -823,6 +873,31 @@
    "published": "2026-11-10T15:59:41Z",
    "expires": "2027-07-19T22:59:00Z",
    "venue": "",
+   "score": 81
+  },
+  {
+   "id": "olt-rent-111473523",
+   "source": "olt",
+   "title": "Rent",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 44%",
+    "From £22.51"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/rent-111473523/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/05/6a0740e541c80e555922bed5_RENT_ATG_ON-SALE-ASSETS-MAY26_1920x1080-TITLE-TREATMENT-768x432.jpg",
+   "price": 22.51,
+   "priceText": "from £22.51",
+   "discount": 44,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-02T23:59:00Z",
+   "venue": "London",
    "score": 81
   },
   {
@@ -980,7 +1055,8 @@
    "category": "comedy",
    "kind": "offer",
    "badges": [
-    "Save 48%"
+    "Save 48%",
+    "£25 Rush tickets"
    ],
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/48548-jack-and-the-beanstalk-emerald-theatre",
@@ -994,6 +1070,30 @@
    "published": null,
    "expires": "2027-01-10T23:59:00Z",
    "venue": "Emerald Theatre, London",
+   "score": 80
+  },
+  {
+   "id": "hukd-5053888",
+   "source": "hukd",
+   "title": "Octopus energy rewards (Smart customers) - 2 for £8 movie tickets - Vue, Picture House or Cineworld",
+   "subtitle": "Octopus Energy",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "640°"
+   ],
+   "merchant": "Octopus Energy",
+   "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
+   "image": "https://images.hotukdeals.com/threads/raw/8y66p/5053888_1/re/768x768/qt/60/5053888_1.jpg",
+   "price": 8,
+   "priceText": "£8",
+   "discount": null,
+   "code": "",
+   "heat": 639.5,
+   "rating": null,
+   "published": "2026-12-01T17:53:02Z",
+   "expires": null,
+   "venue": "",
    "score": 80
   },
   {
@@ -1017,7 +1117,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-18T23:59:00Z",
+   "expires": "2026-12-08T23:59:00Z",
    "venue": "London",
    "score": 80
   },
@@ -1166,31 +1266,6 @@
    "score": 79
   },
   {
-   "id": "olt-jack-and-the-beanstalk-111477429",
-   "source": "olt",
-   "title": "Jack And The Beanstalk",
-   "subtitle": "Christmas, Comedy, Entertainment, Pantomime",
-   "category": "comedy",
-   "kind": "offer",
-   "badges": [
-    "Save up to 40%",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/jack-and-the-beanstalk-111477429/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/09/Jack_landscape_plain1200x600-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 40,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-18T23:59:00Z",
-   "venue": "London",
-   "score": 79
-  },
-  {
    "id": "todaytix-48119",
    "source": "todaytix",
    "title": "Miss Bennet: Christmas at Pemberley",
@@ -1212,31 +1287,6 @@
    "published": null,
    "expires": "2027-01-10T23:59:00Z",
    "venue": "Park Theatre, London",
-   "score": 79
-  },
-  {
-   "id": "todaytix-45447",
-   "source": "todaytix",
-   "title": "Oh, Mary!",
-   "subtitle": "Trafalgar Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 47%",
-    "£30 Rush tickets"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/45447-oh-mary",
-   "image": "https://images.ctfassets.net/6pezt69ih962/6awwHL3N70d3fX9Q8W9a3W/63c3b3f6c31bd2521c4d7aa1977875d9/8447_127_OHM_Lolly_TTG_1080x1080_v1.jpg?w=400&h=400&fit=fill",
-   "price": 33.0,
-   "priceText": "from £33",
-   "discount": 47,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "Trafalgar Theatre, London",
    "score": 79
   },
   {
@@ -1697,7 +1747,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-06T23:59:00Z",
+   "expires": "2026-12-05T23:59:00Z",
    "venue": "London",
    "score": 77
   },
@@ -2355,6 +2405,30 @@
    "score": 75
   },
   {
+   "id": "hukd-5044540",
+   "source": "hukd",
+   "title": "2 Cineworld tickets + 1 Extra Free via Three+ Rewards App",
+   "subtitle": "Three",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "163°"
+   ],
+   "merchant": "Three",
+   "url": "https://www.hotukdeals.com/deals/2-cineworld-tickets-1-extra-free-5044540",
+   "image": "https://images.hotukdeals.com/threads/raw/CppJD/5044540_1/re/768x768/qt/60/5044540_1.jpg",
+   "price": 10,
+   "priceText": "£10",
+   "discount": null,
+   "code": "",
+   "heat": 162.7,
+   "rating": null,
+   "published": "2026-11-23T18:41:43Z",
+   "expires": "2026-12-06T23:59:00Z",
+   "venue": "",
+   "score": 74
+  },
+  {
    "id": "todaytix-48181",
    "source": "todaytix",
    "title": "A Homo Alone 2: Yikes, We Did It Again!",
@@ -2447,7 +2521,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-07T23:59:00Z",
+   "expires": "2026-12-08T23:59:00Z",
    "venue": "London",
    "score": 74
   },
@@ -2459,7 +2533,8 @@
    "category": "theatre",
    "kind": "offer",
    "badges": [
-    "Save 36%"
+    "Save 36%",
+    "£25 Rush tickets"
    ],
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/47411-feeling-afraid-as-if-something-terrible-is-going-to-happen",
@@ -2473,31 +2548,6 @@
    "published": null,
    "expires": "2027-01-10T23:59:00Z",
    "venue": "The Other Palace - Main Theatre, London",
-   "score": 73
-  },
-  {
-   "id": "olt-jesus-christ-superstar-111470377",
-   "source": "olt",
-   "title": "Jesus Christ Superstar",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Special offer",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/jesus-christ-superstar-111470377/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/03/8490_82_JCS_OLT_1200x600-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
    "score": 73
   },
   {
@@ -2566,6 +2616,31 @@
    "image": "https://officiallondontheatre.com/app/uploads/2025/10/Oh-Mary-Lolly-1200x600-1-768x384.jpg",
    "price": 29.5,
    "priceText": "from £29.50",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
+   "id": "olt-one-day-the-musical-111474125",
+   "source": "olt",
+   "title": "One Day – The Musical",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £33"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/one-day-the-musical-111474125/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/06/One-Day-v2-1200-x-600-768x384.jpg",
+   "price": 33.0,
+   "priceText": "from £33",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2719,32 +2794,8 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-07T23:59:00Z",
+   "expires": "2026-12-08T23:59:00Z",
    "venue": "London",
-   "score": 72
-  },
-  {
-   "id": "hukd-5013201",
-   "source": "hukd",
-   "title": "Odeon Kids Screenings (£0.90 When You Book Online and in Cinema as a Extras Plus Member)",
-   "subtitle": "ODEON",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "335°"
-   ],
-   "merchant": "ODEON",
-   "url": "https://www.hotukdeals.com/deals/odeon-kids-screenings-ps090-when-you-book-online-and-in-cinema-as-a-extras-plus-member-5013201",
-   "image": "https://images.hotukdeals.com/threads/raw/ZSdou/5013201_1/re/768x768/qt/60/5013201_1.jpg",
-   "price": 1,
-   "priceText": "£1",
-   "discount": null,
-   "code": "",
-   "heat": 334.6,
-   "rating": null,
-   "published": "2026-10-25T06:40:38Z",
-   "expires": null,
-   "venue": "",
    "score": 72
   },
   {
@@ -2894,6 +2945,30 @@
    "score": 71
   },
   {
+   "id": "hukd-5013201",
+   "source": "hukd",
+   "title": "Odeon Kids Screenings (£0.90 When You Book Online and in Cinema as a Extras Plus Member)",
+   "subtitle": "ODEON",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "335°"
+   ],
+   "merchant": "ODEON",
+   "url": "https://www.hotukdeals.com/deals/odeon-kids-screenings-ps090-when-you-book-online-and-in-cinema-as-a-extras-plus-member-5013201",
+   "image": "https://images.hotukdeals.com/threads/raw/ZSdou/5013201_1/re/768x768/qt/60/5013201_1.jpg",
+   "price": 1,
+   "priceText": "£1",
+   "discount": null,
+   "code": "",
+   "heat": 334.6,
+   "rating": null,
+   "published": "2026-10-25T06:40:38Z",
+   "expires": null,
+   "venue": "",
+   "score": 71
+  },
+  {
    "id": "todaytix-47613",
    "source": "todaytix",
    "title": "Sherlock Holmes and the 12 Days of Christmas",
@@ -2954,8 +3029,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/26625-the-snowman",
    "image": "https://images.ctfassets.net/6pezt69ih962/4Ju0gx4ryQVDEKruBSqgBk/7fdea6f2e580bbd0b512518ae96345fd/snowman-1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 25.0,
-   "priceText": "from £25",
+   "price": 21.0,
+   "priceText": "from £21",
    "discount": 31,
    "code": "",
    "heat": null,
@@ -2963,30 +3038,6 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Peacock Theatre, London",
-   "score": 71
-  },
-  {
-   "id": "todaytix-47385",
-   "source": "todaytix",
-   "title": "The Traitors: Live Experience",
-   "subtitle": "The Traitors Live Experience",
-   "category": "comedy",
-   "kind": "offer",
-   "badges": [
-    "Save 32%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/47385-the-traitors-live-experience",
-   "image": "https://images.ctfassets.net/6pezt69ih962/7phFHGY74ItWoTrCIq44IL/9b44188320ee46af46a8f422faef8771/TTLE_1080x1080_TTix-39-.jpg?w=400&h=400&fit=fill",
-   "price": 30.0,
-   "priceText": "from £30",
-   "discount": 32,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "The Traitors Live Experience, London",
    "score": 71
   },
   {
@@ -3402,30 +3453,6 @@
    "score": 64
   },
   {
-   "id": "todaytix-24429",
-   "source": "todaytix",
-   "title": "Faulty Towers The Dining Experience",
-   "subtitle": "President Hotel",
-   "category": "comedy",
-   "kind": "offer",
-   "badges": [
-    "Save 20%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/24429-faulty-towers-the-dining-experience-from-2022",
-   "image": "https://images.ctfassets.net/6pezt69ih962/5xI5NeK4i7t2K9z3LgxoPK/bd34625a25bdabe505e7c434e6ee90b5/FT_LONDON_TTG_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 55.0,
-   "priceText": "from £55",
-   "discount": 20,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "President Hotel, London",
-   "score": 64
-  },
-  {
    "id": "hukd-5024934",
    "source": "hukd",
    "title": "Gulliver's Theme Park 2027 Family Gift Ticket for Matlock Bath - 2, 3 or 4 people from £22 (MK / Rother Valley / Warrington from £27)",
@@ -3474,6 +3501,54 @@
    "score": 63
   },
   {
+   "id": "todaytix-47385",
+   "source": "todaytix",
+   "title": "The Traitors: Live Experience",
+   "subtitle": "The Traitors Live Experience",
+   "category": "comedy",
+   "kind": "offer",
+   "badges": [
+    "Save 17%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/47385-the-traitors-live-experience",
+   "image": "https://images.ctfassets.net/6pezt69ih962/7phFHGY74ItWoTrCIq44IL/9b44188320ee46af46a8f422faef8771/TTLE_1080x1080_TTix-39-.jpg?w=400&h=400&fit=fill",
+   "price": 30.0,
+   "priceText": "from £30",
+   "discount": 17,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "The Traitors Live Experience, London",
+   "score": 62
+  },
+  {
+   "id": "todaytix-24429",
+   "source": "todaytix",
+   "title": "Faulty Towers The Dining Experience",
+   "subtitle": "President Hotel",
+   "category": "comedy",
+   "kind": "offer",
+   "badges": [
+    "Save 15%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/24429-faulty-towers-the-dining-experience-from-2022",
+   "image": "https://images.ctfassets.net/6pezt69ih962/5xI5NeK4i7t2K9z3LgxoPK/bd34625a25bdabe505e7c434e6ee90b5/FT_LONDON_TTG_1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 63.0,
+   "priceText": "from £63",
+   "discount": 15,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "President Hotel, London",
+   "score": 61
+  },
+  {
    "id": "hukd-4989981",
    "source": "hukd",
    "title": "Up to 40% Off The Cinema Society Cinema Tickets Using Code via Lidl Plus App (Partners Section) - Selected Accounts",
@@ -3520,6 +3595,30 @@
    "published": "2026-11-16T11:01:45Z",
    "expires": "2027-01-14T23:59:00Z",
    "venue": "",
+   "score": 60
+  },
+  {
+   "id": "todaytix-48607",
+   "source": "todaytix",
+   "title": "Henry V",
+   "subtitle": "Old Vic",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 14%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/48607-henry-v-old-vic",
+   "image": "https://images.ctfassets.net/6pezt69ih962/2CtVXWQfwoX6bkr6N49HPI/8fc38d8f0c9709be377e1a69add915c4/TicketAgents_Henry_v2_TodayTix_1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 18.0,
+   "priceText": "from £18",
+   "discount": 14,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-03-27T23:59:00Z",
+   "venue": "Old Vic, London",
    "score": 60
   },
   {
@@ -3572,30 +3671,6 @@
    "score": 59
   },
   {
-   "id": "hukd-5052807",
-   "source": "hukd",
-   "title": "THE ARC A•LIST ALL-ACCESS unlimited @ Arc Cinema",
-   "subtitle": "",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "27°"
-   ],
-   "merchant": "",
-   "url": "https://www.hotukdeals.com/deals/the-arc-alist-all-access-unlimited-5052807",
-   "image": "https://images.hotukdeals.com/threads/raw/xjP3j/5052807_1/re/768x768/qt/60/5052807_1.jpg",
-   "price": 16.99,
-   "priceText": "£16.99",
-   "discount": null,
-   "code": "",
-   "heat": 27.4,
-   "rating": null,
-   "published": "2026-11-30T17:40:40Z",
-   "expires": null,
-   "venue": "",
-   "score": 59
-  },
-  {
    "id": "hukd-4973296",
    "source": "hukd",
    "title": "Wicked theatre tickets - weekdays Sep / Oct / Nov / Dec 2026 - Apollo Victoria Theatre London (discount at checkout)",
@@ -3621,17 +3696,17 @@
    "score": 56
   },
   {
-   "id": "news-how-to-get-kanye-west-tickets-in-abu-dhabi-eight-tips-before-friday-s-presale",
+   "id": "news-national-lottery-s-big-night-of-musicals-is-coming-back-to-manchester-how-to-get",
    "source": "news",
-   "title": "How to get Kanye West tickets in Abu Dhabi: Eight tips before Friday's presale",
-   "subtitle": "The National",
-   "category": "music",
+   "title": "National Lottery's Big Night of Musicals is coming back to Manchester - how to get free tickets",
+   "subtitle": "Manchester Evening News",
+   "category": "theatre",
    "kind": "news",
    "badges": [
-    "The National"
+    "Manchester Evening News"
    ],
-   "merchant": "The National",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSG9TRGQ0WWR0NXMyZzJxbkFfR1NhZDlQd0x0QldrSDRWZzFVbDQ3eHVXZkxlSF8wLVlvQ1l4NWcwY25Bc0RmZHg2dEZPa1FxbVZoRmpLVUxCTTZpMjl6d2lEbkR1SVFwSDF1R0dsUTdCVk1tRjZjdUFDOE5YZG5tNlJYQ3M4c3dnRTktNm9OOHhpUW1KU0JZRHpzRmEzR2pFbWxwRnNTeWxyQ0ZKVVhGSk5ENUcwSU5PTW5ySG9SWGNlaDd1T09uQlJKcDBOeWJHX3Z3VFczYk8zVENmQWc?oc=5",
+   "merchant": "Manchester Evening News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR051TEFlZ1pJMDlJRXJkdlRaVFRXLTU0M0hZdG5Xb2pVclZDY011eUZIcWpnNkZSNGdSMWp0bHlvcTZ4eDR4bmdWVGdDckxDbDZNdXotakxsMWJJMko5SzBpZXAyMDItcEppMFV1UXR2aDZXSWxBbnZGMjNPN3ZEOXZBaXkzRkhFc1o1Vjg1MmR4blhNTE5FWFVqS3pjWmUtNTdsUmxLVmxkNEd1Qkg4U9IBsAFBVV95cUxNR051TEFlZ1pJMDlJRXJkdlRaVFRXLTU0M0hZdG5Xb2pVclZDY011eUZIcWpnNkZSNGdSMWp0bHlvcTZ4eDR4bmdWVGdDckxDbDZNdXotakxsMWJJMko5SzBpZXAyMDItcEppMFV1UXR2aDZXSWxBbnZGMjNPN3ZEOXZBaXkzRkhFc1o1Vjg1MmR4blhNTE5FWFVqS3pjWmUtNTdsUmxLVmxkNEd1Qkg4Uw?oc=5",
    "image": "",
    "price": null,
    "priceText": "",
@@ -3639,10 +3714,34 @@
    "code": "",
    "heat": null,
    "rating": null,
-   "published": "2026-11-26T03:15:05Z",
+   "published": "2026-12-01T09:13:00Z",
    "expires": null,
    "venue": "",
-   "score": 48
+   "score": 49
+  },
+  {
+   "id": "news-national-lottery-s-big-night-of-musicals-returns-to-manchester-in-2027",
+   "source": "news",
+   "title": "National Lottery’s Big Night of Musicals returns to Manchester in 2027",
+   "subtitle": "Theatre Weekly",
+   "category": "theatre",
+   "kind": "news",
+   "badges": [
+    "Theatre Weekly"
+   ],
+   "merchant": "Theatre Weekly",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3pGTHUyS3dKdmhpN2V6LV84VnFNWXdqRXVTbWxEU0MxYWQ1UkkzNmVDOEQ1RlV3bGcxSFl1cXdGTE9mdW1peGZKOE9GNTlvXzVCNV9mOHQ0eS14a2MtNzFxaDl5LUhSWnVZTW5Kc0xfcFJIeVpwNmYtZGZfU1JPdFE1RVhodEFhLUtaaURna2JOY0FnR3ZZcDM4dm8?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-01T13:42:22Z",
+   "expires": null,
+   "venue": "",
+   "score": 49
   },
   {
    "id": "news-phoebe-bridgers-edinburgh-summer-sessions-presale-how-to-bag-tickets-for-star-s-",
