@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-04T04:32:57Z",
+ "generatedAt": "2026-12-04T15:03:11Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 34,
+   "count": 39,
    "errors": []
   },
   {
@@ -17,7 +17,7 @@
    "url": "https://www.todaytix.com/london",
    "about": "A major official ticket seller — discounts, daily £ Rush seats, Lottery tickets and no-fee offers.",
    "ok": true,
-   "count": 49,
+   "count": 50,
    "errors": []
   },
   {
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "errors": []
   },
   {
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "errors": []
   }
  ],
@@ -239,31 +239,6 @@
    "score": 87
   },
   {
-   "id": "olt-oliver-111446304",
-   "source": "olt",
-   "title": "Oliver!",
-   "subtitle": "Musical, Family",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 55%",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
-   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
-   "price": 23.0,
-   "priceText": "from £23",
-   "discount": 55,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-09T23:59:00Z",
-   "venue": "London",
-   "score": 87
-  },
-  {
    "id": "olt-the-smartest-giant-in-town-111473985",
    "source": "olt",
    "title": "The Smartest Giant In Town",
@@ -334,7 +309,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-10T23:59:00Z",
+   "expires": "2026-12-12T23:59:00Z",
    "venue": "London",
    "score": 86
   },
@@ -364,6 +339,56 @@
    "score": 86
   },
   {
+   "id": "olt-oliver-111446304",
+   "source": "olt",
+   "title": "Oliver!",
+   "subtitle": "Musical, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 52%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
+   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 52,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-09T23:59:00Z",
+   "venue": "London",
+   "score": 86
+  },
+  {
+   "id": "olt-the-hunger-games-on-stage-111466358",
+   "source": "olt",
+   "title": "The Hunger Games: On Stage",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 51%",
+    "From £25"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-hunger-games-on-stage-111466358/",
+   "image": "https://officiallondontheatre.com/app/uploads/2025/11/THG_OLT-DIGI-ASSETS_NOV25_1200x600-1-768x384.jpg",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": 51,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-10T23:59:00Z",
+   "venue": "London",
+   "score": 85
+  },
+  {
    "id": "olt-beetlejuice-the-musical-111465049",
    "source": "olt",
    "title": "Beetlejuice The Musical",
@@ -384,32 +409,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-10T23:59:00Z",
-   "venue": "London",
-   "score": 84
-  },
-  {
-   "id": "olt-les-miserables-76782",
-   "source": "olt",
-   "title": "Les Misérables",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 50%",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/les-miserables-76782/",
-   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MIS_Updated-Ticket-Agent_1200x600_1_AW-2-1-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 50,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-10T23:59:00Z",
+   "expires": "2026-12-11T23:59:00Z",
    "venue": "London",
    "score": 84
   },
@@ -561,6 +561,31 @@
    "score": 83
   },
   {
+   "id": "olt-les-miserables-76782",
+   "source": "olt",
+   "title": "Les Misérables",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 47%",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/les-miserables-76782/",
+   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MIS_Updated-Ticket-Agent_1200x600_1_AW-2-1-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 47,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-10T23:59:00Z",
+   "venue": "London",
+   "score": 83
+  },
+  {
    "id": "hukd-5053888",
    "source": "hukd",
    "title": "Octopus energy rewards (Smart customers) - 2 for £8 movie tickets - Vue, Picture House or Cineworld",
@@ -568,7 +593,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2316°"
+    "2388°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -577,36 +602,11 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2315.8,
+   "heat": 2387.7,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
    "venue": "",
-   "score": 83
-  },
-  {
-   "id": "olt-the-hunger-games-on-stage-111466358",
-   "source": "olt",
-   "title": "The Hunger Games: On Stage",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 47%",
-    "From £25"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-hunger-games-on-stage-111466358/",
-   "image": "https://officiallondontheatre.com/app/uploads/2025/11/THG_OLT-DIGI-ASSETS_NOV25_1200x600-1-768x384.jpg",
-   "price": 25.0,
-   "priceText": "from £25",
-   "discount": 47,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-04T23:59:00Z",
-   "venue": "London",
    "score": 83
   },
   {
@@ -804,7 +804,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-10T23:59:00Z",
+   "expires": "2026-12-11T23:59:00Z",
    "venue": "London",
    "score": 80
   },
@@ -1027,6 +1027,31 @@
    "rating": null,
    "published": null,
    "expires": "2026-12-18T23:59:00Z",
+   "venue": "London",
+   "score": 77
+  },
+  {
+   "id": "olt-rent-111473523",
+   "source": "olt",
+   "title": "Rent",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 38%",
+    "From £22.51"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/rent-111473523/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/05/6a0740e541c80e555922bed5_RENT_ATG_ON-SALE-ASSETS-MAY26_1920x1080-TITLE-TREATMENT-768x432.jpg",
+   "price": 22.51,
+   "priceText": "from £22.51",
+   "discount": 38,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-04T23:59:00Z",
    "venue": "London",
    "score": 77
   },
@@ -1734,6 +1759,30 @@
    "score": 75
   },
   {
+   "id": "todaytix-47801",
+   "source": "todaytix",
+   "title": "The Choir of Man",
+   "subtitle": "The Arts at Marble Arch Powered by TodayTix",
+   "category": "theatre",
+   "kind": "rush",
+   "badges": [
+    "£25 Rush tickets"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/47801-the-choir-of-man",
+   "image": "https://images.ctfassets.net/6pezt69ih962/1EdA1OUE7wf1OIYBQJARPR/1c81af3659da06830bd9a5030d4314a4/8797_02_COM_1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "The Arts at Marble Arch Powered by TodayTix, London",
+   "score": 75
+  },
+  {
    "id": "todaytix-43642",
    "source": "todaytix",
    "title": "The Magicians Table",
@@ -1789,7 +1838,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "281°"
+    "284°"
    ],
    "merchant": "ODEON",
    "url": "https://www.hotukdeals.com/deals/ps5-cinema-tickets-dune-part-one-two-all-seats-including-isense-laser-vip-beds-recliners-5040648",
@@ -1798,7 +1847,7 @@
    "priceText": "£5",
    "discount": null,
    "code": "",
-   "heat": 281.1,
+   "heat": 284.3,
    "rating": null,
    "published": "2026-11-20T13:34:10Z",
    "expires": "2026-12-06T23:59:00Z",
@@ -1905,6 +1954,31 @@
    "score": 73
   },
   {
+   "id": "olt-jesus-christ-superstar-111470377",
+   "source": "olt",
+   "title": "Jesus Christ Superstar",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/jesus-christ-superstar-111470377/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/03/8490_82_JCS_OLT_1200x600-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-mamma-mia-148257",
    "source": "olt",
    "title": "Mamma Mia!",
@@ -1970,6 +2044,56 @@
    "image": "https://officiallondontheatre.com/app/uploads/2025/10/Oh-Mary-Lolly-1200x600-1-768x384.jpg",
    "price": 32.27,
    "priceText": "from £32.27",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
+   "id": "olt-one-day-the-musical-111474125",
+   "source": "olt",
+   "title": "One Day – The Musical",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £33"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/one-day-the-musical-111474125/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/06/One-Day-v2-1200-x-600-768x384.jpg",
+   "price": 33.0,
+   "priceText": "from £33",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
+   "id": "olt-pride-111469360",
+   "source": "olt",
+   "title": "Pride",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £24"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/pride-111469360/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/02/PRIDE26_Q4_040_Post-Opening-Ticket-Agent-Buttons_SOLT_1200x600-768x384.jpg",
+   "price": 24.0,
+   "priceText": "from £24",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2226,6 +2350,31 @@
    "score": 69
   },
   {
+   "id": "hukd-5055935",
+   "source": "hukd",
+   "title": "25% off Cineworld Unlimited 12 month membership w/ code (new members)",
+   "subtitle": "Cineworld",
+   "category": "cinema",
+   "kind": "voucher",
+   "badges": [
+    "372°",
+    "25% off"
+   ],
+   "merchant": "Cineworld",
+   "url": "https://www.hotukdeals.com/vouchers/25-off-cineworld-unlimited-12-month-membership-w-code-new-members-5055935",
+   "image": "https://images.hotukdeals.com/threads/raw/ai8ea/5055935_1/re/768x768/qt/60/5055935_1.jpg",
+   "price": null,
+   "priceText": "",
+   "discount": 25,
+   "code": "",
+   "heat": 372.4,
+   "rating": null,
+   "published": "2026-12-04T05:19:21Z",
+   "expires": "2026-12-25T23:59:00Z",
+   "venue": "",
+   "score": 68
+  },
+  {
    "id": "olt-black-colour-voice-111447857",
    "source": "olt",
    "title": "Black Is The Color Of My Voice",
@@ -2322,6 +2471,31 @@
    "published": null,
    "expires": null,
    "venue": "Cambridge Theatre, London",
+   "score": 65
+  },
+  {
+   "id": "olt-six-vaudeville-theatre-111428236",
+   "source": "olt",
+   "title": "Six",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 16%",
+    "From £37.50"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/six-vaudeville-theatre-111428236/",
+   "image": "https://officiallondontheatre.com/app/uploads/2021/07/SIX26045_SOLT_1200x600pxls-768x384.jpg",
+   "price": 37.5,
+   "priceText": "from £37.50",
+   "discount": 16,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-06T23:59:00Z",
+   "venue": "London",
    "score": 65
   },
   {
@@ -2520,6 +2694,30 @@
    "score": 55
   },
   {
+   "id": "news-best-sky-stream-offers-for-december-2026-deals-and-tv-bundles-for-new-and-existi",
+   "source": "news",
+   "title": "Best Sky Stream offers for December 2026: Deals and TV bundles for new and existing Sky customers",
+   "subtitle": "Radio Times",
+   "category": "cinema",
+   "kind": "news",
+   "badges": [
+    "Radio Times"
+   ],
+   "merchant": "Radio Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGRJOC0xamhsU0tNUDhpYzJIMzIwaDlYWW5UdFVWRXdEQ2wyM1lFQjVsc3RIbWVETTBKb1FlRzdXdFE1WGZsNjg4eWd0LXRhN1R0X0FsQVd0MkczTHNQYVNIZnhKcDdSNU1tTGQ5bFZHVFp5THd5dU5iblZoZnY2U2R0ZmQ?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-02T17:24:39Z",
+   "expires": null,
+   "venue": "",
+   "score": 49
+  },
+  {
    "id": "news-how-to-get-cheap-thorpe-park-tickets-for-2027",
    "source": "news",
    "title": "How to get cheap Thorpe Park tickets for 2027",
@@ -2592,17 +2790,17 @@
    "score": 48
   },
   {
-   "id": "news-phoebe-bridgers-edinburgh-summer-sessions-presale-how-to-bag-tickets-for-star-s-",
+   "id": "news-national-lottery-s-big-night-of-musicals-returns-to-manchester-in-2027",
    "source": "news",
-   "title": "Phoebe Bridgers Edinburgh Summer Sessions Presale: How to bag tickets for star’s Royal Highland Showground gig",
-   "subtitle": "The Scotsman",
-   "category": "music",
+   "title": "National Lottery’s Big Night of Musicals returns to Manchester in 2027",
+   "subtitle": "Theatre Weekly",
+   "category": "theatre",
    "kind": "news",
    "badges": [
-    "The Scotsman"
+    "Theatre Weekly"
    ],
-   "merchant": "The Scotsman",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaWQwQlNHQU5JbEIzUXdSb1FjWkRINkxzS2hIcjU4TFlrbEV0VjQ1ZXpKZVVhSlMwd2dDRnJGaWlzUi1LTGJBYjMwN1BiRVg0cEpwR1NxSjBLbzZhSDFMY0x6NjZKNnNWa19kN1lrTHJXUW9Yb3ByblJ4eHVRSkVDclZQQWRPYmRZZHU0THRUMjRubHREcVZIdkwta3ktR1huZFYtTzNvU3Nlb1poeUVyRXZIZHJQajkzdFFocWhiQ1dIcEdhckZuRUpGaw?oc=5",
+   "merchant": "Theatre Weekly",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3pGTHUyS3dKdmhpN2V6LV84VnFNWXdqRXVTbWxEU0MxYWQ1UkkzNmVDOEQ1RlV3bGcxSFl1cXdGTE9mdW1peGZKOE9GNTlvXzVCNV9mOHQ0eS14a2MtNzFxaDl5LUhSWnVZTW5Kc0xfcFJIeVpwNmYtZGZfU1JPdFE1RVhodEFhLUtaaURna2JOY0FnR3ZZcDM4dm8?oc=5",
    "image": "",
    "price": null,
    "priceText": "",
@@ -2610,7 +2808,7 @@
    "code": "",
    "heat": null,
    "rating": null,
-   "published": "2026-11-26T11:08:00Z",
+   "published": "2026-12-01T13:42:22Z",
    "expires": null,
    "venue": "",
    "score": 48
@@ -2640,17 +2838,17 @@
    "score": 48
   },
   {
-   "id": "news-how-to-get-foo-fighters-tickets-for-2027-uk-headline-shows-as-general-sale-goes-",
+   "id": "news-phoebe-bridgers-edinburgh-summer-sessions-presale-how-to-bag-tickets-for-star-s-",
    "source": "news",
-   "title": "How to get Foo Fighters tickets for 2027 UK headline shows as general sale goes live",
-   "subtitle": "Radio Times",
+   "title": "Phoebe Bridgers Edinburgh Summer Sessions Presale: How to bag tickets for star’s Royal Highland Showground gig",
+   "subtitle": "The Scotsman",
    "category": "music",
    "kind": "news",
    "badges": [
-    "Radio Times"
+    "The Scotsman"
    ],
-   "merchant": "Radio Times",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xb05JcXZDazRyVGxhRnFEYWxkOEpoMnQzMXN2WlJzTG1PWm5HLVJxUVpPd3JwdF91LS1vSG1rM1BSY3ZNb3cyd1VpRzhhOGE3VmE0dFlTNENsYzg5YUdhcS1CMGhpUHVxZUIwNHhyUzVSOFNy?oc=5",
+   "merchant": "The Scotsman",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaWQwQlNHQU5JbEIzUXdSb1FjWkRINkxzS2hIcjU4TFlrbEV0VjQ1ZXpKZVVhSlMwd2dDRnJGaWlzUi1LTGJBYjMwN1BiRVg0cEpwR1NxSjBLbzZhSDFMY0x6NjZKNnNWa19kN1lrTHJXUW9Yb3ByblJ4eHVRSkVDclZQQWRPYmRZZHU0THRUMjRubHREcVZIdkwta3ktR1huZFYtTzNvU3Nlb1poeUVyRXZIZHJQajkzdFFocWhiQ1dIcEdhckZuRUpGaw?oc=5",
    "image": "",
    "price": null,
    "priceText": "",
@@ -2658,7 +2856,7 @@
    "code": "",
    "heat": null,
    "rating": null,
-   "published": "2026-11-20T08:00:00Z",
+   "published": "2026-11-26T11:08:00Z",
    "expires": null,
    "venue": "",
    "score": 47
