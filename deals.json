@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-04T22:36:43Z",
+ "generatedAt": "2026-12-05T08:01:32Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 32,
+   "count": 35,
    "errors": []
   },
   {
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "errors": []
   },
   {
@@ -34,9 +34,11 @@
    "name": "News",
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
-   "ok": true,
-   "count": 7,
-   "errors": []
+   "ok": false,
+   "count": 0,
+   "errors": [
+    "headlines: HTTP Error 429: Too Many Requests"
+   ]
   }
  ],
  "categories": [
@@ -88,6 +90,56 @@
    "score": 92
   },
   {
+   "id": "hukd-5055749",
+   "source": "hukd",
+   "title": "Free tickets - Science Museum 20/01/27 —Celebrate 50 years of Star Wars with iconic Lates event to start - Full event 20th Jan to 31st Aug",
+   "subtitle": "Science Museum",
+   "category": "comedy",
+   "kind": "free",
+   "badges": [
+    "987°",
+    "FREE"
+   ],
+   "merchant": "Science Museum",
+   "url": "https://www.hotukdeals.com/deals/science-museum-200127-free-ticket-all-star-wars-fans-join-to-celebrate-50-years-of-star-wars-with-an-iconic-lates-to-launch-season-5055749",
+   "image": "https://images.hotukdeals.com/threads/raw/AxAuw/5055749_1/re/768x768/qt/60/5055749_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
+   "code": "",
+   "heat": 987.1,
+   "rating": null,
+   "published": "2026-12-03T19:49:56Z",
+   "expires": null,
+   "venue": "",
+   "score": 92
+  },
+  {
+   "id": "olt-witness-for-the-prosecution-397188",
+   "source": "olt",
+   "title": "Witness For The Prosecution",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 65%",
+    "From £20"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
+   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
+   "price": 20.0,
+   "priceText": "from £20",
+   "discount": 65,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-09-19T23:59:00Z",
+   "venue": "London",
+   "score": 90
+  },
+  {
    "id": "olt-jack-and-the-beanstalk-111477429",
    "source": "olt",
    "title": "Jack And The Beanstalk",
@@ -134,6 +186,31 @@
    "rating": null,
    "published": null,
    "expires": "2026-12-06T23:59:00Z",
+   "venue": "London",
+   "score": 88
+  },
+  {
+   "id": "olt-sinatra-the-musical-111469026",
+   "source": "olt",
+   "title": "Sinatra The Musical",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 56%",
+    "From £35"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/sinatra-the-musical-111469026/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/02/SIN26_Q3_010_Post-Opening-Tickets-Agent-buttons_SOLT_1200x600px_AW-768x384.jpg",
+   "price": 35.0,
+   "priceText": "from £35",
+   "discount": 56,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-04-10T23:59:00Z",
    "venue": "London",
    "score": 88
   },
@@ -543,7 +620,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2412°"
+    "2421°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -552,7 +629,7 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2411.8,
+   "heat": 2420.5,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
@@ -879,6 +956,31 @@
    "rating": null,
    "published": null,
    "expires": "2026-12-06T23:59:00Z",
+   "venue": "London",
+   "score": 78
+  },
+  {
+   "id": "olt-speculations-111477147",
+   "source": "olt",
+   "title": "Speculations",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 39%",
+    "From £13.65"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
+   "price": 13.65,
+   "priceText": "from £13.65",
+   "discount": 39,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-17T23:59:00Z",
    "venue": "London",
    "score": 78
   },
@@ -1375,8 +1477,7 @@
    "category": "theatre",
    "kind": "rush",
    "badges": [
-    "£25 Rush tickets",
-    "Special Offer"
+    "£25 Rush tickets"
    ],
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/47964-matthew-bournes-new-adventures-cinderella",
@@ -2055,6 +2156,31 @@
    "score": 72
   },
   {
+   "id": "olt-stranger-things-first-shadow-111441218",
+   "source": "olt",
+   "title": "Stranger Things: The First Shadow",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 29%",
+    "From £48"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/stranger-things-first-shadow-111441218/",
+   "image": "https://officiallondontheatre.com/app/uploads/2023/06/PRJONE26_Q4_008_SOLT-1200x600_AW-768x384.jpg",
+   "price": 48.0,
+   "priceText": "from £48",
+   "discount": 29,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-13T23:59:00Z",
+   "venue": "London",
+   "score": 72
+  },
+  {
    "id": "hukd-4962031",
    "source": "hukd",
    "title": "Hyde Park Winter Wonderland Tickets - November-January Dates",
@@ -2110,7 +2236,7 @@
    "category": "cinema",
    "kind": "voucher",
    "badges": [
-    "612°",
+    "721°",
     "25% off"
    ],
    "merchant": "Cineworld",
@@ -2120,36 +2246,11 @@
    "priceText": "",
    "discount": 25,
    "code": "",
-   "heat": 611.5,
+   "heat": 720.8,
    "rating": null,
    "published": "2026-12-04T05:19:21Z",
    "expires": "2026-12-25T23:59:00Z",
    "venue": "",
-   "score": 70
-  },
-  {
-   "id": "olt-potted-panto-111449808",
-   "source": "olt",
-   "title": "Potted Panto",
-   "subtitle": "Entertainment, Christmas, Comedy, Pantomime",
-   "category": "comedy",
-   "kind": "offer",
-   "badges": [
-    "Save up to 26%",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/potted-panto-111449808/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/09/PottedPanto_1200x600px-1-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 26,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-03T23:59:00Z",
-   "venue": "London",
    "score": 70
   },
   {
@@ -2518,174 +2619,6 @@
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Queen Elizabeth Hall - Southbank Centre, London",
    "score": 55
-  },
-  {
-   "id": "news-this-charlie-and-the-chocolate-factory-musical-is-a-sumptuous-sugar-rush",
-   "source": "news",
-   "title": "This Charlie and the Chocolate Factory musical is a sumptuous sugar rush",
-   "subtitle": "The Telegraph",
-   "category": "theatre",
-   "kind": "news",
-   "badges": [
-    "The Telegraph"
-   ],
-   "merchant": "The Telegraph",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSUtMeHUwTDZuWWRJRFgzYmhQY18zSzBJWlJjVDZFelpXZzhONUR6XzZuZnRya3FDRjhvTnRQMWZlYTVRNGZLRE50dk9UOGdVU0dTOHJzeTZKVFJZZFFCUGt3T0ZoU2ZjREdJV2xJeWo1dGhPTVZ4OXFsTzVYSUxyeU8xTVFzalFqZ19oaDZVOUplT21MTmFZSHlPbmNkc0FwbUVhTUtJLWg?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-03T17:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 49
-  },
-  {
-   "id": "news-best-sky-stream-offers-for-december-2026-deals-and-tv-bundles-for-new-and-existi",
-   "source": "news",
-   "title": "Best Sky Stream offers for December 2026: Deals and TV bundles for new and existing Sky customers",
-   "subtitle": "Radio Times",
-   "category": "cinema",
-   "kind": "news",
-   "badges": [
-    "Radio Times"
-   ],
-   "merchant": "Radio Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGRJOC0xamhsU0tNUDhpYzJIMzIwaDlYWW5UdFVWRXdEQ2wyM1lFQjVsc3RIbWVETTBKb1FlRzdXdFE1WGZsNjg4eWd0LXRhN1R0X0FsQVd0MkczTHNQYVNIZnhKcDdSNU1tTGQ5bFZHVFp5THd5dU5iblZoZnY2U2R0ZmQ?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-02T17:24:39Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-how-to-get-cheap-thorpe-park-tickets-for-2027",
-   "source": "news",
-   "title": "How to get cheap Thorpe Park tickets for 2027",
-   "subtitle": "Radio Times",
-   "category": "cinema",
-   "kind": "news",
-   "badges": [
-    "Radio Times"
-   ],
-   "merchant": "Radio Times",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOSmprSUxibmxBTWE0aEs0ektlbXExU2JlR0s0MjRlcEZUVlZEbzk1NFpZaTBlMVFIOFFQbE5udW5mMFFlYVJLQzdVMmM0REZ3blhYUktMX0hBQmxaOFkxRVV3T2QzbW5mX1AtTGlpRDBTMDR4WWJwWExPVHN0RXM?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-02T22:11:50Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-national-lottery-s-big-night-of-musicals-is-coming-back-to-manchester-how-to-get",
-   "source": "news",
-   "title": "National Lottery's Big Night of Musicals is coming back to Manchester - how to get free tickets",
-   "subtitle": "Manchester Evening News",
-   "category": "theatre",
-   "kind": "news",
-   "badges": [
-    "Manchester Evening News"
-   ],
-   "merchant": "Manchester Evening News",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczdBQWlyYURidkx0SllkWmNHaDEtV2ZOMEpxUUFjRXEyVnFBb0h3Tl8tVHZrYXltYS1jUUh4aG96UkJyNV9HTDhQQkNVM0p4dkUwWVgxUEVXOWUtMXA5WWFiSFFTVjlUQ0JpbXduTmQ4bWJEOC1CNEZVUTVXVXRYZUZtcWctT0dacDVPZi1aTEwteW5vOVpFcjUySzdRSGp1aDlvUFRqQ29qTkHSAbABQVVfeXFMTUdOdUxBZWdaSTA5SUVyZHZUWlRUVy01NDNIWXRuV29qVXJWQ2NNdXlGSHFqZzZGUjRnUjFqdGx5b3E2eHg0eG5nVlRnQ3JMQ2w2TXV6LWpMbDFiSTJKOUswaWVwMjAyLXBKaTBVdVF0dmg2V0lsQW52RjIzTzd2RDl2QWl5M0ZIRXNaNVY4NTJkeG5YTUxORVhVakt6Y1plLTU3bFJsS1ZsZDRHdUJIOFM?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-01T09:13:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-national-lottery-s-big-night-of-musicals-returns-to-manchester-in-2027",
-   "source": "news",
-   "title": "National Lottery’s Big Night of Musicals returns to Manchester in 2027",
-   "subtitle": "Theatre Weekly",
-   "category": "theatre",
-   "kind": "news",
-   "badges": [
-    "Theatre Weekly"
-   ],
-   "merchant": "Theatre Weekly",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3pGTHUyS3dKdmhpN2V6LV84VnFNWXdqRXVTbWxEU0MxYWQ1UkkzNmVDOEQ1RlV3bGcxSFl1cXdGTE9mdW1peGZKOE9GNTlvXzVCNV9mOHQ0eS14a2MtNzFxaDl5LUhSWnVZTW5Kc0xfcFJIeVpwNmYtZGZfU1JPdFE1RVhodEFhLUtaaURna2JOY0FnR3ZZcDM4dm8?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-01T13:42:22Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-the-smashing-pumpkins-glasgow-presale-how-to-get-tickets-for-band-s-2027-ovo-hyd",
-   "source": "news",
-   "title": "The Smashing Pumpkins Glasgow Presale: How to get tickets for band’s 2027 OVO Hydro gig, with prices",
-   "subtitle": "The Scotsman",
-   "category": "music",
-   "kind": "news",
-   "badges": [
-    "The Scotsman"
-   ],
-   "merchant": "The Scotsman",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMkh5Um9oNUV4T0ZXTnpLVVEwdllwOXpkZUQ5NUtTd2xtYWJCTVg5UHpaZXpQNGRtM3pzYk5meEIyWjdVclJ3NEhOcW0xMWdudWY0RWVXQ0d0cFRNS0lHTl9aZmcyUnV4S1lQcVgxZEJwV1Y4WVA2enB0VWE5MWlyQ1lQdmZmako1U09KZG1DR1lPREJtYlFYYzBsd3RXWXlYaHpR?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-11-30T12:15:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-phoebe-bridgers-edinburgh-summer-sessions-presale-how-to-bag-tickets-for-star-s-",
-   "source": "news",
-   "title": "Phoebe Bridgers Edinburgh Summer Sessions Presale: How to bag tickets for star’s Royal Highland Showground gig",
-   "subtitle": "The Scotsman",
-   "category": "music",
-   "kind": "news",
-   "badges": [
-    "The Scotsman"
-   ],
-   "merchant": "The Scotsman",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaWQwQlNHQU5JbEIzUXdSb1FjWkRINkxzS2hIcjU4TFlrbEV0VjQ1ZXpKZVVhSlMwd2dDRnJGaWlzUi1LTGJBYjMwN1BiRVg0cEpwR1NxSjBLbzZhSDFMY0x6NjZKNnNWa19kN1lrTHJXUW9Yb3ByblJ4eHVRSkVDclZQQWRPYmRZZHU0THRUMjRubHREcVZIdkwta3ktR1huZFYtTzNvU3Nlb1poeUVyRXZIZHJQajkzdFFocWhiQ1dIcEdhckZuRUpGaw?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-11-26T11:08:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 47
   }
  ]
 }
