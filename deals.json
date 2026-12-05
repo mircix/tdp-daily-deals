@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T08:01:32Z",
+ "generatedAt": "2026-12-05T18:09:48Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 35,
+   "count": 39,
    "errors": []
   },
   {
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "errors": []
   },
   {
@@ -34,11 +34,9 @@
    "name": "News",
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
-   "ok": false,
-   "count": 0,
-   "errors": [
-    "headlines: HTTP Error 429: Too Many Requests"
-   ]
+   "ok": true,
+   "count": 5,
+   "errors": []
   }
  ],
  "categories": [
@@ -97,7 +95,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "987°",
+    "1086°",
     "FREE"
    ],
    "merchant": "Science Museum",
@@ -107,7 +105,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 987.1,
+   "heat": 1086.2,
    "rating": null,
    "published": "2026-12-03T19:49:56Z",
    "expires": null,
@@ -324,13 +322,13 @@
    "kind": "offer",
    "badges": [
     "Save up to 52%",
-    "From £18"
+    "From £23"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/into-the-woods-111473840/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/06/ITW26_Q3_036_Updated-ticket-buttons_SOLT_1200x600px_AW-768x384.jpg",
-   "price": 18.0,
-   "priceText": "from £18",
+   "price": 23.0,
+   "priceText": "from £23",
    "discount": 52,
    "code": "",
    "heat": null,
@@ -391,31 +389,6 @@
    "score": 86
   },
   {
-   "id": "olt-the-hunger-games-on-stage-111466358",
-   "source": "olt",
-   "title": "The Hunger Games: On Stage",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 51%",
-    "From £25"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-hunger-games-on-stage-111466358/",
-   "image": "https://officiallondontheatre.com/app/uploads/2025/11/THG_OLT-DIGI-ASSETS_NOV25_1200x600-1-768x384.jpg",
-   "price": 25.0,
-   "priceText": "from £25",
-   "discount": 51,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-10T23:59:00Z",
-   "venue": "London",
-   "score": 85
-  },
-  {
    "id": "olt-beetlejuice-the-musical-111465049",
    "source": "olt",
    "title": "Beetlejuice The Musical",
@@ -436,7 +409,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-11T23:59:00Z",
+   "expires": "2026-12-12T23:59:00Z",
    "venue": "London",
    "score": 84
   },
@@ -620,7 +593,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2421°"
+    "2427°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -629,11 +602,36 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2420.5,
+   "heat": 2426.6,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
    "venue": "",
+   "score": 83
+  },
+  {
+   "id": "olt-the-hunger-games-on-stage-111466358",
+   "source": "olt",
+   "title": "The Hunger Games: On Stage",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 47%",
+    "From £25"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-hunger-games-on-stage-111466358/",
+   "image": "https://officiallondontheatre.com/app/uploads/2025/11/THG_OLT-DIGI-ASSETS_NOV25_1200x600-1-768x384.jpg",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": 47,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-10T23:59:00Z",
+   "venue": "London",
    "score": 83
   },
   {
@@ -768,7 +766,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "630°",
+    "631°",
     "50% off"
    ],
    "merchant": "Compare The Market",
@@ -778,7 +776,7 @@
    "priceText": "",
    "discount": 50,
    "code": "",
-   "heat": 629.6,
+   "heat": 631.4,
    "rating": null,
    "published": "2026-11-10T15:59:41Z",
    "expires": "2027-07-19T22:59:00Z",
@@ -985,6 +983,31 @@
    "score": 78
   },
   {
+   "id": "olt-the-play-that-goes-wrong-228430",
+   "source": "olt",
+   "title": "The Play That Goes Wrong",
+   "subtitle": "Comedy, Family, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 39%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-play-that-goes-wrong-228430/",
+   "image": "https://officiallondontheatre.com/app/uploads/2014/05/PT26078_OLT_1200x600pxls-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 39,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-13T23:59:00Z",
+   "venue": "London",
+   "score": 78
+  },
+  {
    "id": "todaytix-23350",
    "source": "todaytix",
    "title": "Moulin Rouge! The Musical",
@@ -1179,6 +1202,30 @@
    "score": 77
   },
   {
+   "id": "hukd-5056768",
+   "source": "hukd",
+   "title": "Cineworld £5 Tuesdays for Tesco Clubcard members. Up to four £5 tickets per transaction",
+   "subtitle": "Tesco",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "229°"
+   ],
+   "merchant": "Tesco",
+   "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
+   "image": "https://images.hotukdeals.com/threads/raw/Z5ylW/5056768_1/re/768x768/qt/60/5056768_1.jpg",
+   "price": 5,
+   "priceText": "£5",
+   "discount": null,
+   "code": "",
+   "heat": 228.7,
+   "rating": null,
+   "published": "2026-12-05T10:13:17Z",
+   "expires": null,
+   "venue": "",
+   "score": 76
+  },
+  {
    "id": "todaytix-333",
    "source": "todaytix",
    "title": "The Mousetrap",
@@ -1223,7 +1270,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-06T23:59:00Z",
+   "expires": "2026-12-13T23:59:00Z",
    "venue": "London",
    "score": 76
   },
@@ -1956,6 +2003,31 @@
    "score": 73
   },
   {
+   "id": "olt-jesus-christ-superstar-111470377",
+   "source": "olt",
+   "title": "Jesus Christ Superstar",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/jesus-christ-superstar-111470377/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/03/8490_82_JCS_OLT_1200x600-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-mamma-mia-148257",
    "source": "olt",
    "title": "Mamma Mia!",
@@ -2056,6 +2128,31 @@
    "score": 73
   },
   {
+   "id": "olt-pride-111469360",
+   "source": "olt",
+   "title": "Pride",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £24"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/pride-111469360/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/02/PRIDE26_Q4_040_Post-Opening-Ticket-Agent-Buttons_SOLT_1200x600-768x384.jpg",
+   "price": 24.0,
+   "priceText": "from £24",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-showstopper-111424735",
    "source": "olt",
    "title": "Showstopper! The Improvised Musical",
@@ -2129,6 +2226,31 @@
    "expires": null,
    "venue": "London",
    "score": 73
+  },
+  {
+   "id": "olt-hadestown-111440588",
+   "source": "olt",
+   "title": "Hadestown",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 28%",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/hadestown-111440588/",
+   "image": "https://officiallondontheatre.com/app/uploads/2023/08/1200-x-600-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 28,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-10T23:59:00Z",
+   "venue": "London",
+   "score": 72
   },
   {
    "id": "olt-moulin-rouge-the-musical-tickets-111421793",
@@ -2236,7 +2358,7 @@
    "category": "cinema",
    "kind": "voucher",
    "badges": [
-    "721°",
+    "807°",
     "25% off"
    ],
    "merchant": "Cineworld",
@@ -2246,7 +2368,7 @@
    "priceText": "",
    "discount": 25,
    "code": "",
-   "heat": 720.8,
+   "heat": 807.0,
    "rating": null,
    "published": "2026-12-04T05:19:21Z",
    "expires": "2026-12-25T23:59:00Z",
@@ -2619,6 +2741,126 @@
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Queen Elizabeth Hall - Southbank Centre, London",
    "score": 55
+  },
+  {
+   "id": "news-odeon-cinema-hack-gets-two-tickets-for-2-76-each-this-weekend",
+   "source": "news",
+   "title": "Odeon cinema hack gets two tickets for £2.76 each this weekend",
+   "subtitle": "Manchester Evening News",
+   "category": "cinema",
+   "kind": "news",
+   "badges": [
+    "Manchester Evening News"
+   ],
+   "merchant": "Manchester Evening News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGJEZGVFUFU5SldoeTEzYWl6Zk1sQ09PUHZ6ZDhMNDZ6ZUE3WTVJYmtRR3VXR3RyZGswa2ZoZDdLMHRBcjBPeURQV055cWJ4SlVTbnM0N2xXLTRzbUdGRDJPdHVSQW5IaG16QWNYVVdWeS13Tlg4QVVEd2dhZmJPdDBpdzhmVW5MTXBMa9IBkgFBVV95cUxPWm1uT1BERVg1bDU4UTh3U3ZKMnFxakkyQ0tlbGFPb2JObDJ3bUhfVkh3RkYzazFGbE1TUGJWZ0VfZW8xeDR0dU9hZlU5Qm1hbGQ3aUE2a3lrZmtFaFhfTGlRUHllWFY5dms0R1ZqTlZpZ29senk4RG5uX3ZnaEpzZFB5SnVBTGxXRGdQaHVBcjdxZw?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-05T09:00:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 49
+  },
+  {
+   "id": "news-best-sky-stream-offers-for-december-2026-deals-and-tv-bundles-for-new-and-existi",
+   "source": "news",
+   "title": "Best Sky Stream offers for December 2026: Deals and TV bundles for new and existing Sky customers",
+   "subtitle": "Radio Times",
+   "category": "cinema",
+   "kind": "news",
+   "badges": [
+    "Radio Times"
+   ],
+   "merchant": "Radio Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGRJOC0xamhsU0tNUDhpYzJIMzIwaDlYWW5UdFVWRXdEQ2wyM1lFQjVsc3RIbWVETTBKb1FlRzdXdFE1WGZsNjg4eWd0LXRhN1R0X0FsQVd0MkczTHNQYVNIZnhKcDdSNU1tTGQ5bFZHVFp5THd5dU5iblZoZnY2U2R0ZmQ?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-02T08:00:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 48
+  },
+  {
+   "id": "news-how-to-get-cheap-thorpe-park-tickets-for-2027",
+   "source": "news",
+   "title": "How to get cheap Thorpe Park tickets for 2027",
+   "subtitle": "Radio Times",
+   "category": "cinema",
+   "kind": "news",
+   "badges": [
+    "Radio Times"
+   ],
+   "merchant": "Radio Times",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOSmprSUxibmxBTWE0aEs0ektlbXExU2JlR0s0MjRlcEZUVlZEbzk1NFpZaTBlMVFIOFFQbE5udW5mMFFlYVJLQzdVMmM0REZ3blhYUktMX0hBQmxaOFkxRVV3T2QzbW5mX1AtTGlpRDBTMDR4WWJwWExPVHN0RXM?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-02T08:00:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 48
+  },
+  {
+   "id": "news-national-lottery-s-big-night-of-musicals-is-coming-back-to-manchester-how-to-get",
+   "source": "news",
+   "title": "National Lottery's Big Night of Musicals is coming back to Manchester - how to get free tickets",
+   "subtitle": "Manchester Evening News",
+   "category": "theatre",
+   "kind": "news",
+   "badges": [
+    "Manchester Evening News"
+   ],
+   "merchant": "Manchester Evening News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczdBQWlyYURidkx0SllkWmNHaDEtV2ZOMEpxUUFjRXEyVnFBb0h3Tl8tVHZrYXltYS1jUUh4aG96UkJyNV9HTDhQQkNVM0p4dkUwWVgxUEVXOWUtMXA5WWFiSFFTVjlUQ0JpbXduTmQ4bWJEOC1CNEZVUTVXVXRYZUZtcWctT0dacDVPZi1aTEwteW5vOVpFcjUySzdRSGp1aDlvUFRqQ29qTkHSAbABQVVfeXFMTUdOdUxBZWdaSTA5SUVyZHZUWlRUVy01NDNIWXRuV29qVXJWQ2NNdXlGSHFqZzZGUjRnUjFqdGx5b3E2eHg0eG5nVlRnQ3JMQ2w2TXV6LWpMbDFiSTJKOUswaWVwMjAyLXBKaTBVdVF0dmg2V0lsQW52RjIzTzd2RDl2QWl5M0ZIRXNaNVY4NTJkeG5YTUxORVhVakt6Y1plLTU3bFJsS1ZsZDRHdUJIOFM?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-01T09:13:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 48
+  },
+  {
+   "id": "news-this-charlie-and-the-chocolate-factory-musical-is-a-sumptuous-sugar-rush",
+   "source": "news",
+   "title": "This Charlie and the Chocolate Factory musical is a sumptuous sugar rush",
+   "subtitle": "The Telegraph",
+   "category": "theatre",
+   "kind": "news",
+   "badges": [
+    "The Telegraph"
+   ],
+   "merchant": "The Telegraph",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSUtMeHUwTDZuWWRJRFgzYmhQY18zSzBJWlJjVDZFelpXZzhONUR6XzZuZnRya3FDRjhvTnRQMWZlYTVRNGZLRE50dk9UOGdVU0dTOHJzeTZKVFJZZFFCUGt3T0ZoU2ZjREdJV2xJeWo1dGhPTVZ4OXFsTzVYSUxyeU8xTVFzalFqZ19oaDZVOUplT21MTmFZSHlPbmNkc0FwbUVhTUtJLWg?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-03T17:00:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 48
   }
  ]
 }
