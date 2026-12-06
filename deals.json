@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T18:09:48Z",
+ "generatedAt": "2026-12-06T00:14:50Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 39,
+   "count": 35,
    "errors": []
   },
   {
@@ -70,7 +70,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "2339°",
+    "2342°",
     "FREE"
    ],
    "merchant": "Tesco",
@@ -80,7 +80,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 2339.2,
+   "heat": 2341.8,
    "rating": null,
    "published": "2026-11-24T17:33:53Z",
    "expires": null,
@@ -95,7 +95,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "1086°",
+    "1103°",
     "FREE"
    ],
    "merchant": "Science Museum",
@@ -105,7 +105,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 1086.2,
+   "heat": 1102.8,
    "rating": null,
    "published": "2026-12-03T19:49:56Z",
    "expires": null,
@@ -184,31 +184,6 @@
    "rating": null,
    "published": null,
    "expires": "2026-12-06T23:59:00Z",
-   "venue": "London",
-   "score": 88
-  },
-  {
-   "id": "olt-sinatra-the-musical-111469026",
-   "source": "olt",
-   "title": "Sinatra The Musical",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 56%",
-    "From £35"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/sinatra-the-musical-111469026/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/02/SIN26_Q3_010_Post-Opening-Tickets-Agent-buttons_SOLT_1200x600px_AW-768x384.jpg",
-   "price": 35.0,
-   "priceText": "from £35",
-   "discount": 56,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-04-10T23:59:00Z",
    "venue": "London",
    "score": 88
   },
@@ -593,7 +568,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2427°"
+    "2436°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -602,7 +577,7 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2426.6,
+   "heat": 2435.9,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
@@ -684,31 +659,6 @@
    "expires": null,
    "venue": "Troubadour Canary Wharf Theatre, London",
    "score": 81
-  },
-  {
-   "id": "olt-avenue-q-111466206",
-   "source": "olt",
-   "title": "Avenue Q",
-   "subtitle": "Comedy, Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 42%",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/avenue-q-111466206/",
-   "image": "https://officiallondontheatre.com/app/uploads/2025/11/8782_02_AveQ_SOLT_1200x600px_OPT3-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 42,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-05T23:59:00Z",
-   "venue": "London",
-   "score": 80
   },
   {
    "id": "todaytix-47105",
@@ -1008,6 +958,30 @@
    "score": 78
   },
   {
+   "id": "hukd-5056768",
+   "source": "hukd",
+   "title": "Cineworld £5 Tuesdays for Tesco Clubcard members. Up to four £5 tickets per transaction",
+   "subtitle": "Tesco",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "295°"
+   ],
+   "merchant": "Tesco",
+   "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
+   "image": "https://images.hotukdeals.com/threads/raw/Z5ylW/5056768_1/re/768x768/qt/60/5056768_1.jpg",
+   "price": 5,
+   "priceText": "£5",
+   "discount": null,
+   "code": "",
+   "heat": 294.8,
+   "rating": null,
+   "published": "2026-12-05T10:13:17Z",
+   "expires": null,
+   "venue": "",
+   "score": 77
+  },
+  {
    "id": "todaytix-23350",
    "source": "todaytix",
    "title": "Moulin Rouge! The Musical",
@@ -1200,30 +1174,6 @@
    "expires": null,
    "venue": "London County Hall, London",
    "score": 77
-  },
-  {
-   "id": "hukd-5056768",
-   "source": "hukd",
-   "title": "Cineworld £5 Tuesdays for Tesco Clubcard members. Up to four £5 tickets per transaction",
-   "subtitle": "Tesco",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "229°"
-   ],
-   "merchant": "Tesco",
-   "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
-   "image": "https://images.hotukdeals.com/threads/raw/Z5ylW/5056768_1/re/768x768/qt/60/5056768_1.jpg",
-   "price": 5,
-   "priceText": "£5",
-   "discount": null,
-   "code": "",
-   "heat": 228.7,
-   "rating": null,
-   "published": "2026-12-05T10:13:17Z",
-   "expires": null,
-   "venue": "",
-   "score": 76
   },
   {
    "id": "todaytix-333",
@@ -1953,6 +1903,31 @@
    "score": 73
   },
   {
+   "id": "olt-avenue-q-111466206",
+   "source": "olt",
+   "title": "Avenue Q",
+   "subtitle": "Comedy, Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/avenue-q-111466206/",
+   "image": "https://officiallondontheatre.com/app/uploads/2025/11/8782_02_AveQ_SOLT_1200x600px_OPT3-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-cabaret-111429752",
    "source": "olt",
    "title": "Cabaret",
@@ -2003,31 +1978,6 @@
    "score": 73
   },
   {
-   "id": "olt-jesus-christ-superstar-111470377",
-   "source": "olt",
-   "title": "Jesus Christ Superstar",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Special offer",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/jesus-christ-superstar-111470377/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/03/8490_82_JCS_OLT_1200x600-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
-   "score": 73
-  },
-  {
    "id": "olt-mamma-mia-148257",
    "source": "olt",
    "title": "Mamma Mia!",
@@ -2043,31 +1993,6 @@
    "image": "https://officiallondontheatre.com/app/uploads/2012/07/MM-2026-10-xmas26-jetski-BB-63101SGA-SOLT-1200x600-1-768x384.jpg",
    "price": 20.5,
    "priceText": "from £20.50",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
-   "score": 73
-  },
-  {
-   "id": "olt-matilda-the-musical-116048",
-   "source": "olt",
-   "title": "Matilda The Musical",
-   "subtitle": "Musical, Family",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Special offer",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/matilda-the-musical-116048/",
-   "image": "https://officiallondontheatre.com/app/uploads/2011/05/1200-x-600-1-768x384.png",
-   "price": 23.0,
-   "priceText": "from £23",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2118,31 +2043,6 @@
    "image": "https://officiallondontheatre.com/app/uploads/2026/06/One-Day-v2-1200-x-600-768x384.jpg",
    "price": 33.0,
    "priceText": "from £33",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
-   "score": 73
-  },
-  {
-   "id": "olt-pride-111469360",
-   "source": "olt",
-   "title": "Pride",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Special offer",
-    "From £24"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/pride-111469360/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/02/PRIDE26_Q4_040_Post-Opening-Ticket-Agent-Buttons_SOLT_1200x600-768x384.jpg",
-   "price": 24.0,
-   "priceText": "from £24",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2358,7 +2258,7 @@
    "category": "cinema",
    "kind": "voucher",
    "badges": [
-    "807°",
+    "820°",
     "25% off"
    ],
    "merchant": "Cineworld",
@@ -2368,7 +2268,7 @@
    "priceText": "",
    "discount": 25,
    "code": "",
-   "heat": 807.0,
+   "heat": 820.2,
    "rating": null,
    "published": "2026-12-04T05:19:21Z",
    "expires": "2026-12-25T23:59:00Z",
@@ -2523,31 +2423,6 @@
    "score": 65
   },
   {
-   "id": "olt-six-vaudeville-theatre-111428236",
-   "source": "olt",
-   "title": "Six",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 16%",
-    "From £37.50"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/six-vaudeville-theatre-111428236/",
-   "image": "https://officiallondontheatre.com/app/uploads/2021/07/SIX26045_SOLT_1200x600pxls-768x384.jpg",
-   "price": 37.5,
-   "priceText": "from £37.50",
-   "discount": 16,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-06T23:59:00Z",
-   "venue": "London",
-   "score": 65
-  },
-  {
    "id": "hukd-5024934",
    "source": "hukd",
    "title": "Gulliver's Theme Park 2027 Family Gift Ticket for Matlock Bath - 2, 3 or 4 people from £22 (MK / Rother Valley / Warrington from £27)",
@@ -2569,6 +2444,31 @@
    "published": "2026-11-06T15:49:52Z",
    "expires": "2026-12-31T23:59:00Z",
    "venue": "",
+   "score": 63
+  },
+  {
+   "id": "olt-six-vaudeville-theatre-111428236",
+   "source": "olt",
+   "title": "Six",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 13%",
+    "From £37.50"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/six-vaudeville-theatre-111428236/",
+   "image": "https://officiallondontheatre.com/app/uploads/2021/07/SIX26045_SOLT_1200x600pxls-768x384.jpg",
+   "price": 37.5,
+   "priceText": "from £37.50",
+   "discount": 13,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-06T23:59:00Z",
+   "venue": "London",
    "score": 63
   },
   {
