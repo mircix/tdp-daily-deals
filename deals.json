@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T07:48:44Z",
+ "generatedAt": "2026-12-06T17:59:17Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 35,
+   "count": 30,
    "errors": []
   },
   {
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 20,
+   "count": 21,
    "errors": []
   },
   {
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 5,
+   "count": 8,
    "errors": []
   }
  ],
@@ -95,7 +95,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "1112°",
+    "1120°",
     "FREE"
    ],
    "merchant": "Science Museum",
@@ -105,37 +105,12 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 1112.0,
+   "heat": 1119.6,
    "rating": null,
    "published": "2026-12-03T19:49:56Z",
    "expires": null,
    "venue": "",
    "score": 92
-  },
-  {
-   "id": "olt-witness-for-the-prosecution-397188",
-   "source": "olt",
-   "title": "Witness For The Prosecution",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 65%",
-    "From £20"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
-   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
-   "price": 20.0,
-   "priceText": "from £20",
-   "discount": 65,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-09-19T23:59:00Z",
-   "venue": "London",
-   "score": 90
   },
   {
    "id": "olt-jack-and-the-beanstalk-111477429",
@@ -159,31 +134,6 @@
    "rating": null,
    "published": null,
    "expires": "2027-01-10T23:59:00Z",
-   "venue": "London",
-   "score": 88
-  },
-  {
-   "id": "olt-million-dollar-quartet-111475900",
-   "source": "olt",
-   "title": "Million Dollar Quartet",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 57%",
-    "From £25"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/million-dollar-quartet-111475900/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/08/260805-MDQ-OLT_1200-x-600-768x384.jpg",
-   "price": 25.0,
-   "priceText": "from £25",
-   "discount": 57,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-06T23:59:00Z",
    "venue": "London",
    "score": 88
   },
@@ -568,7 +518,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2436°"
+    "2468°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -577,7 +527,7 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2435.9,
+   "heat": 2468.1,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
@@ -865,7 +815,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "363°"
+    "419°"
    ],
    "merchant": "Tesco",
    "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
@@ -874,86 +824,11 @@
    "priceText": "£5",
    "discount": null,
    "code": "",
-   "heat": 363.4,
+   "heat": 419.4,
    "rating": null,
    "published": "2026-12-05T10:13:17Z",
    "expires": null,
    "venue": "",
-   "score": 78
-  },
-  {
-   "id": "todaytix-44904",
-   "source": "todaytix",
-   "title": "Ebony Scrooge",
-   "subtitle": "Sadler's Wells East",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 44%",
-    "Exclusive Offer"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/44904-ebony-scrooge",
-   "image": "https://images.ctfassets.net/6pezt69ih962/5wOUth2y7qFGrqMghtpRnT/e7c5bab93b34882da0138cb7a33c3b04/ebony-scrooge-1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 15.0,
-   "priceText": "from £15",
-   "discount": 44,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-03T23:59:00Z",
-   "venue": "Sadler's Wells East, London",
-   "score": 78
-  },
-  {
-   "id": "olt-high-school-musical-111473306",
-   "source": "olt",
-   "title": "High School Musical",
-   "subtitle": "Family, Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 39%",
-    "From £43.40"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
-   "price": 43.4,
-   "priceText": "from £43.40",
-   "discount": 39,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-06T23:59:00Z",
-   "venue": "London",
-   "score": 78
-  },
-  {
-   "id": "olt-speculations-111477147",
-   "source": "olt",
-   "title": "Speculations",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 39%",
-    "From £13.65"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
-   "price": 13.65,
-   "priceText": "from £13.65",
-   "discount": 39,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-17T23:59:00Z",
-   "venue": "London",
    "score": 78
   },
   {
@@ -1709,6 +1584,30 @@
    "score": 75
   },
   {
+   "id": "hukd-5057258",
+   "source": "hukd",
+   "title": "The ARC Cinema - Family Pass - Great Yarmouth",
+   "subtitle": "Planet Offers",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "147°"
+   ],
+   "merchant": "Planet Offers",
+   "url": "https://www.hotukdeals.com/deals/the-arc-cinema-family-pass-the-arc-cinema-family-pass-5057258",
+   "image": "https://images.hotukdeals.com/threads/raw/PHia9/5057258_1/re/768x768/qt/60/5057258_1.jpg",
+   "price": 9.9,
+   "priceText": "£9.90",
+   "discount": null,
+   "code": "",
+   "heat": 147.2,
+   "rating": null,
+   "published": "2026-12-06T08:25:41Z",
+   "expires": null,
+   "venue": "",
+   "score": 75
+  },
+  {
    "id": "todaytix-45692",
    "source": "todaytix",
    "title": "The Afronauts",
@@ -1830,28 +1729,28 @@
    "score": 75
   },
   {
-   "id": "hukd-5040648",
+   "id": "hukd-5044540",
    "source": "hukd",
-   "title": "£5 Cinema Tickets - Dune Part One or Part Two - All Seats (Including iSense, Laser, VIP Beds & Recliners) 4th & 6th Dec",
-   "subtitle": "ODEON",
+   "title": "2 Cineworld tickets + 1 Extra Free via Three+ Rewards App",
+   "subtitle": "Three",
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "284°"
+    "187°"
    ],
-   "merchant": "ODEON",
-   "url": "https://www.hotukdeals.com/deals/ps5-cinema-tickets-dune-part-one-two-all-seats-including-isense-laser-vip-beds-recliners-5040648",
-   "image": "https://images.hotukdeals.com/threads/raw/lsj7l/5040648_1/re/768x768/qt/60/5040648_1.jpg",
-   "price": 5,
-   "priceText": "£5",
+   "merchant": "Three",
+   "url": "https://www.hotukdeals.com/deals/2-cineworld-tickets-1-extra-free-5044540",
+   "image": "https://images.hotukdeals.com/threads/raw/CppJD/5044540_1/re/768x768/qt/60/5044540_1.jpg",
+   "price": 10,
+   "priceText": "£10",
    "discount": null,
    "code": "",
-   "heat": 284.3,
+   "heat": 187.0,
    "rating": null,
-   "published": "2026-11-20T13:34:10Z",
+   "published": "2026-11-23T18:41:43Z",
    "expires": "2026-12-06T23:59:00Z",
    "venue": "",
-   "score": 75
+   "score": 74
   },
   {
    "id": "hukd-5049390",
@@ -1879,28 +1778,28 @@
    "score": 74
   },
   {
-   "id": "hukd-5044540",
+   "id": "hukd-5040648",
    "source": "hukd",
-   "title": "2 Cineworld tickets + 1 Extra Free via Three+ Rewards App",
-   "subtitle": "Three",
+   "title": "£5 Cinema Tickets - Dune Part One or Part Two - All Seats (Including iSense, Laser, VIP Beds & Recliners) 4th & 6th Dec",
+   "subtitle": "ODEON",
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "163°"
+    "286°"
    ],
-   "merchant": "Three",
-   "url": "https://www.hotukdeals.com/deals/2-cineworld-tickets-1-extra-free-5044540",
-   "image": "https://images.hotukdeals.com/threads/raw/CppJD/5044540_1/re/768x768/qt/60/5044540_1.jpg",
-   "price": 10,
-   "priceText": "£10",
+   "merchant": "ODEON",
+   "url": "https://www.hotukdeals.com/deals/ps5-cinema-tickets-dune-part-one-two-all-seats-including-isense-laser-vip-beds-recliners-5040648",
+   "image": "https://images.hotukdeals.com/threads/raw/lsj7l/5040648_1/re/768x768/qt/60/5040648_1.jpg",
+   "price": 5,
+   "priceText": "£5",
    "discount": null,
    "code": "",
-   "heat": 162.7,
+   "heat": 286.1,
    "rating": null,
-   "published": "2026-11-23T18:41:43Z",
+   "published": "2026-11-20T13:34:10Z",
    "expires": "2026-12-06T23:59:00Z",
    "venue": "",
-   "score": 73
+   "score": 74
   },
   {
    "id": "olt-avenue-q-111466206",
@@ -1978,6 +1877,31 @@
    "score": 73
   },
   {
+   "id": "olt-jesus-christ-superstar-111470377",
+   "source": "olt",
+   "title": "Jesus Christ Superstar",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/jesus-christ-superstar-111470377/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/03/8490_82_JCS_OLT_1200x600-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-mamma-mia-148257",
    "source": "olt",
    "title": "Mamma Mia!",
@@ -2003,6 +1927,31 @@
    "score": 73
   },
   {
+   "id": "olt-matilda-the-musical-116048",
+   "source": "olt",
+   "title": "Matilda The Musical",
+   "subtitle": "Musical, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/matilda-the-musical-116048/",
+   "image": "https://officiallondontheatre.com/app/uploads/2011/05/1200-x-600-1-768x384.png",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-oh-mary-111465023",
    "source": "olt",
    "title": "Oh, Mary!",
@@ -2018,31 +1967,6 @@
    "image": "https://officiallondontheatre.com/app/uploads/2025/10/Oh-Mary-Lolly-1200x600-1-768x384.jpg",
    "price": 32.27,
    "priceText": "from £32.27",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
-   "score": 73
-  },
-  {
-   "id": "olt-one-day-the-musical-111474125",
-   "source": "olt",
-   "title": "One Day – The Musical",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Special offer",
-    "From £33"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/one-day-the-musical-111474125/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/06/One-Day-v2-1200-x-600-768x384.jpg",
-   "price": 33.0,
-   "priceText": "from £33",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2173,32 +2097,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-08T23:59:00Z",
-   "venue": "London",
-   "score": 72
-  },
-  {
-   "id": "olt-stranger-things-first-shadow-111441218",
-   "source": "olt",
-   "title": "Stranger Things: The First Shadow",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 29%",
-    "From £48"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/stranger-things-first-shadow-111441218/",
-   "image": "https://officiallondontheatre.com/app/uploads/2023/06/PRJONE26_Q4_008_SOLT-1200x600_AW-768x384.jpg",
-   "price": 48.0,
-   "priceText": "from £48",
-   "discount": 29,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-13T23:59:00Z",
+   "expires": "2026-12-10T23:59:00Z",
    "venue": "London",
    "score": 72
   },
@@ -2423,6 +2322,31 @@
    "score": 65
   },
   {
+   "id": "todaytix-44904",
+   "source": "todaytix",
+   "title": "Ebony Scrooge",
+   "subtitle": "Sadler's Wells East",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 21%",
+    "Exclusive Offer"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/44904-ebony-scrooge",
+   "image": "https://images.ctfassets.net/6pezt69ih962/5wOUth2y7qFGrqMghtpRnT/e7c5bab93b34882da0138cb7a33c3b04/ebony-scrooge-1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 18.0,
+   "priceText": "from £18",
+   "discount": 21,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-03T23:59:00Z",
+   "venue": "Sadler's Wells East, London",
+   "score": 64
+  },
+  {
    "id": "hukd-5024934",
    "source": "hukd",
    "title": "Gulliver's Theme Park 2027 Family Gift Ticket for Matlock Bath - 2, 3 or 4 people from £22 (MK / Rother Valley / Warrington from £27)",
@@ -2444,31 +2368,6 @@
    "published": "2026-11-06T15:49:52Z",
    "expires": "2026-12-31T23:59:00Z",
    "venue": "",
-   "score": 63
-  },
-  {
-   "id": "olt-six-vaudeville-theatre-111428236",
-   "source": "olt",
-   "title": "Six",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 13%",
-    "From £37.50"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/six-vaudeville-theatre-111428236/",
-   "image": "https://officiallondontheatre.com/app/uploads/2021/07/SIX26045_SOLT_1200x600pxls-768x384.jpg",
-   "price": 37.5,
-   "priceText": "from £37.50",
-   "discount": 13,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-06T23:59:00Z",
-   "venue": "London",
    "score": 63
   },
   {
@@ -2734,6 +2633,78 @@
    "heat": null,
    "rating": null,
    "published": "2026-12-01T09:13:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 48
+  },
+  {
+   "id": "news-national-lottery-s-big-night-of-musicals-returns-to-manchester-in-2027",
+   "source": "news",
+   "title": "National Lottery’s Big Night of Musicals returns to Manchester in 2027",
+   "subtitle": "Theatre Weekly",
+   "category": "theatre",
+   "kind": "news",
+   "badges": [
+    "Theatre Weekly"
+   ],
+   "merchant": "Theatre Weekly",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3pGTHUyS3dKdmhpN2V6LV84VnFNWXdqRXVTbWxEU0MxYWQ1UkkzNmVDOEQ1RlV3bGcxSFl1cXdGTE9mdW1peGZKOE9GNTlvXzVCNV9mOHQ0eS14a2MtNzFxaDl5LUhSWnVZTW5Kc0xfcFJIeVpwNmYtZGZfU1JPdFE1RVhodEFhLUtaaURna2JOY0FnR3ZZcDM4dm8?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-01T13:42:22Z",
+   "expires": null,
+   "venue": "",
+   "score": 48
+  },
+  {
+   "id": "news-the-chemical-brothers-at-all-points-east-2027-presale-tickets-lineup-and-prices",
+   "source": "news",
+   "title": "The Chemical Brothers at All Points East 2027 presale tickets, lineup and prices",
+   "subtitle": "Liverpool Echo",
+   "category": "music",
+   "kind": "news",
+   "badges": [
+    "Liverpool Echo"
+   ],
+   "merchant": "Liverpool Echo",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGNJRk1SLXhYZ0xfa2xPWUw4elhoUHEtSjJtaWtBUzl3bnlWTkJieUd4c1RkWUhZTGdFaFN6LXV2T2hrdzFSRzZjTFRoMFZQbkNIc2o3NzQydjBtcVNsQmFyTDdUQkZQR2NMUmtxVDBvRFNWTzlNbUpMTTJKbEM3UjVJTnpjUmRxY2ZfME5aWjVQOE4xSTN2eXZfeEV1bVBQdGNuZjNRQmHSAa4BQVVfeXFMT1FUazlRMURQX3hDWGFyd2p3d2txNklmeGI5T2cyLW9HVWw2X24zRkNoeFJtVl9Zd3JxY0RCYkIyUl80QjZyMDFEcDhPZ0g3TVpOdExKaW52Q3RLLUlkRUtkbW5WRm1nMXR2MnRscjBrU2M4ckxzRDNKRWpsQUxBNDVfT05vWlpURXVwUnF4LVY4Rk5zNkd3ZVhxR2F2OUUtSWJaaTZiRm5KWUdfczRB?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-11-30T10:38:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 48
+  },
+  {
+   "id": "news-the-strokes-still-have-the-sass-as-tickets-for-glasgow-green-show-go-on-sale",
+   "source": "news",
+   "title": "The Strokes ‘still have the sass’ as tickets for Glasgow Green show go on sale",
+   "subtitle": "The Scotsman",
+   "category": "music",
+   "kind": "news",
+   "badges": [
+    "The Scotsman"
+   ],
+   "merchant": "The Scotsman",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY05YQ3lzN2psZExySHRieWllZUU0Qkt0bHQxQVAzd0JBQi1TUmJ0RGdnTXQzQU9VRy11TVFxbWJaVTk5NHNjaVVxdGtKRkhJeFZCcDh1Q0kwelVBU05UVFlPYWRVb1dxSGJUdldmaWdpMHBsdnhwOWlaRGVEMjRuVDVRdGMzcHNRblhZUkE0MUx2SF8zcFpmR2t3X0taU3lsekZEN3QwcWJZOXlGTkV1MEpGX0RRSEFvZ3lEVTNn?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-03T08:25:00Z",
    "expires": null,
    "venue": "",
    "score": 48
