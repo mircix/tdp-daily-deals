@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T00:14:50Z",
+ "generatedAt": "2026-12-06T07:48:44Z",
  "sources": [
   {
    "id": "olt",
@@ -95,7 +95,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "1103°",
+    "1112°",
     "FREE"
    ],
    "merchant": "Science Museum",
@@ -105,7 +105,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 1102.8,
+   "heat": 1112.0,
    "rating": null,
    "published": "2026-12-03T19:49:56Z",
    "expires": null,
@@ -858,6 +858,30 @@
    "score": 79
   },
   {
+   "id": "hukd-5056768",
+   "source": "hukd",
+   "title": "Cineworld £5 Tuesdays for Tesco Clubcard members. Up to four £5 tickets per transaction",
+   "subtitle": "Tesco",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "363°"
+   ],
+   "merchant": "Tesco",
+   "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
+   "image": "https://images.hotukdeals.com/threads/raw/Z5ylW/5056768_1/re/768x768/qt/60/5056768_1.jpg",
+   "price": 5,
+   "priceText": "£5",
+   "discount": null,
+   "code": "",
+   "heat": 363.4,
+   "rating": null,
+   "published": "2026-12-05T10:13:17Z",
+   "expires": null,
+   "venue": "",
+   "score": 78
+  },
+  {
    "id": "todaytix-44904",
    "source": "todaytix",
    "title": "Ebony Scrooge",
@@ -956,30 +980,6 @@
    "expires": "2026-12-13T23:59:00Z",
    "venue": "London",
    "score": 78
-  },
-  {
-   "id": "hukd-5056768",
-   "source": "hukd",
-   "title": "Cineworld £5 Tuesdays for Tesco Clubcard members. Up to four £5 tickets per transaction",
-   "subtitle": "Tesco",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "295°"
-   ],
-   "merchant": "Tesco",
-   "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
-   "image": "https://images.hotukdeals.com/threads/raw/Z5ylW/5056768_1/re/768x768/qt/60/5056768_1.jpg",
-   "price": 5,
-   "priceText": "£5",
-   "discount": null,
-   "code": "",
-   "heat": 294.8,
-   "rating": null,
-   "published": "2026-12-05T10:13:17Z",
-   "expires": null,
-   "venue": "",
-   "score": 77
   },
   {
    "id": "todaytix-23350",
@@ -2258,7 +2258,7 @@
    "category": "cinema",
    "kind": "voucher",
    "badges": [
-    "820°",
+    "832°",
     "25% off"
    ],
    "merchant": "Cineworld",
@@ -2268,7 +2268,7 @@
    "priceText": "",
    "discount": 25,
    "code": "",
-   "heat": 820.2,
+   "heat": 832.2,
    "rating": null,
    "published": "2026-12-04T05:19:21Z",
    "expires": "2026-12-25T23:59:00Z",
