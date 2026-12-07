@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-06T17:59:17Z",
+ "generatedAt": "2026-12-07T00:23:13Z",
  "sources": [
   {
    "id": "olt",
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 21,
+   "count": 19,
    "errors": []
   },
   {
@@ -95,7 +95,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "1120°",
+    "1121°",
     "FREE"
    ],
    "merchant": "Science Museum",
@@ -105,7 +105,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 1119.6,
+   "heat": 1120.6,
    "rating": null,
    "published": "2026-12-03T19:49:56Z",
    "expires": null,
@@ -518,7 +518,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2468°"
+    "2471°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -527,7 +527,7 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2468.1,
+   "heat": 2470.9,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
@@ -815,7 +815,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "419°"
+    "429°"
    ],
    "merchant": "Tesco",
    "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
@@ -824,7 +824,7 @@
    "priceText": "£5",
    "discount": null,
    "code": "",
-   "heat": 419.4,
+   "heat": 429.2,
    "rating": null,
    "published": "2026-12-05T10:13:17Z",
    "expires": null,
@@ -1049,6 +1049,30 @@
    "expires": null,
    "venue": "London County Hall, London",
    "score": 77
+  },
+  {
+   "id": "hukd-5057258",
+   "source": "hukd",
+   "title": "The ARC Cinema - Family Pass - Great Yarmouth",
+   "subtitle": "Planet Offers",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "186°"
+   ],
+   "merchant": "Planet Offers",
+   "url": "https://www.hotukdeals.com/deals/the-arc-cinema-family-pass-the-arc-cinema-family-pass-5057258",
+   "image": "https://images.hotukdeals.com/threads/raw/PHia9/5057258_1/re/768x768/qt/60/5057258_1.jpg",
+   "price": 9.9,
+   "priceText": "£9.90",
+   "discount": null,
+   "code": "",
+   "heat": 185.8,
+   "rating": null,
+   "published": "2026-12-06T08:25:41Z",
+   "expires": null,
+   "venue": "",
+   "score": 76
   },
   {
    "id": "todaytix-333",
@@ -1584,30 +1608,6 @@
    "score": 75
   },
   {
-   "id": "hukd-5057258",
-   "source": "hukd",
-   "title": "The ARC Cinema - Family Pass - Great Yarmouth",
-   "subtitle": "Planet Offers",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "147°"
-   ],
-   "merchant": "Planet Offers",
-   "url": "https://www.hotukdeals.com/deals/the-arc-cinema-family-pass-the-arc-cinema-family-pass-5057258",
-   "image": "https://images.hotukdeals.com/threads/raw/PHia9/5057258_1/re/768x768/qt/60/5057258_1.jpg",
-   "price": 9.9,
-   "priceText": "£9.90",
-   "discount": null,
-   "code": "",
-   "heat": 147.2,
-   "rating": null,
-   "published": "2026-12-06T08:25:41Z",
-   "expires": null,
-   "venue": "",
-   "score": 75
-  },
-  {
    "id": "todaytix-45692",
    "source": "todaytix",
    "title": "The Afronauts",
@@ -1729,30 +1729,6 @@
    "score": 75
   },
   {
-   "id": "hukd-5044540",
-   "source": "hukd",
-   "title": "2 Cineworld tickets + 1 Extra Free via Three+ Rewards App",
-   "subtitle": "Three",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "187°"
-   ],
-   "merchant": "Three",
-   "url": "https://www.hotukdeals.com/deals/2-cineworld-tickets-1-extra-free-5044540",
-   "image": "https://images.hotukdeals.com/threads/raw/CppJD/5044540_1/re/768x768/qt/60/5044540_1.jpg",
-   "price": 10,
-   "priceText": "£10",
-   "discount": null,
-   "code": "",
-   "heat": 187.0,
-   "rating": null,
-   "published": "2026-11-23T18:41:43Z",
-   "expires": "2026-12-06T23:59:00Z",
-   "venue": "",
-   "score": 74
-  },
-  {
    "id": "hukd-5049390",
    "source": "hukd",
    "title": "Ticketmaster Black Friday 2 for 1 or 50% off offers",
@@ -1774,30 +1750,6 @@
    "rating": null,
    "published": "2026-11-27T09:57:34Z",
    "expires": null,
-   "venue": "",
-   "score": 74
-  },
-  {
-   "id": "hukd-5040648",
-   "source": "hukd",
-   "title": "£5 Cinema Tickets - Dune Part One or Part Two - All Seats (Including iSense, Laser, VIP Beds & Recliners) 4th & 6th Dec",
-   "subtitle": "ODEON",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "286°"
-   ],
-   "merchant": "ODEON",
-   "url": "https://www.hotukdeals.com/deals/ps5-cinema-tickets-dune-part-one-two-all-seats-including-isense-laser-vip-beds-recliners-5040648",
-   "image": "https://images.hotukdeals.com/threads/raw/lsj7l/5040648_1/re/768x768/qt/60/5040648_1.jpg",
-   "price": 5,
-   "priceText": "£5",
-   "discount": null,
-   "code": "",
-   "heat": 286.1,
-   "rating": null,
-   "published": "2026-11-20T13:34:10Z",
-   "expires": "2026-12-06T23:59:00Z",
    "venue": "",
    "score": 74
   },
@@ -2187,8 +2139,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/47170-scrooge-a-cirque-extravaganza",
    "image": "https://images.ctfassets.net/6pezt69ih962/7IENc4YdhPpquxr9rkrO7S/7720468e4583787c8abfd750cdae8033/TTG1.jpg?w=400&h=400&fit=fill",
-   "price": 29.99,
-   "priceText": "from £29.99",
+   "price": 49.99,
+   "priceText": "from £49.99",
    "discount": null,
    "code": "",
    "heat": null,
