@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T04:28:28Z",
+ "generatedAt": "2026-12-08T18:46:48Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 36,
+   "count": 37,
    "errors": []
   },
   {
@@ -17,7 +17,7 @@
    "url": "https://www.todaytix.com/london",
    "about": "A major official ticket seller — discounts, daily £ Rush seats, Lottery tickets and no-fee offers.",
    "ok": true,
-   "count": 49,
+   "count": 51,
    "errors": []
   },
   {
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 22,
+   "count": 25,
    "errors": []
   },
   {
@@ -95,7 +95,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "1123°",
+    "1125°",
     "FREE"
    ],
    "merchant": "Science Museum",
@@ -105,7 +105,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 1122.9,
+   "heat": 1125.1,
    "rating": null,
    "published": "2026-12-03T19:49:56Z",
    "expires": null,
@@ -161,31 +161,6 @@
    "expires": "2027-04-10T23:59:00Z",
    "venue": "London",
    "score": 88
-  },
-  {
-   "id": "hukd-5045684",
-   "source": "hukd",
-   "title": "Free Cinema screening for Dune part 3 at Cineworld via Tesco email invite selected accounts",
-   "subtitle": "Tesco",
-   "category": "cinema",
-   "kind": "free",
-   "badges": [
-    "410°",
-    "FREE"
-   ],
-   "merchant": "Tesco",
-   "url": "https://www.hotukdeals.com/deals/free-cinema-screening-for-dune-part-3-at-cineworld-via-tesco-email-invite-5045684",
-   "image": "https://images.hotukdeals.com/threads/raw/vtKYN/5045684_1/re/768x768/qt/60/5045684_1.jpg",
-   "price": null,
-   "priceText": "FREE",
-   "discount": null,
-   "code": "",
-   "heat": 410.1,
-   "rating": null,
-   "published": "2026-11-24T17:18:30Z",
-   "expires": null,
-   "venue": "",
-   "score": 87
   },
   {
    "id": "olt-oliver-111446304",
@@ -263,6 +238,31 @@
    "score": 87
   },
   {
+   "id": "hukd-5045684",
+   "source": "hukd",
+   "title": "Free Cinema screening for Dune part 3 at Cineworld via Tesco email invite selected accounts",
+   "subtitle": "Tesco",
+   "category": "cinema",
+   "kind": "free",
+   "badges": [
+    "410°",
+    "FREE"
+   ],
+   "merchant": "Tesco",
+   "url": "https://www.hotukdeals.com/deals/free-cinema-screening-for-dune-part-3-at-cineworld-via-tesco-email-invite-5045684",
+   "image": "https://images.hotukdeals.com/threads/raw/vtKYN/5045684_1/re/768x768/qt/60/5045684_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
+   "code": "",
+   "heat": 410.1,
+   "rating": null,
+   "published": "2026-11-24T17:18:30Z",
+   "expires": null,
+   "venue": "",
+   "score": 86
+  },
+  {
    "id": "olt-into-the-woods-111473840",
    "source": "olt",
    "title": "Into The Woods",
@@ -283,7 +283,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-14T23:59:00Z",
+   "expires": "2026-12-15T23:59:00Z",
    "venue": "London",
    "score": 86
   },
@@ -310,6 +310,31 @@
    "published": null,
    "expires": "2027-01-17T23:59:00Z",
    "venue": "London",
+   "score": 86
+  },
+  {
+   "id": "todaytix-47613",
+   "source": "todaytix",
+   "title": "Sherlock Holmes and the 12 Days of Christmas",
+   "subtitle": "Alexandra Palace",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 59%",
+    "Exclusive Offer"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/47613-sherlock-holmes-and-the-12-days-of-christmas",
+   "image": "https://images.ctfassets.net/6pezt69ih962/2XbDTfN5PR0d4jr9j4qhGR/0f082610116759c1c3af2f43f555925f/8741_18_SHERLOCK_Socials_1080x1080_V2.jpg?w=400&h=400&fit=fill",
+   "price": 22.0,
+   "priceText": "from £22",
+   "discount": 59,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-17T23:59:00Z",
+   "venue": "Alexandra Palace, London",
    "score": 86
   },
   {
@@ -507,7 +532,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-11T23:59:00Z",
+   "expires": "2026-12-15T23:59:00Z",
    "venue": "London",
    "score": 83
   },
@@ -568,7 +593,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2497°"
+    "2507°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -577,7 +602,7 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2496.8,
+   "heat": 2507.1,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
@@ -611,6 +636,56 @@
    "score": 81
   },
   {
+   "id": "hukd-5059485",
+   "source": "hukd",
+   "title": "Free Coke with Dune Part 3 or Avengers Doomsday in Odeon",
+   "subtitle": "ODEON",
+   "category": "cinema",
+   "kind": "free",
+   "badges": [
+    "39°",
+    "FREE"
+   ],
+   "merchant": "ODEON",
+   "url": "https://www.hotukdeals.com/vouchers/free-coke-with-dune-part-3-or-avengers-doomsday-in-odeon-5059485",
+   "image": "https://images.hotukdeals.com/threads/raw/P8Pkz/5059485_1/re/768x768/qt/60/5059485_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
+   "code": "",
+   "heat": 39.2,
+   "rating": null,
+   "published": "2026-12-08T18:08:36Z",
+   "expires": "2027-01-31T23:59:00Z",
+   "venue": "",
+   "score": 81
+  },
+  {
+   "id": "olt-rent-111473523",
+   "source": "olt",
+   "title": "Rent",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 44%",
+    "From £22.51"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/rent-111473523/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/05/6a0740e541c80e555922bed5_RENT_ATG_ON-SALE-ASSETS-MAY26_1920x1080-TITLE-TREATMENT-768x432.jpg",
+   "price": 22.51,
+   "priceText": "from £22.51",
+   "discount": 44,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-09T23:59:00Z",
+   "venue": "London",
+   "score": 81
+  },
+  {
    "id": "todaytix-36456",
    "source": "todaytix",
    "title": "The Hunger Games: On Stage",
@@ -624,7 +699,7 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/36456-the-hunger-games",
    "image": "https://images.ctfassets.net/6pezt69ih962/5AsPwIDheKTDPr9x3y0Yt0/9a7a947fde78926696ecaaa6cbb429ee/THG_TTG_KATNISS_ASSETS_1080x1080_Social.jpg?w=400&h=400&fit=fill",
-   "price": 29.0,
+   "price": 29,
    "priceText": "from £29",
    "discount": 50,
    "code": "",
@@ -656,7 +731,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-14T23:59:00Z",
+   "expires": "2026-12-15T23:59:00Z",
    "venue": "London",
    "score": 80
   },
@@ -754,7 +829,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-11T23:59:00Z",
+   "expires": "2026-12-15T23:59:00Z",
    "venue": "London",
    "score": 80
   },
@@ -872,7 +947,7 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/333-mousetrap",
    "image": "https://images.ctfassets.net/6pezt69ih962/2siJpAEYFgc7ZmX4SHN621/80d547cb1b8e0e13b5715b26dea56a4a/MT-NOV26-META-1080X1080-4cast__2_.jpg?w=400&h=400&fit=fill",
-   "price": 18.0,
+   "price": 18,
    "priceText": "from £18",
    "discount": 43,
    "code": "",
@@ -1020,8 +1095,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/23350-moulin-rouge-the-musical",
    "image": "https://images.ctfassets.net/6pezt69ih962/5HEjkirOrUFjdQq5xIaJDm/182a58a79ea363d878bf8f6d5895b845/MR-JAN25-BBs-TTG-1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 28.0,
-   "priceText": "from £28",
+   "price": 33.0,
+   "priceText": "from £33",
    "discount": null,
    "code": "",
    "heat": null,
@@ -1165,7 +1240,7 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/313-wicked",
    "image": "https://images.ctfassets.net/6pezt69ih962/6SLDDSfmqZpSJEtrPiIIt3/befbbe7e8a35763f695470b5031b108a/Wicked_LTW_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 28.0,
+   "price": 28,
    "priceText": "from £28",
    "discount": null,
    "code": "",
@@ -1249,6 +1324,32 @@
    "score": 76
   },
   {
+   "id": "todaytix-47801",
+   "source": "todaytix",
+   "title": "The Choir of Man",
+   "subtitle": "The Arts at Marble Arch Powered by TodayTix",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 41%",
+    "£25 Rush tickets",
+    "Special Offer"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/47801-the-choir-of-man",
+   "image": "https://images.ctfassets.net/6pezt69ih962/1EdA1OUE7wf1OIYBQJARPR/1c81af3659da06830bd9a5030d4314a4/8797_02_COM_1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": 41,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "The Arts at Marble Arch Powered by TodayTix, London",
+   "score": 76
+  },
+  {
    "id": "olt-titanique-111446286",
    "source": "olt",
    "title": "Titaníque",
@@ -1272,6 +1373,31 @@
    "expires": "2026-12-13T23:59:00Z",
    "venue": "London",
    "score": 76
+  },
+  {
+   "id": "olt-cabaret-111429752",
+   "source": "olt",
+   "title": "Cabaret",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 33%",
+    "From £37.15"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/cabaret-111429752/",
+   "image": "https://officiallondontheatre.com/app/uploads/2021/11/1200x600-2-1-768x384.jpg",
+   "price": 37.15,
+   "priceText": "from £37.15",
+   "discount": 33,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-15T23:59:00Z",
+   "venue": "London",
+   "score": 75
   },
   {
    "id": "todaytix-37379",
@@ -1365,7 +1491,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": null,
+   "expires": "2027-01-10T23:59:00Z",
    "venue": "The Other Palace - Main Theatre, London",
    "score": 75
   },
@@ -1722,7 +1848,7 @@
    ],
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/29263-stranger-things-the-first-shadow",
-   "image": "https://images.ctfassets.net/6pezt69ih962/5v27KBqrCj9XpNtrn7Y2k2/5dfec6890a9fd17f760dbf57f7e0cf85/PRJONE25_Q4_021_TTG_Minimum_1080x1080_AW__2_.jpg?w=400&h=400&fit=fill",
+   "image": "https://images.ctfassets.net/6pezt69ih962/3eiTe5t3ZSCIAvt8z5F7CP/3f30b9988d6c07f65634dc2947b25a71/Stranger-Things-LON-29263-Poster-Square.jpg?w=400&h=400&fit=fill",
    "price": 25.0,
    "priceText": "from £25",
    "discount": null,
@@ -1781,30 +1907,6 @@
    "published": null,
    "expires": "2026-12-12T23:59:00Z",
    "venue": "London",
-   "score": 75
-  },
-  {
-   "id": "todaytix-47801",
-   "source": "todaytix",
-   "title": "The Choir of Man",
-   "subtitle": "The Arts at Marble Arch Powered by TodayTix",
-   "category": "theatre",
-   "kind": "rush",
-   "badges": [
-    "£25 Rush tickets"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/47801-the-choir-of-man",
-   "image": "https://images.ctfassets.net/6pezt69ih962/1EdA1OUE7wf1OIYBQJARPR/1c81af3659da06830bd9a5030d4314a4/8797_02_COM_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 25.0,
-   "priceText": "from £25",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "The Arts at Marble Arch Powered by TodayTix, London",
    "score": 75
   },
   {
@@ -1879,31 +1981,6 @@
    "expires": null,
    "venue": "",
    "score": 74
-  },
-  {
-   "id": "olt-cabaret-111429752",
-   "source": "olt",
-   "title": "Cabaret",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 30%",
-    "From £37.15"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/cabaret-111429752/",
-   "image": "https://officiallondontheatre.com/app/uploads/2021/11/1200x600-2-1-768x384.jpg",
-   "price": 37.15,
-   "priceText": "from £37.15",
-   "discount": 30,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-09T23:59:00Z",
-   "venue": "London",
-   "score": 73
   },
   {
    "id": "todaytix-48724",
@@ -2156,31 +2233,6 @@
    "score": 73
   },
   {
-   "id": "hukd-5058087",
-   "source": "hukd",
-   "title": "30% off Cineworld Unlimited 12 month membership w/ unique code via Unidays (new members) + further 15% off w/ gift cards",
-   "subtitle": "Cineworld",
-   "category": "cinema",
-   "kind": "voucher",
-   "badges": [
-    "511°",
-    "30% off"
-   ],
-   "merchant": "Cineworld",
-   "url": "https://www.hotukdeals.com/vouchers/30-off-cineworld-unlimited-12-month-membership-w-unique-code-new-members-further-15-off-w-gift-cards-5058087",
-   "image": "https://images.hotukdeals.com/threads/raw/RkRpB/5058087_1/re/768x768/qt/60/5058087_1.jpg",
-   "price": null,
-   "priceText": "",
-   "discount": 30,
-   "code": "",
-   "heat": 511.2,
-   "rating": null,
-   "published": "2026-12-07T10:21:22Z",
-   "expires": "2026-12-20T23:59:00Z",
-   "venue": "",
-   "score": 72
-  },
-  {
    "id": "olt-hadestown-111440588",
    "source": "olt",
    "title": "Hadestown",
@@ -2226,7 +2278,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-10T23:59:00Z",
+   "expires": "2026-12-15T23:59:00Z",
    "venue": "London",
    "score": 72
   },
@@ -2254,6 +2306,31 @@
    "expires": "2026-12-12T23:59:00Z",
    "venue": "London",
    "score": 72
+  },
+  {
+   "id": "hukd-5059489",
+   "source": "hukd",
+   "title": "50% off - Jack Whitehall - Cheltenham racecourse from £20.50 + booking fee - 29th December",
+   "subtitle": "Ticketmaster UK",
+   "category": "music",
+   "kind": "deal",
+   "badges": [
+    "10°",
+    "50% off"
+   ],
+   "merchant": "Ticketmaster UK",
+   "url": "https://www.hotukdeals.com/deals/50-off-jack-whitehall-cheltenham-racecourse-from-ps2050-295lth-december-5059489",
+   "image": "https://images.hotukdeals.com/threads/raw/KWv84/5059489_1/re/768x768/qt/60/5059489_1.jpg",
+   "price": 20.5,
+   "priceText": "£20.50",
+   "discount": 50,
+   "code": "",
+   "heat": 9.6,
+   "rating": null,
+   "published": "2026-12-08T18:18:57Z",
+   "expires": null,
+   "venue": "",
+   "score": 71
   },
   {
    "id": "hukd-4962031",
@@ -2305,6 +2382,30 @@
    "score": 70
   },
   {
+   "id": "todaytix-46365",
+   "source": "todaytix",
+   "title": "Death Note: The Musical",
+   "subtitle": "Barbican Centre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special Offer"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/46365-death-note-the-musical",
+   "image": "https://images.ctfassets.net/6pezt69ih962/2Bh8oEVq5SAlU4IBup2mOv/53f75990e080c3dd13b126c1840b0b00/DN_TODAYTIX_ASSETS_UPDATE_1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 33.0,
+   "priceText": "from £33",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-05-15T23:59:00Z",
+   "venue": "Barbican Centre, London",
+   "score": 70
+  },
+  {
    "id": "hukd-5013201",
    "source": "hukd",
    "title": "Odeon Kids Screenings (£0.90 When You Book Online and in Cinema as a Extras Plus Member)",
@@ -2341,8 +2442,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/47170-scrooge-a-cirque-extravaganza",
    "image": "https://images.ctfassets.net/6pezt69ih962/7IENc4YdhPpquxr9rkrO7S/7720468e4583787c8abfd750cdae8033/TTG1.jpg?w=400&h=400&fit=fill",
-   "price": 29.99,
-   "priceText": "from £29.99",
+   "price": 49.99,
+   "priceText": "from £49.99",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2402,6 +2503,31 @@
    "score": 68
   },
   {
+   "id": "hukd-5059439",
+   "source": "hukd",
+   "title": "2-for-1 Cinderella Tickets (Select Performances) W/Code",
+   "subtitle": "Octagon Theatre Bolton",
+   "category": "theatre",
+   "kind": "voucher",
+   "badges": [
+    "4°",
+    "50% off"
+   ],
+   "merchant": "Octagon Theatre Bolton",
+   "url": "https://www.hotukdeals.com/vouchers/2-for-1-cinderella-tickets-select-performances-5059439",
+   "image": "https://images.hotukdeals.com/threads/raw/sqNyF/5059439_1/re/768x768/qt/60/5059439_1.jpg",
+   "price": null,
+   "priceText": "",
+   "discount": 50,
+   "code": "",
+   "heat": 3.6,
+   "rating": null,
+   "published": "2026-12-08T17:19:34Z",
+   "expires": null,
+   "venue": "",
+   "score": 67
+  },
+  {
    "id": "hukd-5019107",
    "source": "hukd",
    "title": "Cinema tickets at Showcase Cinema de Lux Paisley or Coatbridge",
@@ -2424,6 +2550,31 @@
    "expires": "2026-12-31T23:59:00Z",
    "venue": "",
    "score": 67
+  },
+  {
+   "id": "olt-six-vaudeville-theatre-111428236",
+   "source": "olt",
+   "title": "Six",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 18%",
+    "From £37.50"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/six-vaudeville-theatre-111428236/",
+   "image": "https://officiallondontheatre.com/app/uploads/2021/07/SIX26045_SOLT_1200x600pxls-768x384.jpg",
+   "price": 37.5,
+   "priceText": "from £37.50",
+   "discount": 18,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-11T23:59:00Z",
+   "venue": "London",
+   "score": 66
   },
   {
    "id": "olt-taylor-mac-holiday-sauce-111478940",
@@ -2483,7 +2634,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "260°",
+    "305°",
     "20% off"
    ],
    "merchant": "Tesco Gift Cards",
@@ -2493,12 +2644,36 @@
    "priceText": "£8",
    "discount": 20,
    "code": "",
-   "heat": 259.6,
+   "heat": 304.8,
    "rating": null,
    "published": "2026-12-07T10:17:40Z",
    "expires": "2026-12-20T23:59:00Z",
    "venue": "",
    "score": 64
+  },
+  {
+   "id": "hukd-4982531",
+   "source": "hukd",
+   "title": "College and university students tickets (Limited number - first come, first served basis)",
+   "subtitle": "Octagon Theatre Bolton",
+   "category": "theatre",
+   "kind": "deal",
+   "badges": [
+    "56°"
+   ],
+   "merchant": "Octagon Theatre Bolton",
+   "url": "https://www.hotukdeals.com/deals/ps8-theatre-tickets-at-the-octagon-bolton-4982531",
+   "image": "https://images.hotukdeals.com/threads/raw/161Cu/4982531_1/re/768x768/qt/60/4982531_1.jpg",
+   "price": 8,
+   "priceText": "£8",
+   "discount": null,
+   "code": "",
+   "heat": 55.8,
+   "rating": null,
+   "published": "2026-09-16T09:14:36Z",
+   "expires": null,
+   "venue": "",
+   "score": 62
   },
   {
    "id": "hukd-5024934",
@@ -2522,7 +2697,7 @@
    "published": "2026-11-06T15:49:52Z",
    "expires": "2026-12-31T23:59:00Z",
    "venue": "",
-   "score": 63
+   "score": 62
   },
   {
    "id": "hukd-4989981",
@@ -2574,31 +2749,6 @@
    "score": 60
   },
   {
-   "id": "olt-now-you-see-me-live-111471661",
-   "source": "olt",
-   "title": "Now You See Me Live",
-   "subtitle": "Entertainment",
-   "category": "comedy",
-   "kind": "offer",
-   "badges": [
-    "Save up to 8%",
-    "From £35"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/now-you-see-me-live-111471661/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/04/NYSM26_Q4_017_TB-Announcement-Ticket-Agent-Buttons_Updated-Image-LTD-1200x600-AW-Copy-768x384.jpg",
-   "price": 35.0,
-   "priceText": "from £35",
-   "discount": 8,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
-   "score": 60
-  },
-  {
    "id": "hukd-5034629",
    "source": "hukd",
    "title": "10 Night China Ice Adventure | 7 Nights - Donglong Hotel W/Breakfast | Optional Harbin Ice & Snow Festival Tickets - 2 Adults - 15-24 Jan 27",
@@ -2644,7 +2794,7 @@
    "published": "2026-11-21T10:03:10Z",
    "expires": null,
    "venue": "",
-   "score": 58
+   "score": 57
   },
   {
    "id": "hukd-4973296",
@@ -2768,30 +2918,6 @@
    "score": 48
   },
   {
-   "id": "news-national-lottery-s-big-night-of-musicals-returns-to-manchester-in-2027",
-   "source": "news",
-   "title": "National Lottery’s Big Night of Musicals returns to Manchester in 2027",
-   "subtitle": "Theatre Weekly",
-   "category": "theatre",
-   "kind": "news",
-   "badges": [
-    "Theatre Weekly"
-   ],
-   "merchant": "Theatre Weekly",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3pGTHUyS3dKdmhpN2V6LV84VnFNWXdqRXVTbWxEU0MxYWQ1UkkzNmVDOEQ1RlV3bGcxSFl1cXdGTE9mdW1peGZKOE9GNTlvXzVCNV9mOHQ0eS14a2MtNzFxaDl5LUhSWnVZTW5Kc0xfcFJIeVpwNmYtZGZfU1JPdFE1RVhodEFhLUtaaURna2JOY0FnR3ZZcDM4dm8?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-01T13:42:22Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
    "id": "news-odeon-cinema-hack-gets-two-tickets-for-2-76-each-this-weekend",
    "source": "news",
    "title": "Odeon cinema hack gets two tickets for £2.76 each this weekend",
@@ -2838,6 +2964,30 @@
    "expires": null,
    "venue": "",
    "score": 48
+  },
+  {
+   "id": "news-sky-s-best-black-friday-2026-deals-with-100s-off-tv-sky-sports-apple-and-samsung",
+   "source": "news",
+   "title": "Sky's Best Black Friday 2026 deals with £100s off TV, Sky Sports, Apple and Samsung",
+   "subtitle": "Daily Record",
+   "category": "cinema",
+   "kind": "news",
+   "badges": [
+    "Daily Record"
+   ],
+   "merchant": "Daily Record",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORlNHYmtPYUQ5YlVNOEZ1dnMxSXVZTjNXVmZmZ2h0cGdNN3pWOG8yUEtMOUp5WHRNOTBjZlI4WHV4R2hqSUZqUDlHVHo2dHJXRm9jWEhtR0dTZHE0RXVlODZBcG9zcGJpekdqOW5mVXR3aTRvb1c0cEdZc2RUREhUTmtR0gGHAUFVX3lxTE83dVB0aUFmQVMyZEpXUzlHNGZFZm5peFdXblVxV0EwbWwyNC1yUklXQm9lWS1JN0RUN1pVRWdsT0xGZWFlSEp6a2l4clVFcjVRZl9YelZwTDhWdTBIWENIUEVVMTJCdWdwZjd6TGtjUm50TVNjRHF5dWRBWHZqQkdGdXphenlROA?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-11-27T08:00:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 47
   }
  ]
 }
