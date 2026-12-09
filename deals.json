@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T18:46:48Z",
+ "generatedAt": "2026-12-09T05:55:29Z",
  "sources": [
   {
    "id": "olt",
@@ -34,9 +34,11 @@
    "name": "News",
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
-   "ok": true,
-   "count": 6,
-   "errors": []
+   "ok": false,
+   "count": 0,
+   "errors": [
+    "headlines: HTTP Error 503: Service Unavailable"
+   ]
   }
  ],
  "categories": [
@@ -70,7 +72,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "2342°",
+    "2344°",
     "FREE"
    ],
    "merchant": "Tesco",
@@ -80,7 +82,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 2341.8,
+   "heat": 2343.6,
    "rating": null,
    "published": "2026-11-24T17:33:53Z",
    "expires": null,
@@ -389,6 +391,31 @@
    "score": 84
   },
   {
+   "id": "hukd-5059485",
+   "source": "hukd",
+   "title": "Free Coke when you purchase any Avengers: Doomsday or Dune: Part Three Combo.with Dune Part 3 or Avengers Doomsday in Odeon",
+   "subtitle": "ODEON",
+   "category": "cinema",
+   "kind": "free",
+   "badges": [
+    "92°",
+    "FREE"
+   ],
+   "merchant": "ODEON",
+   "url": "https://www.hotukdeals.com/vouchers/free-coke-with-dune-part-3-or-avengers-doomsday-in-odeon-5059485",
+   "image": "https://images.hotukdeals.com/threads/raw/P8Pkz/5059485_1/re/768x768/qt/60/5059485_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
+   "code": "",
+   "heat": 91.6,
+   "rating": null,
+   "published": "2026-12-08T18:08:36Z",
+   "expires": "2027-01-31T23:59:00Z",
+   "venue": "",
+   "score": 84
+  },
+  {
    "id": "olt-les-miserables-76782",
    "source": "olt",
    "title": "Les Misérables",
@@ -636,31 +663,6 @@
    "score": 81
   },
   {
-   "id": "hukd-5059485",
-   "source": "hukd",
-   "title": "Free Coke with Dune Part 3 or Avengers Doomsday in Odeon",
-   "subtitle": "ODEON",
-   "category": "cinema",
-   "kind": "free",
-   "badges": [
-    "39°",
-    "FREE"
-   ],
-   "merchant": "ODEON",
-   "url": "https://www.hotukdeals.com/vouchers/free-coke-with-dune-part-3-or-avengers-doomsday-in-odeon-5059485",
-   "image": "https://images.hotukdeals.com/threads/raw/P8Pkz/5059485_1/re/768x768/qt/60/5059485_1.jpg",
-   "price": null,
-   "priceText": "FREE",
-   "discount": null,
-   "code": "",
-   "heat": 39.2,
-   "rating": null,
-   "published": "2026-12-08T18:08:36Z",
-   "expires": "2027-01-31T23:59:00Z",
-   "venue": "",
-   "score": 81
-  },
-  {
    "id": "olt-rent-111473523",
    "source": "olt",
    "title": "Rent",
@@ -699,7 +701,7 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/36456-the-hunger-games",
    "image": "https://images.ctfassets.net/6pezt69ih962/5AsPwIDheKTDPr9x3y0Yt0/9a7a947fde78926696ecaaa6cbb429ee/THG_TTG_KATNISS_ASSETS_1080x1080_Social.jpg?w=400&h=400&fit=fill",
-   "price": 29,
+   "price": 29.0,
    "priceText": "from £29",
    "discount": 50,
    "code": "",
@@ -947,7 +949,7 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/333-mousetrap",
    "image": "https://images.ctfassets.net/6pezt69ih962/2siJpAEYFgc7ZmX4SHN621/80d547cb1b8e0e13b5715b26dea56a4a/MT-NOV26-META-1080X1080-4cast__2_.jpg?w=400&h=400&fit=fill",
-   "price": 18,
+   "price": 18.0,
    "priceText": "from £18",
    "discount": 43,
    "code": "",
@@ -1240,7 +1242,7 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/313-wicked",
    "image": "https://images.ctfassets.net/6pezt69ih962/6SLDDSfmqZpSJEtrPiIIt3/befbbe7e8a35763f695470b5031b108a/Wicked_LTW_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 28,
+   "price": 28.0,
    "priceText": "from £28",
    "discount": null,
    "code": "",
@@ -2116,13 +2118,13 @@
    "kind": "offer",
    "badges": [
     "Special offer",
-    "From £33"
+    "From £32"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/one-day-the-musical-111474125/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/06/One-Day-v2-1200-x-600-768x384.jpg",
-   "price": 33.0,
-   "priceText": "from £33",
+   "price": 32.0,
+   "priceText": "from £32",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2233,6 +2235,31 @@
    "score": 73
   },
   {
+   "id": "hukd-5059489",
+   "source": "hukd",
+   "title": "50% off - Jack Whitehall - Cheltenham racecourse from £20.50 + booking fee - 29th December",
+   "subtitle": "Ticketmaster UK",
+   "category": "music",
+   "kind": "deal",
+   "badges": [
+    "16°",
+    "50% off"
+   ],
+   "merchant": "Ticketmaster UK",
+   "url": "https://www.hotukdeals.com/deals/50-off-jack-whitehall-cheltenham-racecourse-from-ps2050-295lth-december-5059489",
+   "image": "https://images.hotukdeals.com/threads/raw/KWv84/5059489_1/re/768x768/qt/60/5059489_1.jpg",
+   "price": 20.5,
+   "priceText": "£20.50",
+   "discount": 50,
+   "code": "",
+   "heat": 15.7,
+   "rating": null,
+   "published": "2026-12-08T18:18:57Z",
+   "expires": null,
+   "venue": "",
+   "score": 72
+  },
+  {
    "id": "olt-hadestown-111440588",
    "source": "olt",
    "title": "Hadestown",
@@ -2266,13 +2293,13 @@
    "kind": "offer",
    "badges": [
     "Save up to 29%",
-    "From £27.39"
+    "From £32.27"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/moulin-rouge-the-musical-tickets-111421793/",
    "image": "https://officiallondontheatre.com/app/uploads/2020/02/MR-JAN25-BBs-SOLT-1200x600-2-768x384.jpg",
-   "price": 27.39,
-   "priceText": "from £27.39",
+   "price": 32.27,
+   "priceText": "from £32.27",
    "discount": 29,
    "code": "",
    "heat": null,
@@ -2306,31 +2333,6 @@
    "expires": "2026-12-12T23:59:00Z",
    "venue": "London",
    "score": 72
-  },
-  {
-   "id": "hukd-5059489",
-   "source": "hukd",
-   "title": "50% off - Jack Whitehall - Cheltenham racecourse from £20.50 + booking fee - 29th December",
-   "subtitle": "Ticketmaster UK",
-   "category": "music",
-   "kind": "deal",
-   "badges": [
-    "10°",
-    "50% off"
-   ],
-   "merchant": "Ticketmaster UK",
-   "url": "https://www.hotukdeals.com/deals/50-off-jack-whitehall-cheltenham-racecourse-from-ps2050-295lth-december-5059489",
-   "image": "https://images.hotukdeals.com/threads/raw/KWv84/5059489_1/re/768x768/qt/60/5059489_1.jpg",
-   "price": 20.5,
-   "priceText": "£20.50",
-   "discount": 50,
-   "code": "",
-   "heat": 9.6,
-   "rating": null,
-   "published": "2026-12-08T18:18:57Z",
-   "expires": null,
-   "venue": "",
-   "score": 71
   },
   {
    "id": "hukd-4962031",
@@ -2454,6 +2456,31 @@
    "score": 70
   },
   {
+   "id": "hukd-5059439",
+   "source": "hukd",
+   "title": "2-for-1 Cinderella Tickets (Select Performances) W/Code",
+   "subtitle": "Octagon Theatre Bolton",
+   "category": "theatre",
+   "kind": "voucher",
+   "badges": [
+    "5°",
+    "50% off"
+   ],
+   "merchant": "Octagon Theatre Bolton",
+   "url": "https://www.hotukdeals.com/vouchers/2-for-1-cinderella-tickets-select-performances-5059439",
+   "image": "https://images.hotukdeals.com/threads/raw/sqNyF/5059439_1/re/768x768/qt/60/5059439_1.jpg",
+   "price": null,
+   "priceText": "",
+   "discount": 50,
+   "code": "",
+   "heat": 5.4,
+   "rating": null,
+   "published": "2026-12-08T17:19:34Z",
+   "expires": null,
+   "venue": "",
+   "score": 69
+  },
+  {
    "id": "hukd-5016365",
    "source": "hukd",
    "title": "Cineworld Adult Ticket Via Three Rewards location dependant",
@@ -2501,31 +2528,6 @@
    "expires": "2027-01-18T23:59:00Z",
    "venue": "London",
    "score": 68
-  },
-  {
-   "id": "hukd-5059439",
-   "source": "hukd",
-   "title": "2-for-1 Cinderella Tickets (Select Performances) W/Code",
-   "subtitle": "Octagon Theatre Bolton",
-   "category": "theatre",
-   "kind": "voucher",
-   "badges": [
-    "4°",
-    "50% off"
-   ],
-   "merchant": "Octagon Theatre Bolton",
-   "url": "https://www.hotukdeals.com/vouchers/2-for-1-cinderella-tickets-select-performances-5059439",
-   "image": "https://images.hotukdeals.com/threads/raw/sqNyF/5059439_1/re/768x768/qt/60/5059439_1.jpg",
-   "price": null,
-   "priceText": "",
-   "discount": 50,
-   "code": "",
-   "heat": 3.6,
-   "rating": null,
-   "published": "2026-12-08T17:19:34Z",
-   "expires": null,
-   "venue": "",
-   "score": 67
   },
   {
    "id": "hukd-5019107",
@@ -2634,7 +2636,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "305°",
+    "309°",
     "20% off"
    ],
    "merchant": "Tesco Gift Cards",
@@ -2644,7 +2646,7 @@
    "priceText": "£8",
    "discount": 20,
    "code": "",
-   "heat": 304.8,
+   "heat": 309.2,
    "rating": null,
    "published": "2026-12-07T10:17:40Z",
    "expires": "2026-12-20T23:59:00Z",
@@ -2844,150 +2846,6 @@
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Queen Elizabeth Hall - Southbank Centre, London",
    "score": 55
-  },
-  {
-   "id": "news-best-sky-stream-offers-for-december-2026-deals-and-tv-bundles-for-new-and-existi",
-   "source": "news",
-   "title": "Best Sky Stream offers for December 2026: Deals and TV bundles for new and existing Sky customers",
-   "subtitle": "Radio Times",
-   "category": "cinema",
-   "kind": "news",
-   "badges": [
-    "Radio Times"
-   ],
-   "merchant": "Radio Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGRJOC0xamhsU0tNUDhpYzJIMzIwaDlYWW5UdFVWRXdEQ2wyM1lFQjVsc3RIbWVETTBKb1FlRzdXdFE1WGZsNjg4eWd0LXRhN1R0X0FsQVd0MkczTHNQYVNIZnhKcDdSNU1tTGQ5bFZHVFp5THd5dU5iblZoZnY2U2R0ZmQ?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-02T08:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-how-to-get-cheap-thorpe-park-tickets-for-2027",
-   "source": "news",
-   "title": "How to get cheap Thorpe Park tickets for 2027",
-   "subtitle": "Radio Times",
-   "category": "cinema",
-   "kind": "news",
-   "badges": [
-    "Radio Times"
-   ],
-   "merchant": "Radio Times",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOSmprSUxibmxBTWE0aEs0ektlbXExU2JlR0s0MjRlcEZUVlZEbzk1NFpZaTBlMVFIOFFQbE5udW5mMFFlYVJLQzdVMmM0REZ3blhYUktMX0hBQmxaOFkxRVV3T2QzbW5mX1AtTGlpRDBTMDR4WWJwWExPVHN0RXM?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-02T08:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-national-lottery-s-big-night-of-musicals-is-coming-back-to-manchester-how-to-get",
-   "source": "news",
-   "title": "National Lottery's Big Night of Musicals is coming back to Manchester - how to get free tickets",
-   "subtitle": "Manchester Evening News",
-   "category": "theatre",
-   "kind": "news",
-   "badges": [
-    "Manchester Evening News"
-   ],
-   "merchant": "Manchester Evening News",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczdBQWlyYURidkx0SllkWmNHaDEtV2ZOMEpxUUFjRXEyVnFBb0h3Tl8tVHZrYXltYS1jUUh4aG96UkJyNV9HTDhQQkNVM0p4dkUwWVgxUEVXOWUtMXA5WWFiSFFTVjlUQ0JpbXduTmQ4bWJEOC1CNEZVUTVXVXRYZUZtcWctT0dacDVPZi1aTEwteW5vOVpFcjUySzdRSGp1aDlvUFRqQ29qTkHSAbABQVVfeXFMTUdOdUxBZWdaSTA5SUVyZHZUWlRUVy01NDNIWXRuV29qVXJWQ2NNdXlGSHFqZzZGUjRnUjFqdGx5b3E2eHg0eG5nVlRnQ3JMQ2w2TXV6LWpMbDFiSTJKOUswaWVwMjAyLXBKaTBVdVF0dmg2V0lsQW52RjIzTzd2RDl2QWl5M0ZIRXNaNVY4NTJkeG5YTUxORVhVakt6Y1plLTU3bFJsS1ZsZDRHdUJIOFM?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-01T09:13:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-odeon-cinema-hack-gets-two-tickets-for-2-76-each-this-weekend",
-   "source": "news",
-   "title": "Odeon cinema hack gets two tickets for £2.76 each this weekend",
-   "subtitle": "Manchester Evening News",
-   "category": "cinema",
-   "kind": "news",
-   "badges": [
-    "Manchester Evening News"
-   ],
-   "merchant": "Manchester Evening News",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGJEZGVFUFU5SldoeTEzYWl6Zk1sQ09PUHZ6ZDhMNDZ6ZUE3WTVJYmtRR3VXR3RyZGswa2ZoZDdLMHRBcjBPeURQV055cWJ4SlVTbnM0N2xXLTRzbUdGRDJPdHVSQW5IaG16QWNYVVdWeS13Tlg4QVVEd2dhZmJPdDBpdzhmVW5MTXBMa9IBkgFBVV95cUxPWm1uT1BERVg1bDU4UTh3U3ZKMnFxakkyQ0tlbGFPb2JObDJ3bUhfVkh3RkYzazFGbE1TUGJWZ0VfZW8xeDR0dU9hZlU5Qm1hbGQ3aUE2a3lrZmtFaFhfTGlRUHllWFY5dms0R1ZqTlZpZ29senk4RG5uX3ZnaEpzZFB5SnVBTGxXRGdQaHVBcjdxZw?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-05T09:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-this-charlie-and-the-chocolate-factory-musical-is-a-sumptuous-sugar-rush",
-   "source": "news",
-   "title": "This Charlie and the Chocolate Factory musical is a sumptuous sugar rush",
-   "subtitle": "The Telegraph",
-   "category": "theatre",
-   "kind": "news",
-   "badges": [
-    "The Telegraph"
-   ],
-   "merchant": "The Telegraph",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSUtMeHUwTDZuWWRJRFgzYmhQY18zSzBJWlJjVDZFelpXZzhONUR6XzZuZnRya3FDRjhvTnRQMWZlYTVRNGZLRE50dk9UOGdVU0dTOHJzeTZKVFJZZFFCUGt3T0ZoU2ZjREdJV2xJeWo1dGhPTVZ4OXFsTzVYSUxyeU8xTVFzalFqZ19oaDZVOUplT21MTmFZSHlPbmNkc0FwbUVhTUtJLWg?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-03T17:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-sky-s-best-black-friday-2026-deals-with-100s-off-tv-sky-sports-apple-and-samsung",
-   "source": "news",
-   "title": "Sky's Best Black Friday 2026 deals with £100s off TV, Sky Sports, Apple and Samsung",
-   "subtitle": "Daily Record",
-   "category": "cinema",
-   "kind": "news",
-   "badges": [
-    "Daily Record"
-   ],
-   "merchant": "Daily Record",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORlNHYmtPYUQ5YlVNOEZ1dnMxSXVZTjNXVmZmZ2h0cGdNN3pWOG8yUEtMOUp5WHRNOTBjZlI4WHV4R2hqSUZqUDlHVHo2dHJXRm9jWEhtR0dTZHE0RXVlODZBcG9zcGJpekdqOW5mVXR3aTRvb1c0cEdZc2RUREhUTmtR0gGHAUFVX3lxTE83dVB0aUFmQVMyZEpXUzlHNGZFZm5peFdXblVxV0EwbWwyNC1yUklXQm9lWS1JN0RUN1pVRWdsT0xGZWFlSEp6a2l4clVFcjVRZl9YelZwTDhWdTBIWENIUEVVMTJCdWdwZjd6TGtjUm50TVNjRHF5dWRBWHZqQkdGdXphenlROA?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-11-27T08:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 47
   }
  ]
 }
