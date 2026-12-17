@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T17:24:02Z",
+ "generatedAt": "2026-12-17T00:19:42Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 33,
+   "count": 28,
    "errors": []
   },
   {
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "errors": []
   },
   {
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "errors": []
   }
  ],
@@ -113,31 +113,6 @@
    "score": 90
   },
   {
-   "id": "olt-witness-for-the-prosecution-397188",
-   "source": "olt",
-   "title": "Witness For The Prosecution",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 65%",
-    "From £20"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
-   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
-   "price": 20.0,
-   "priceText": "from £20",
-   "discount": 65,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-09-19T23:59:00Z",
-   "venue": "London",
-   "score": 90
-  },
-  {
    "id": "olt-jack-and-the-beanstalk-111477429",
    "source": "olt",
    "title": "Jack And The Beanstalk",
@@ -159,31 +134,6 @@
    "rating": null,
    "published": null,
    "expires": "2027-01-10T23:59:00Z",
-   "venue": "London",
-   "score": 88
-  },
-  {
-   "id": "olt-sinatra-the-musical-111469026",
-   "source": "olt",
-   "title": "Sinatra The Musical",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 56%",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/sinatra-the-musical-111469026/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/02/SIN26_Q3_010_Post-Opening-Tickets-Agent-buttons_SOLT_1200x600px_AW-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 56,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-04-10T23:59:00Z",
    "venue": "London",
    "score": 88
   },
@@ -211,6 +161,32 @@
    "published": null,
    "expires": "2027-01-02T23:59:00Z",
    "venue": "Prince Edward Theatre, London",
+   "score": 87
+  },
+  {
+   "id": "todaytix-48548",
+   "source": "todaytix",
+   "title": "Jack and the Beanstalk",
+   "subtitle": "Emerald Theatre",
+   "category": "comedy",
+   "kind": "offer",
+   "badges": [
+    "Save 69%",
+    "£25 Rush tickets",
+    "Special Offer"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/48548-jack-and-the-beanstalk-emerald-theatre",
+   "image": "https://images.ctfassets.net/6pezt69ih962/YJisyT17oajl8I7L0Bwoz/bbb36a8bb90a05f5f322cf992d79bc1a/1080_x_1080.jpg?w=400&h=400&fit=fill",
+   "price": 20.0,
+   "priceText": "from £20",
+   "discount": 69,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-10T23:59:00Z",
+   "venue": "Emerald Theatre, London",
    "score": 87
   },
   {
@@ -489,31 +465,6 @@
    "score": 84
   },
   {
-   "id": "olt-the-mousetrap-92715",
-   "source": "olt",
-   "title": "The Mousetrap",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 49%",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-mousetrap-92715/",
-   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MT-SEPT26-SOLT-1200x600px-copy-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 49,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-19T23:59:00Z",
-   "venue": "London",
-   "score": 84
-  },
-  {
    "id": "hukd-5063622",
    "source": "hukd",
    "title": "A Very Happy Christmas - A Live Christmas Musical (Reserve a Free Ticket)",
@@ -713,32 +664,6 @@
    "score": 81
   },
   {
-   "id": "todaytix-46909",
-   "source": "todaytix",
-   "title": "High School Musical",
-   "subtitle": "Troubadour Wembley Park Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 49%",
-    "£30 Rush tickets",
-    "Exclusive Offer"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/46909-high-school-musical",
-   "image": "https://images.ctfassets.net/6pezt69ih962/6MF0mYticXwP8kXpli9IgI/70d2b1b142af7d1ff57c17a76eb82344/High_School_Musical_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 40.0,
-   "priceText": "from £40",
-   "discount": 49,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-03T23:59:00Z",
-   "venue": "Troubadour Wembley Park Theatre, London",
-   "score": 81
-  },
-  {
    "id": "hukd-5053888",
    "source": "hukd",
    "title": "Octopus energy rewards (Smart customers) - 2 for £8 movie tickets - Vue, Picture House or Cineworld",
@@ -746,7 +671,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2527°"
+    "2537°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -755,7 +680,7 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2527.1,
+   "heat": 2536.7,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
@@ -776,7 +701,7 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/36456-the-hunger-games",
    "image": "https://images.ctfassets.net/6pezt69ih962/5AsPwIDheKTDPr9x3y0Yt0/9a7a947fde78926696ecaaa6cbb429ee/THG_TTG_KATNISS_ASSETS_1080x1080_Social.jpg?w=400&h=400&fit=fill",
-   "price": 29,
+   "price": 29.0,
    "priceText": "from £29",
    "discount": 50,
    "code": "",
@@ -834,32 +759,6 @@
    "published": null,
    "expires": null,
    "venue": "Palace Theatre, London",
-   "score": 80
-  },
-  {
-   "id": "todaytix-48548",
-   "source": "todaytix",
-   "title": "Jack and the Beanstalk",
-   "subtitle": "Emerald Theatre",
-   "category": "comedy",
-   "kind": "offer",
-   "badges": [
-    "Save 48%",
-    "£25 Rush tickets",
-    "Special Offer"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/48548-jack-and-the-beanstalk-emerald-theatre",
-   "image": "https://images.ctfassets.net/6pezt69ih962/YJisyT17oajl8I7L0Bwoz/bbb36a8bb90a05f5f322cf992d79bc1a/1080_x_1080.jpg?w=400&h=400&fit=fill",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 48,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-10T23:59:00Z",
-   "venue": "Emerald Theatre, London",
    "score": 80
   },
   {
@@ -961,32 +860,6 @@
    "score": 80
   },
   {
-   "id": "todaytix-45447",
-   "source": "todaytix",
-   "title": "Oh, Mary!",
-   "subtitle": "Trafalgar Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 47%",
-    "£30 Rush tickets",
-    "Special Offer"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/45447-oh-mary",
-   "image": "https://images.ctfassets.net/6pezt69ih962/78Zp65WhwVqyf2aal7FV5r/32b9bcbfa5f1bedab08d97b84dc526fe/8838_03_OHM_Jane_TTG_1080x1080_v1.jpg?w=400&h=400&fit=fill",
-   "price": 33.0,
-   "priceText": "from £33",
-   "discount": 47,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "Trafalgar Theatre, London",
-   "score": 79
-  },
-  {
    "id": "olt-the-book-of-mormon-157833",
    "source": "olt",
    "title": "The Book Of Mormon",
@@ -1010,31 +883,6 @@
    "expires": "2026-12-23T23:59:00Z",
    "venue": "London",
    "score": 79
-  },
-  {
-   "id": "hukd-5016507",
-   "source": "hukd",
-   "title": "\"Discover\" films (incl Godzilla Minus: Zero) now free for Picturehouse Cinema Members",
-   "subtitle": "Picturehouse Cinemas",
-   "category": "cinema",
-   "kind": "free",
-   "badges": [
-    "158°",
-    "FREE"
-   ],
-   "merchant": "Picturehouse Cinemas",
-   "url": "https://www.hotukdeals.com/deals/discover-films-incl-godzilla-minus-zero-now-free-for-picturehouse-cinema-members-5016507",
-   "image": "https://images.hotukdeals.com/threads/raw/281Oe/5016507_1/re/768x768/qt/60/5016507_1.jpg",
-   "price": null,
-   "priceText": "FREE",
-   "discount": null,
-   "code": "",
-   "heat": 158.0,
-   "rating": null,
-   "published": "2026-10-28T21:24:56Z",
-   "expires": null,
-   "venue": "",
-   "score": 78
   },
   {
    "id": "todaytix-44904",
@@ -1070,13 +918,13 @@
    "kind": "offer",
    "badges": [
     "Save up to 39%",
-    "From £36"
+    "From £43.40"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
-   "price": 36.0,
-   "priceText": "from £36",
+   "price": 43.4,
+   "priceText": "from £43.40",
    "discount": 39,
    "code": "",
    "heat": null,
@@ -1112,29 +960,29 @@
    "score": 78
   },
   {
-   "id": "olt-speculations-111477147",
-   "source": "olt",
-   "title": "Speculations",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
+   "id": "hukd-5016507",
+   "source": "hukd",
+   "title": "\"Discover\" films (incl Godzilla Minus: Zero) now free for Picturehouse Cinema Members",
+   "subtitle": "Picturehouse Cinemas",
+   "category": "cinema",
+   "kind": "free",
    "badges": [
-    "Save up to 39%",
-    "From £13.65"
+    "158°",
+    "FREE"
    ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
-   "price": 13.65,
-   "priceText": "from £13.65",
-   "discount": 39,
+   "merchant": "Picturehouse Cinemas",
+   "url": "https://www.hotukdeals.com/deals/discover-films-incl-godzilla-minus-zero-now-free-for-picturehouse-cinema-members-5016507",
+   "image": "https://images.hotukdeals.com/threads/raw/281Oe/5016507_1/re/768x768/qt/60/5016507_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
    "code": "",
-   "heat": null,
+   "heat": 158.0,
    "rating": null,
-   "published": null,
-   "expires": "2027-01-17T23:59:00Z",
-   "venue": "London",
-   "score": 78
+   "published": "2026-10-28T21:24:56Z",
+   "expires": null,
+   "venue": "",
+   "score": 77
   },
   {
    "id": "hukd-5056768",
@@ -1282,31 +1130,6 @@
    "score": 77
   },
   {
-   "id": "olt-the-play-that-goes-wrong-228430",
-   "source": "olt",
-   "title": "The Play That Goes Wrong",
-   "subtitle": "Comedy, Family, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 38%",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-play-that-goes-wrong-228430/",
-   "image": "https://officiallondontheatre.com/app/uploads/2014/05/PT26078_OLT_1200x600pxls-768x384.jpg",
-   "price": 23.0,
-   "priceText": "from £23",
-   "discount": 38,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-16T23:59:00Z",
-   "venue": "London",
-   "score": 77
-  },
-  {
    "id": "todaytix-313",
    "source": "todaytix",
    "title": "Wicked",
@@ -1353,6 +1176,32 @@
    "expires": null,
    "venue": "London County Hall, London",
    "score": 77
+  },
+  {
+   "id": "todaytix-45447",
+   "source": "todaytix",
+   "title": "Oh, Mary!",
+   "subtitle": "Trafalgar Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 41%",
+    "£30 Rush tickets",
+    "Special Offer"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/45447-oh-mary",
+   "image": "https://images.ctfassets.net/6pezt69ih962/78Zp65WhwVqyf2aal7FV5r/32b9bcbfa5f1bedab08d97b84dc526fe/8838_03_OHM_Jane_TTG_1080x1080_v1.jpg?w=400&h=400&fit=fill",
+   "price": 33.0,
+   "priceText": "from £33",
+   "discount": 41,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "Trafalgar Theatre, London",
+   "score": 76
   },
   {
    "id": "todaytix-47801",
@@ -1622,6 +1471,30 @@
    "published": null,
    "expires": "2027-01-23T23:59:00Z",
    "venue": "Barbican Centre, London",
+   "score": 75
+  },
+  {
+   "id": "todaytix-46909",
+   "source": "todaytix",
+   "title": "High School Musical",
+   "subtitle": "Troubadour Wembley Park Theatre",
+   "category": "theatre",
+   "kind": "rush",
+   "badges": [
+    "£30 Rush tickets"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/46909-high-school-musical",
+   "image": "https://images.ctfassets.net/6pezt69ih962/6MF0mYticXwP8kXpli9IgI/70d2b1b142af7d1ff57c17a76eb82344/High_School_Musical_1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 30.0,
+   "priceText": "from £30",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-03T23:59:00Z",
+   "venue": "Troubadour Wembley Park Theatre, London",
    "score": 75
   },
   {
@@ -2015,31 +1888,6 @@
    "score": 74
   },
   {
-   "id": "olt-jesus-christ-superstar-111470377",
-   "source": "olt",
-   "title": "Jesus Christ Superstar",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Special offer",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/jesus-christ-superstar-111470377/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/03/8490_82_JCS_OLT_1200x600-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
-   "score": 73
-  },
-  {
    "id": "olt-mamma-mia-148257",
    "source": "olt",
    "title": "Mamma Mia!",
@@ -2055,6 +1903,31 @@
    "image": "https://officiallondontheatre.com/app/uploads/2012/07/MM-2026-10-xmas26-jetski-BB-63101SGA-SOLT-1200x600-1-768x384.jpg",
    "price": 20.5,
    "priceText": "from £20.50",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
+   "id": "olt-oh-mary-111465023",
+   "source": "olt",
+   "title": "Oh, Mary!",
+   "subtitle": "Comedy, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £29.50"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/oh-mary-111465023/",
+   "image": "https://officiallondontheatre.com/app/uploads/2025/10/Oh-Mary-1-768x384.jpeg",
+   "price": 29.5,
+   "priceText": "from £29.50",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2148,13 +2021,13 @@
    "kind": "offer",
    "badges": [
     "Special offer",
-    "From £28"
+    "From £32.50"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/wicked-73606/",
    "image": "https://officiallondontheatre.com/app/uploads/2008/04/Wicked-2025-10-TKTSBanner-600x1200-56210SA-Vis2-1-1-1-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
+   "price": 32.5,
+   "priceText": "from £32.50",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2728,6 +2601,31 @@
    "score": 65
   },
   {
+   "id": "hukd-5066955",
+   "source": "hukd",
+   "title": "Race Across The World: The Experience for Two In London's West End - W/Code",
+   "subtitle": "Red Letter Days",
+   "category": "theatre",
+   "kind": "voucher",
+   "badges": [
+    "48°",
+    "Code JINGLE25"
+   ],
+   "merchant": "Red Letter Days",
+   "url": "https://www.hotukdeals.com/deals/race-across-the-world-the-experience-for-two-in-londons-west-end-5066955",
+   "image": "https://images.hotukdeals.com/threads/raw/G9spr/5066955_1/re/768x768/qt/60/5066955_1.jpg",
+   "price": 45.6,
+   "priceText": "£45.60",
+   "discount": null,
+   "code": "JINGLE25",
+   "heat": 47.6,
+   "rating": null,
+   "published": "2026-12-16T20:17:53Z",
+   "expires": null,
+   "venue": "",
+   "score": 64
+  },
+  {
    "id": "hukd-5058084",
    "source": "hukd",
    "title": "20% Off ODEON, New Look & Wayfair eGift Cards - E.g. £10 Odeon gift card",
@@ -2748,6 +2646,30 @@
    "heat": 332.7,
    "rating": null,
    "published": "2026-12-07T10:17:40Z",
+   "expires": "2026-12-20T23:59:00Z",
+   "venue": "",
+   "score": 63
+  },
+  {
+   "id": "hukd-5066451",
+   "source": "hukd",
+   "title": "£25 VUE Physical Gift Card / £50 Card for £42.50",
+   "subtitle": "Amazon",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "87°"
+   ],
+   "merchant": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/vue-physical-gift-card-5066451",
+   "image": "https://images.hotukdeals.com/threads/raw/TSuoU/5066451_1/re/768x768/qt/60/5066451_1.jpg",
+   "price": 21.25,
+   "priceText": "£21.25",
+   "discount": null,
+   "code": "",
+   "heat": 87.0,
+   "rating": null,
+   "published": "2026-12-16T09:52:54Z",
    "expires": "2026-12-20T23:59:00Z",
    "venue": "",
    "score": 63
@@ -2799,30 +2721,6 @@
    "rating": null,
    "published": "2026-09-16T09:14:36Z",
    "expires": null,
-   "venue": "",
-   "score": 62
-  },
-  {
-   "id": "hukd-5066451",
-   "source": "hukd",
-   "title": "£25 VUE Physical Gift Card / £50 Card for £42.50",
-   "subtitle": "Amazon",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "80°"
-   ],
-   "merchant": "Amazon",
-   "url": "https://www.hotukdeals.com/deals/vue-physical-gift-card-5066451",
-   "image": "https://images.hotukdeals.com/threads/raw/TSuoU/5066451_1/re/768x768/qt/60/5066451_1.jpg",
-   "price": 21.25,
-   "priceText": "£21.25",
-   "discount": null,
-   "code": "",
-   "heat": 79.9,
-   "rating": null,
-   "published": "2026-12-16T09:52:54Z",
-   "expires": "2026-12-20T23:59:00Z",
    "venue": "",
    "score": 62
   },
@@ -2922,6 +2820,30 @@
    "expires": null,
    "venue": "",
    "score": 56
+  },
+  {
+   "id": "news-how-to-get-ella-langley-tickets-for-2027-uk-tour-as-final-pre-sale-goes-live",
+   "source": "news",
+   "title": "How to get Ella Langley tickets for 2027 UK tour as final pre-sale goes live",
+   "subtitle": "Radio Times",
+   "category": "music",
+   "kind": "news",
+   "badges": [
+    "Radio Times"
+   ],
+   "merchant": "Radio Times",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1acjR0WmRaMzZFeDdKei1Ud2J5R2tTRWJMdnMyZzdtdlkxYWlkRE8xNXNNZkVvcDJDRDIzQ2stMDBIV1h6dWVLdjNXYUtGTTRnd1RpNDRKcW9sSnRuN3UyY2pONHpDRVJMaEtvVGZhUlZjemhyZEdmS1NQaw?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-10T08:00:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 48
   },
   {
    "id": "news-odeon-cinema-hack-gets-two-tickets-for-2-76-each-this-weekend",
