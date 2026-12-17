@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T00:19:42Z",
+ "generatedAt": "2026-12-17T06:09:07Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 28,
+   "count": 33,
    "errors": []
   },
   {
@@ -34,9 +34,11 @@
    "name": "News",
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
-   "ok": true,
-   "count": 3,
-   "errors": []
+   "ok": false,
+   "count": 0,
+   "errors": [
+    "headlines: HTTP Error 429: Too Many Requests"
+   ]
   }
  ],
  "categories": [
@@ -113,6 +115,31 @@
    "score": 90
   },
   {
+   "id": "olt-witness-for-the-prosecution-397188",
+   "source": "olt",
+   "title": "Witness For The Prosecution",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 65%",
+    "From £20"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
+   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
+   "price": 20.0,
+   "priceText": "from £20",
+   "discount": 65,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-09-19T23:59:00Z",
+   "venue": "London",
+   "score": 90
+  },
+  {
    "id": "olt-jack-and-the-beanstalk-111477429",
    "source": "olt",
    "title": "Jack And The Beanstalk",
@@ -134,6 +161,31 @@
    "rating": null,
    "published": null,
    "expires": "2027-01-10T23:59:00Z",
+   "venue": "London",
+   "score": 88
+  },
+  {
+   "id": "olt-sinatra-the-musical-111469026",
+   "source": "olt",
+   "title": "Sinatra The Musical",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 56%",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/sinatra-the-musical-111469026/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/02/SIN26_Q3_010_Post-Opening-Tickets-Agent-buttons_SOLT_1200x600px_AW-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 56,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-04-10T23:59:00Z",
    "venue": "London",
    "score": 88
   },
@@ -462,6 +514,31 @@
    "published": null,
    "expires": "2027-01-24T23:59:00Z",
    "venue": "London Coliseum, London",
+   "score": 84
+  },
+  {
+   "id": "olt-the-mousetrap-92715",
+   "source": "olt",
+   "title": "The Mousetrap",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 49%",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-mousetrap-92715/",
+   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MT-SEPT26-SOLT-1200x600px-copy-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 49,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-19T23:59:00Z",
+   "venue": "London",
    "score": 84
   },
   {
@@ -957,6 +1034,31 @@
    "published": "2026-11-10T15:59:41Z",
    "expires": "2027-07-19T22:59:00Z",
    "venue": "",
+   "score": 78
+  },
+  {
+   "id": "olt-speculations-111477147",
+   "source": "olt",
+   "title": "Speculations",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 39%",
+    "From £13.65"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
+   "price": 13.65,
+   "priceText": "from £13.65",
+   "discount": 39,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-17T23:59:00Z",
+   "venue": "London",
    "score": 78
   },
   {
@@ -1651,8 +1753,7 @@
    "category": "theatre",
    "kind": "rush",
    "badges": [
-    "£30 Rush tickets",
-    "Special Offer"
+    "£30 Rush tickets"
    ],
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/47806-pride-bridge-theatre",
@@ -2021,13 +2122,13 @@
    "kind": "offer",
    "badges": [
     "Special offer",
-    "From £32.50"
+    "From £28"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/wicked-73606/",
    "image": "https://officiallondontheatre.com/app/uploads/2008/04/Wicked-2025-10-TKTSBanner-600x1200-56210SA-Vis2-1-1-1-768x384.jpg",
-   "price": 32.5,
-   "priceText": "from £32.50",
+   "price": 28.0,
+   "priceText": "from £28",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2209,6 +2310,31 @@
    "published": "2026-08-20T09:10:22Z",
    "expires": "2027-01-03T23:59:00Z",
    "venue": "",
+   "score": 71
+  },
+  {
+   "id": "olt-stranger-things-first-shadow-111441218",
+   "source": "olt",
+   "title": "Stranger Things: The First Shadow",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 27%",
+    "From £68"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/stranger-things-first-shadow-111441218/",
+   "image": "https://officiallondontheatre.com/app/uploads/2023/06/PRJONE26_Q4_008_SOLT-1200x600_AW-768x384.jpg",
+   "price": 68.0,
+   "priceText": "from £68",
+   "discount": 27,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-18T23:59:00Z",
+   "venue": "London",
    "score": 71
   },
   {
@@ -2608,7 +2734,7 @@
    "category": "theatre",
    "kind": "voucher",
    "badges": [
-    "48°",
+    "50°",
     "Code JINGLE25"
    ],
    "merchant": "Red Letter Days",
@@ -2618,7 +2744,7 @@
    "priceText": "£45.60",
    "discount": null,
    "code": "JINGLE25",
-   "heat": 47.6,
+   "heat": 49.6,
    "rating": null,
    "published": "2026-12-16T20:17:53Z",
    "expires": null,
@@ -2820,78 +2946,6 @@
    "expires": null,
    "venue": "",
    "score": 56
-  },
-  {
-   "id": "news-how-to-get-ella-langley-tickets-for-2027-uk-tour-as-final-pre-sale-goes-live",
-   "source": "news",
-   "title": "How to get Ella Langley tickets for 2027 UK tour as final pre-sale goes live",
-   "subtitle": "Radio Times",
-   "category": "music",
-   "kind": "news",
-   "badges": [
-    "Radio Times"
-   ],
-   "merchant": "Radio Times",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1acjR0WmRaMzZFeDdKei1Ud2J5R2tTRWJMdnMyZzdtdlkxYWlkRE8xNXNNZkVvcDJDRDIzQ2stMDBIV1h6dWVLdjNXYUtGTTRnd1RpNDRKcW9sSnRuN3UyY2pONHpDRVJMaEtvVGZhUlZjemhyZEdmS1NQaw?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-10T08:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
-   "id": "news-odeon-cinema-hack-gets-two-tickets-for-2-76-each-this-weekend",
-   "source": "news",
-   "title": "Odeon cinema hack gets two tickets for £2.76 each this weekend",
-   "subtitle": "Manchester Evening News",
-   "category": "cinema",
-   "kind": "news",
-   "badges": [
-    "Manchester Evening News"
-   ],
-   "merchant": "Manchester Evening News",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGJEZGVFUFU5SldoeTEzYWl6Zk1sQ09PUHZ6ZDhMNDZ6ZUE3WTVJYmtRR3VXR3RyZGswa2ZoZDdLMHRBcjBPeURQV055cWJ4SlVTbnM0N2xXLTRzbUdGRDJPdHVSQW5IaG16QWNYVVdWeS13Tlg4QVVEd2dhZmJPdDBpdzhmVW5MTXBMa9IBkgFBVV95cUxPWm1uT1BERVg1bDU4UTh3U3ZKMnFxakkyQ0tlbGFPb2JObDJ3bUhfVkh3RkYzazFGbE1TUGJWZ0VfZW8xeDR0dU9hZlU5Qm1hbGQ3aUE2a3lrZmtFaFhfTGlRUHllWFY5dms0R1ZqTlZpZ29senk4RG5uX3ZnaEpzZFB5SnVBTGxXRGdQaHVBcjdxZw?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-05T08:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 47
-  },
-  {
-   "id": "news-this-charlie-and-the-chocolate-factory-musical-is-a-sumptuous-sugar-rush",
-   "source": "news",
-   "title": "This Charlie and the Chocolate Factory musical is a sumptuous sugar rush",
-   "subtitle": "The Telegraph",
-   "category": "theatre",
-   "kind": "news",
-   "badges": [
-    "The Telegraph"
-   ],
-   "merchant": "The Telegraph",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSUtMeHUwTDZuWWRJRFgzYmhQY18zSzBJWlJjVDZFelpXZzhONUR6XzZuZnRya3FDRjhvTnRQMWZlYTVRNGZLRE50dk9UOGdVU0dTOHJzeTZKVFJZZFFCUGt3T0ZoU2ZjREdJV2xJeWo1dGhPTVZ4OXFsTzVYSUxyeU8xTVFzalFqZ19oaDZVOUplT21MTmFZSHlPbmNkc0FwbUVhTUtJLWg?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-03T08:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 47
   }
  ]
 }
