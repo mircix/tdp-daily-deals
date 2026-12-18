@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T00:46:27Z",
+ "generatedAt": "2026-12-18T09:50:17Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 38,
+   "count": 36,
    "errors": []
   },
   {
@@ -367,7 +367,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "151°",
+    "176°",
     "FREE"
    ],
    "merchant": "Cinematik",
@@ -377,7 +377,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 151.0,
+   "heat": 175.9,
    "rating": null,
    "published": "2026-12-17T16:12:32Z",
    "expires": "2027-01-19T23:59:00Z",
@@ -2215,30 +2215,6 @@
    "score": 75
   },
   {
-   "id": "hukd-5057258",
-   "source": "hukd",
-   "title": "The ARC Cinema - Family Pass - Great Yarmouth",
-   "subtitle": "Planet Offers",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "234°"
-   ],
-   "merchant": "Planet Offers",
-   "url": "https://www.hotukdeals.com/deals/the-arc-cinema-family-pass-the-arc-cinema-family-pass-5057258",
-   "image": "https://images.hotukdeals.com/threads/raw/PHia9/5057258_1/re/768x768/qt/60/5057258_1.jpg",
-   "price": 9.9,
-   "priceText": "£9.90",
-   "discount": null,
-   "code": "",
-   "heat": 234.2,
-   "rating": null,
-   "published": "2026-12-06T08:25:41Z",
-   "expires": null,
-   "venue": "",
-   "score": 75
-  },
-  {
    "id": "todaytix-45692",
    "source": "todaytix",
    "title": "The Afronauts",
@@ -2431,6 +2407,30 @@
    "published": null,
    "expires": "2027-02-13T23:59:00Z",
    "venue": "Young Vic (Main House), London",
+   "score": 74
+  },
+  {
+   "id": "hukd-5057258",
+   "source": "hukd",
+   "title": "The ARC Cinema - Family Pass - Great Yarmouth",
+   "subtitle": "Planet Offers",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "234°"
+   ],
+   "merchant": "Planet Offers",
+   "url": "https://www.hotukdeals.com/deals/the-arc-cinema-family-pass-the-arc-cinema-family-pass-5057258",
+   "image": "https://images.hotukdeals.com/threads/raw/PHia9/5057258_1/re/768x768/qt/60/5057258_1.jpg",
+   "price": 9.9,
+   "priceText": "£9.90",
+   "discount": null,
+   "code": "",
+   "heat": 234.2,
+   "rating": null,
+   "published": "2026-12-06T08:25:41Z",
+   "expires": null,
+   "venue": "",
    "score": 74
   },
   {
@@ -2926,31 +2926,6 @@
    "score": 71
   },
   {
-   "id": "olt-neighbour-totoro-tickets-111433417",
-   "source": "olt",
-   "title": "My Neighbour Totoro",
-   "subtitle": "Drama, Family, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 27%",
-    "From £123"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/neighbour-totoro-tickets-111433417/",
-   "image": "https://officiallondontheatre.com/app/uploads/2022/04/MNT-202609-Ends3Jan-SOLT-1200x600-1-768x384.jpg",
-   "price": 123.0,
-   "priceText": "from £123",
-   "discount": 27,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-18T23:59:00Z",
-   "venue": "London",
-   "score": 71
-  },
-  {
    "id": "todaytix-48608",
    "source": "todaytix",
    "title": "Mythos: Ragnarok",
@@ -3144,31 +3119,6 @@
    "score": 70
   },
   {
-   "id": "hukd-5055935",
-   "source": "hukd",
-   "title": "25% off Cineworld Unlimited 12 month membership w/ code (new members)",
-   "subtitle": "Cineworld",
-   "category": "cinema",
-   "kind": "voucher",
-   "badges": [
-    "859°",
-    "25% off"
-   ],
-   "merchant": "Cineworld",
-   "url": "https://www.hotukdeals.com/vouchers/25-off-cineworld-unlimited-12-month-membership-w-code-new-members-5055935",
-   "image": "https://images.hotukdeals.com/threads/raw/ai8ea/5055935_1/re/768x768/qt/60/5055935_1.jpg",
-   "price": null,
-   "priceText": "",
-   "discount": 25,
-   "code": "",
-   "heat": 858.6,
-   "rating": null,
-   "published": "2026-12-04T05:19:21Z",
-   "expires": "2026-12-25T23:59:00Z",
-   "venue": "",
-   "score": 69
-  },
-  {
    "id": "hukd-5013201",
    "source": "hukd",
    "title": "Odeon Kids Screenings (£0.90 When You Book Online and in Cinema as a Extras Plus Member)",
@@ -3214,6 +3164,31 @@
    "rating": null,
    "published": "2026-12-08T17:19:34Z",
    "expires": null,
+   "venue": "",
+   "score": 68
+  },
+  {
+   "id": "hukd-5055935",
+   "source": "hukd",
+   "title": "25% off Cineworld Unlimited 12 month membership w/ code (new members)",
+   "subtitle": "Cineworld",
+   "category": "cinema",
+   "kind": "voucher",
+   "badges": [
+    "859°",
+    "25% off"
+   ],
+   "merchant": "Cineworld",
+   "url": "https://www.hotukdeals.com/vouchers/25-off-cineworld-unlimited-12-month-membership-w-code-new-members-5055935",
+   "image": "https://images.hotukdeals.com/threads/raw/ai8ea/5055935_1/re/768x768/qt/60/5055935_1.jpg",
+   "price": null,
+   "priceText": "",
+   "discount": 25,
+   "code": "",
+   "heat": 858.6,
+   "rating": null,
+   "published": "2026-12-04T05:19:21Z",
+   "expires": "2026-12-25T23:59:00Z",
    "venue": "",
    "score": 68
   },
@@ -3331,7 +3306,7 @@
    "priceText": "£19",
    "discount": null,
    "code": "",
-   "heat": 433.0,
+   "heat": 432.9,
    "rating": null,
    "published": "2026-12-11T12:58:26Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -3532,31 +3507,6 @@
    "score": 65
   },
   {
-   "id": "olt-six-vaudeville-theatre-111428236",
-   "source": "olt",
-   "title": "Six",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 16%",
-    "From £37.50"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/six-vaudeville-theatre-111428236/",
-   "image": "https://officiallondontheatre.com/app/uploads/2021/07/SIX26045_SOLT_1200x600pxls-768x384.jpg",
-   "price": 37.5,
-   "priceText": "from £37.50",
-   "discount": 16,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-18T23:59:00Z",
-   "venue": "London",
-   "score": 65
-  },
-  {
    "id": "todaytix-48856",
    "source": "todaytix",
    "title": "Up in Concert (U)",
@@ -3612,7 +3562,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "174°"
+    "172°"
    ],
    "merchant": "Amazon",
    "url": "https://www.hotukdeals.com/deals/vue-physical-gift-card-5066451",
@@ -3621,7 +3571,7 @@
    "priceText": "£21.25",
    "discount": null,
    "code": "",
-   "heat": 174.2,
+   "heat": 171.7,
    "rating": null,
    "published": "2026-12-16T09:52:54Z",
    "expires": "2026-12-20T23:59:00Z",
