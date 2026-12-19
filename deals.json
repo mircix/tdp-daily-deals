@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T19:09:55Z",
+ "generatedAt": "2026-12-19T23:55:04Z",
  "sources": [
   {
    "id": "olt",
@@ -110,7 +110,7 @@
    "published": "2026-12-03T19:49:56Z",
    "expires": null,
    "venue": "",
-   "score": 90
+   "score": 89
   },
   {
    "id": "olt-jack-and-the-beanstalk-111477429",
@@ -170,7 +170,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "249°",
+    "289°",
     "FREE"
    ],
    "merchant": "O2 Priority",
@@ -180,7 +180,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 248.8,
+   "heat": 289.2,
    "rating": null,
    "published": "2026-12-18T20:14:47Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -244,7 +244,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "231°",
+    "237°",
     "FREE"
    ],
    "merchant": "Cinematik",
@@ -254,7 +254,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 231.1,
+   "heat": 237.3,
    "rating": null,
    "published": "2026-12-17T16:12:32Z",
    "expires": "2027-01-19T23:59:00Z",
@@ -1589,7 +1589,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "468°"
+    "469°"
    ],
    "merchant": "Tesco",
    "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
@@ -1598,7 +1598,7 @@
    "priceText": "£5",
    "discount": null,
    "code": "",
-   "heat": 467.5,
+   "heat": 469.3,
    "rating": null,
    "published": "2026-12-05T10:13:17Z",
    "expires": null,
@@ -1652,31 +1652,6 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Queen Elizabeth Hall - Southbank Centre, London",
-   "score": 76
-  },
-  {
-   "id": "olt-titanique-111446286",
-   "source": "olt",
-   "title": "Titaníque",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 36%",
-    "From £27"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/titanique-111446286/",
-   "image": "https://officiallondontheatre.com/app/uploads/2024/09/TQE516-AgentClosingAsset-1200x600-1-768x384.jpg",
-   "price": 27.0,
-   "priceText": "from £27",
-   "discount": 36,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-20T23:59:00Z",
-   "venue": "London",
    "score": 76
   },
   {
@@ -2554,6 +2529,31 @@
    "score": 73
   },
   {
+   "id": "olt-titanique-111446286",
+   "source": "olt",
+   "title": "Titaníque",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 31%",
+    "From £27"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/titanique-111446286/",
+   "image": "https://officiallondontheatre.com/app/uploads/2024/09/TQE516-AgentClosingAsset-1200x600-1-768x384.jpg",
+   "price": 27.0,
+   "priceText": "from £27",
+   "discount": 31,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-20T23:59:00Z",
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-wicked-73606",
    "source": "olt",
    "title": "Wicked",
@@ -2974,7 +2974,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "893°",
+    "925°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -2984,7 +2984,7 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 892.8,
+   "heat": 925.1,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
