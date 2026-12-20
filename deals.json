@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T05:17:52Z",
+ "generatedAt": "2026-12-20T12:37:05Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "errors": []
   },
   {
@@ -145,7 +145,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "302°",
+    "331°",
     "FREE"
    ],
    "merchant": "O2 Priority",
@@ -155,7 +155,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 302.5,
+   "heat": 330.6,
    "rating": null,
    "published": "2026-12-18T20:14:47Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -558,6 +558,31 @@
    "score": 84
   },
   {
+   "id": "olt-les-miserables-76782",
+   "source": "olt",
+   "title": "Les Misérables",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 50%",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/les-miserables-76782/",
+   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MIS_Updated-Ticket-Agent_1200x600_1_AW-2-1-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 50,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-23T23:59:00Z",
+   "venue": "London",
+   "score": 84
+  },
+  {
    "id": "todaytix-47034",
    "source": "todaytix",
    "title": "Romeo & Juliet - English National Ballet",
@@ -580,31 +605,6 @@
    "expires": "2027-01-24T23:59:00Z",
    "venue": "London Coliseum, London",
    "score": 84
-  },
-  {
-   "id": "hukd-5063622",
-   "source": "hukd",
-   "title": "A Very Happy Christmas - A Live Christmas Musical (Reserve a Free Ticket)",
-   "subtitle": "Eventbrite",
-   "category": "theatre",
-   "kind": "free",
-   "badges": [
-    "83°",
-    "FREE"
-   ],
-   "merchant": "Eventbrite",
-   "url": "https://www.hotukdeals.com/deals/a-very-happy-christmas-a-live-christmas-musical-reserve-a-free-ticket-5063622",
-   "image": "https://images.hotukdeals.com/threads/raw/aj02z/5063622_1/re/768x768/qt/60/5063622_1.jpg",
-   "price": null,
-   "priceText": "FREE",
-   "discount": null,
-   "code": "",
-   "heat": 83.5,
-   "rating": null,
-   "published": "2026-12-13T09:21:58Z",
-   "expires": "2026-12-20T23:59:00Z",
-   "venue": "",
-   "score": 83
   },
   {
    "id": "todaytix-25118",
@@ -779,28 +779,28 @@
    "score": 83
   },
   {
-   "id": "olt-father-christmas-needs-a-wee-111445732",
-   "source": "olt",
-   "title": "Father Christmas Needs A Wee!",
-   "subtitle": "Christmas, Family",
+   "id": "hukd-5063622",
+   "source": "hukd",
+   "title": "A Very Happy Christmas - A Live Christmas Musical (Reserve a Free Ticket)",
+   "subtitle": "Eventbrite",
    "category": "theatre",
-   "kind": "offer",
+   "kind": "free",
    "badges": [
-    "Save up to 46%",
-    "From £15"
+    "83°",
+    "FREE"
    ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/father-christmas-needs-a-wee-111445732/",
-   "image": "https://officiallondontheatre.com/app/uploads/2024/07/1200w_x_600h_FCNAW_vgxmos-1-768x384.jpg",
-   "price": 15.0,
-   "priceText": "from £15",
-   "discount": 46,
+   "merchant": "Eventbrite",
+   "url": "https://www.hotukdeals.com/deals/a-very-happy-christmas-a-live-christmas-musical-reserve-a-free-ticket-5063622",
+   "image": "https://images.hotukdeals.com/threads/raw/aj02z/5063622_1/re/768x768/qt/60/5063622_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
    "code": "",
-   "heat": null,
+   "heat": 83.5,
    "rating": null,
-   "published": null,
+   "published": "2026-12-13T09:21:58Z",
    "expires": "2026-12-20T23:59:00Z",
-   "venue": "London",
+   "venue": "",
    "score": 82
   },
   {
@@ -933,7 +933,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2544°"
+    "2550°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -942,7 +942,7 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2544.2,
+   "heat": 2549.8,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
@@ -1070,31 +1070,6 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Shaftesbury Theatre, London",
-   "score": 79
-  },
-  {
-   "id": "olt-the-play-that-goes-wrong-228430",
-   "source": "olt",
-   "title": "The Play That Goes Wrong",
-   "subtitle": "Comedy, Family, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 40%",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-play-that-goes-wrong-228430/",
-   "image": "https://officiallondontheatre.com/app/uploads/2014/05/PT26078_OLT_1200x600pxls-768x384.jpg",
-   "price": 23.0,
-   "priceText": "from £23",
-   "discount": 40,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-23T23:59:00Z",
-   "venue": "London",
    "score": 79
   },
   {
@@ -1226,19 +1201,19 @@
    "kind": "offer",
    "badges": [
     "Save up to 39%",
-    "From £55.40"
+    "From £67.40"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
-   "price": 55.4,
-   "priceText": "from £55.40",
+   "price": 67.4,
+   "priceText": "from £67.40",
    "discount": 39,
    "code": "",
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-20T23:59:00Z",
+   "expires": null,
    "venue": "London",
    "score": 78
   },
@@ -1581,6 +1556,31 @@
    "published": null,
    "expires": null,
    "venue": "Prince of Wales Theatre, London",
+   "score": 77
+  },
+  {
+   "id": "olt-the-play-that-goes-wrong-228430",
+   "source": "olt",
+   "title": "The Play That Goes Wrong",
+   "subtitle": "Comedy, Family, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 38%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-play-that-goes-wrong-228430/",
+   "image": "https://officiallondontheatre.com/app/uploads/2014/05/PT26078_OLT_1200x600pxls-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 38,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-26T23:59:00Z",
+   "venue": "London",
    "score": 77
   },
   {
@@ -2430,6 +2430,31 @@
    "score": 73
   },
   {
+   "id": "olt-father-christmas-needs-a-wee-111445732",
+   "source": "olt",
+   "title": "Father Christmas Needs A Wee!",
+   "subtitle": "Christmas, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £20.10"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/father-christmas-needs-a-wee-111445732/",
+   "image": "https://officiallondontheatre.com/app/uploads/2024/07/1200w_x_600h_FCNAW_vgxmos-1-768x384.jpg",
+   "price": 20.1,
+   "priceText": "from £20.10",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-mamma-mia-148257",
    "source": "olt",
    "title": "Mamma Mia!",
@@ -2784,7 +2809,7 @@
    "category": "comedy",
    "kind": "deal",
    "badges": [
-    "877°"
+    "876°"
    ],
    "merchant": "See Tickets",
    "url": "https://www.hotukdeals.com/deals/ps1-winter-wonderland-tickets-peak-time-available-4962031",
@@ -2793,7 +2818,7 @@
    "priceText": "£1",
    "discount": null,
    "code": "",
-   "heat": 877.2,
+   "heat": 875.9,
    "rating": null,
    "published": "2026-08-20T09:10:22Z",
    "expires": "2027-01-03T23:59:00Z",
@@ -3000,7 +3025,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "933°",
+    "942°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -3010,7 +3035,7 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 932.8,
+   "heat": 942.1,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -3172,7 +3197,7 @@
    "category": "theatre",
    "kind": "deal",
    "badges": [
-    "433°"
+    "439°"
    ],
    "merchant": "London Theatre Direct",
    "url": "https://www.hotukdeals.com/deals/london-theatres-tickets-under-ps20-in-december-2026-5062207",
@@ -3181,7 +3206,7 @@
    "priceText": "£19",
    "discount": null,
    "code": "",
-   "heat": 432.9,
+   "heat": 439.4,
    "rating": null,
    "published": "2026-12-11T12:58:26Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -3430,30 +3455,6 @@
    "score": 65
   },
   {
-   "id": "hukd-5066451",
-   "source": "hukd",
-   "title": "£25 VUE Physical Gift Card / £50 Card for £42.50",
-   "subtitle": "Amazon",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "178°"
-   ],
-   "merchant": "Amazon",
-   "url": "https://www.hotukdeals.com/deals/vue-physical-gift-card-5066451",
-   "image": "https://images.hotukdeals.com/threads/raw/TSuoU/5066451_1/re/768x768/qt/60/5066451_1.jpg",
-   "price": 21.25,
-   "priceText": "£21.25",
-   "discount": null,
-   "code": "",
-   "heat": 178.0,
-   "rating": null,
-   "published": "2026-12-16T09:52:54Z",
-   "expires": "2026-12-20T23:59:00Z",
-   "venue": "",
-   "score": 65
-  },
-  {
    "id": "hukd-5066955",
    "source": "hukd",
    "title": "Race Across The World: The Experience for Two In London's West End - W/Code",
@@ -3475,6 +3476,30 @@
    "rating": null,
    "published": "2026-12-16T20:17:53Z",
    "expires": null,
+   "venue": "",
+   "score": 64
+  },
+  {
+   "id": "hukd-5066451",
+   "source": "hukd",
+   "title": "£25 VUE Physical Gift Card / £50 Card for £42.50",
+   "subtitle": "Amazon",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "178°"
+   ],
+   "merchant": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/vue-physical-gift-card-5066451",
+   "image": "https://images.hotukdeals.com/threads/raw/TSuoU/5066451_1/re/768x768/qt/60/5066451_1.jpg",
+   "price": 21.25,
+   "priceText": "£21.25",
+   "discount": null,
+   "code": "",
+   "heat": 178.0,
+   "rating": null,
+   "published": "2026-12-16T09:52:54Z",
+   "expires": "2026-12-20T23:59:00Z",
    "venue": "",
    "score": 64
   },
@@ -3729,7 +3754,7 @@
    "category": "theatre",
    "kind": "deal",
    "badges": [
-    "67°"
+    "68°"
    ],
    "merchant": "TodayTix",
    "url": "https://www.hotukdeals.com/deals/beetlejuice-the-musical-west-end-tickets-5068611",
@@ -3738,7 +3763,7 @@
    "priceText": "£25",
    "discount": null,
    "code": "",
-   "heat": 66.7,
+   "heat": 68.5,
    "rating": null,
    "published": "2026-12-18T14:39:45Z",
    "expires": "2027-01-02T23:59:00Z",
@@ -3825,7 +3850,7 @@
    "category": "theatre",
    "kind": "deal",
    "badges": [
-    "73°"
+    "85°"
    ],
    "merchant": "ATG Tickets",
    "url": "https://www.hotukdeals.com/deals/wicked-theatre-tickets-apollo-victoria-theatre-london-monday-friday-performances-5068635",
@@ -3834,7 +3859,7 @@
    "priceText": "£25",
    "discount": null,
    "code": "",
-   "heat": 73.2,
+   "heat": 85.2,
    "rating": null,
    "published": "2026-12-18T15:13:09Z",
    "expires": null,
@@ -3936,7 +3961,7 @@
    "published": "2026-11-21T10:03:10Z",
    "expires": null,
    "venue": "",
-   "score": 56
+   "score": 55
   }
  ]
 }
