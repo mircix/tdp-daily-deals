@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T12:37:05Z",
+ "generatedAt": "2026-12-20T19:24:21Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 30,
+   "count": 25,
    "errors": []
   },
   {
@@ -88,31 +88,6 @@
    "score": 90
   },
   {
-   "id": "olt-witness-for-the-prosecution-397188",
-   "source": "olt",
-   "title": "Witness For The Prosecution",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 65%",
-    "From £20"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
-   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
-   "price": 20.0,
-   "priceText": "from £20",
-   "discount": 65,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-09-19T23:59:00Z",
-   "venue": "London",
-   "score": 90
-  },
-  {
    "id": "hukd-5055749",
    "source": "hukd",
    "title": "Free tickets - Science Museum 20/01/27 —Celebrate 50 years of Star Wars with iconic Lates event to start - Full event 20th Jan to 31st Aug",
@@ -145,7 +120,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "331°",
+    "340°",
     "FREE"
    ],
    "merchant": "O2 Priority",
@@ -155,7 +130,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 330.6,
+   "heat": 340.0,
    "rating": null,
    "published": "2026-12-18T20:14:47Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -269,7 +244,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "241°",
+    "239°",
     "FREE"
    ],
    "merchant": "Cinematik",
@@ -279,7 +254,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 241.1,
+   "heat": 239.3,
    "rating": null,
    "published": "2026-12-17T16:12:32Z",
    "expires": "2027-01-19T23:59:00Z",
@@ -460,31 +435,6 @@
    "score": 86
   },
   {
-   "id": "hukd-5045684",
-   "source": "hukd",
-   "title": "Free Cinema screening for Dune part 3 at Cineworld via Tesco email invite selected accounts",
-   "subtitle": "Tesco",
-   "category": "cinema",
-   "kind": "free",
-   "badges": [
-    "412°",
-    "FREE"
-   ],
-   "merchant": "Tesco",
-   "url": "https://www.hotukdeals.com/deals/free-cinema-screening-for-dune-part-3-at-cineworld-via-tesco-email-invite-5045684",
-   "image": "https://images.hotukdeals.com/threads/raw/vtKYN/5045684_1/re/768x768/qt/60/5045684_1.jpg",
-   "price": null,
-   "priceText": "FREE",
-   "discount": null,
-   "code": "",
-   "heat": 411.9,
-   "rating": null,
-   "published": "2026-11-24T17:18:30Z",
-   "expires": null,
-   "venue": "",
-   "score": 85
-  },
-  {
    "id": "todaytix-12634",
    "source": "todaytix",
    "title": "La traviata - English National Opera",
@@ -509,31 +459,6 @@
    "score": 85
   },
   {
-   "id": "olt-the-hunger-games-on-stage-111466358",
-   "source": "olt",
-   "title": "The Hunger Games: On Stage",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 51%",
-    "From £25"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-hunger-games-on-stage-111466358/",
-   "image": "https://officiallondontheatre.com/app/uploads/2025/11/THG_OLT-DIGI-ASSETS_NOV25_1200x600-1-768x384.jpg",
-   "price": 25.0,
-   "priceText": "from £25",
-   "discount": 51,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-20T23:59:00Z",
-   "venue": "London",
-   "score": 85
-  },
-  {
    "id": "todaytix-47347",
    "source": "todaytix",
    "title": "Ceilidh The Musical",
@@ -555,6 +480,31 @@
    "published": null,
    "expires": "2027-02-28T23:59:00Z",
    "venue": "Shoreditch Town Hall, London",
+   "score": 84
+  },
+  {
+   "id": "hukd-5045684",
+   "source": "hukd",
+   "title": "Free Cinema screening for Dune part 3 at Cineworld via Tesco email invite selected accounts",
+   "subtitle": "Tesco",
+   "category": "cinema",
+   "kind": "free",
+   "badges": [
+    "412°",
+    "FREE"
+   ],
+   "merchant": "Tesco",
+   "url": "https://www.hotukdeals.com/deals/free-cinema-screening-for-dune-part-3-at-cineworld-via-tesco-email-invite-5045684",
+   "image": "https://images.hotukdeals.com/threads/raw/vtKYN/5045684_1/re/768x768/qt/60/5045684_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
+   "code": "",
+   "heat": 411.9,
+   "rating": null,
+   "published": "2026-11-24T17:18:30Z",
+   "expires": null,
+   "venue": "",
    "score": 84
   },
   {
@@ -754,31 +704,6 @@
    "score": 83
   },
   {
-   "id": "olt-the-smartest-giant-in-town-111473985",
-   "source": "olt",
-   "title": "The Smartest Giant In Town",
-   "subtitle": "Children's, Christmas",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 48%",
-    "From £13"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-smartest-giant-in-town-111473985/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/06/TSGIT-1200x600-1-768x384.jpg",
-   "price": 13.0,
-   "priceText": "from £13",
-   "discount": 48,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-20T23:59:00Z",
-   "venue": "London",
-   "score": 83
-  },
-  {
    "id": "hukd-5063622",
    "source": "hukd",
    "title": "A Very Happy Christmas - A Live Christmas Musical (Reserve a Free Ticket)",
@@ -826,30 +751,6 @@
    "expires": "2027-04-24T23:59:00Z",
    "venue": "Young Vic (Main House), London",
    "score": 82
-  },
-  {
-   "id": "todaytix-36456",
-   "source": "todaytix",
-   "title": "The Hunger Games: On Stage",
-   "subtitle": "Troubadour Canary Wharf Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 50%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/36456-the-hunger-games",
-   "image": "https://images.ctfassets.net/6pezt69ih962/5AsPwIDheKTDPr9x3y0Yt0/9a7a947fde78926696ecaaa6cbb429ee/THG_TTG_KATNISS_ASSETS_1080x1080_Social.jpg?w=400&h=400&fit=fill",
-   "price": 29.0,
-   "priceText": "from £29",
-   "discount": 50,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "Troubadour Canary Wharf Theatre, London",
-   "score": 81
   },
   {
    "id": "olt-avenue-q-111466206",
@@ -933,7 +834,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2550°"
+    "2552°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -942,7 +843,7 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2549.8,
+   "heat": 2551.6,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
@@ -1073,6 +974,30 @@
    "score": 79
   },
   {
+   "id": "todaytix-36456",
+   "source": "todaytix",
+   "title": "The Hunger Games: On Stage",
+   "subtitle": "Troubadour Canary Wharf Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 47%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/36456-the-hunger-games",
+   "image": "https://images.ctfassets.net/6pezt69ih962/5AsPwIDheKTDPr9x3y0Yt0/9a7a947fde78926696ecaaa6cbb429ee/THG_TTG_KATNISS_ASSETS_1080x1080_Social.jpg?w=400&h=400&fit=fill",
+   "price": 29.0,
+   "priceText": "from £29",
+   "discount": 47,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "Troubadour Canary Wharf Theatre, London",
+   "score": 79
+  },
+  {
    "id": "todaytix-48582",
    "source": "todaytix",
    "title": "Wake",
@@ -1193,31 +1118,6 @@
    "score": 78
   },
   {
-   "id": "olt-high-school-musical-111473306",
-   "source": "olt",
-   "title": "High School Musical",
-   "subtitle": "Family, Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 39%",
-    "From £67.40"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
-   "price": 67.4,
-   "priceText": "from £67.40",
-   "discount": 39,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
-   "score": 78
-  },
-  {
    "id": "hukd-5028472",
    "source": "hukd",
    "title": "Meerkat Movies – 2 for 1 Cinema Tickets Every Tuesday or Wednesday (No Purchase Required / via App)",
@@ -1265,31 +1165,6 @@
    "published": null,
    "expires": null,
    "venue": "Trafalgar Theatre, London",
-   "score": 78
-  },
-  {
-   "id": "olt-speculations-111477147",
-   "source": "olt",
-   "title": "Speculations",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 39%",
-    "From £13.65"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
-   "price": 13.65,
-   "priceText": "from £13.65",
-   "discount": 39,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-17T23:59:00Z",
-   "venue": "London",
    "score": 78
   },
   {
@@ -1462,31 +1337,6 @@
    "score": 77
   },
   {
-   "id": "olt-rent-111473523",
-   "source": "olt",
-   "title": "Rent",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 38%",
-    "From £22.51"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/rent-111473523/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/05/6a0740e541c80e555922bed5_RENT_ATG_ON-SALE-ASSETS-MAY26_1920x1080-TITLE-TREATMENT-768x432.jpg",
-   "price": 22.51,
-   "priceText": "from £22.51",
-   "discount": 38,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-23T23:59:00Z",
-   "venue": "London",
-   "score": 77
-  },
-  {
    "id": "todaytix-12201",
    "source": "todaytix",
    "title": "SIX the Musical",
@@ -1639,7 +1489,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "469°"
+    "471°"
    ],
    "merchant": "Tesco",
    "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
@@ -1648,7 +1498,7 @@
    "priceText": "£5",
    "discount": null,
    "code": "",
-   "heat": 469.3,
+   "heat": 471.1,
    "rating": null,
    "published": "2026-12-05T10:13:17Z",
    "expires": null,
@@ -2530,6 +2380,31 @@
    "score": 73
   },
   {
+   "id": "olt-one-day-the-musical-111474125",
+   "source": "olt",
+   "title": "One Day – The Musical",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £33"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/one-day-the-musical-111474125/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/06/261215-OD-onsale_1200-x-600-768x384.jpg",
+   "price": 33.0,
+   "priceText": "from £33",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-pride-111469360",
    "source": "olt",
    "title": "Pride",
@@ -2545,6 +2420,31 @@
    "image": "https://officiallondontheatre.com/app/uploads/2026/02/PRIDE26_Q4_040_Post-Opening-Ticket-Agent-Buttons_SOLT_1200x600-768x384.jpg",
    "price": 24.0,
    "priceText": "from £24",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
+   "id": "olt-rent-111473523",
+   "source": "olt",
+   "title": "Rent",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £22.51"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/rent-111473523/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/05/6a0740e541c80e555922bed5_RENT_ATG_ON-SALE-ASSETS-MAY26_1920x1080-TITLE-TREATMENT-768x432.jpg",
+   "price": 22.51,
+   "priceText": "from £22.51",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2576,31 +2476,6 @@
    "rating": null,
    "published": null,
    "expires": null,
-   "venue": "London",
-   "score": 73
-  },
-  {
-   "id": "olt-titanique-111446286",
-   "source": "olt",
-   "title": "Titaníque",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 31%",
-    "From £27"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/titanique-111446286/",
-   "image": "https://officiallondontheatre.com/app/uploads/2024/09/TQE516-AgentClosingAsset-1200x600-1-768x384.jpg",
-   "price": 27.0,
-   "priceText": "from £27",
-   "discount": 31,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-20T23:59:00Z",
    "venue": "London",
    "score": 73
   },
@@ -3025,7 +2900,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "942°",
+    "944°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -3035,35 +2910,10 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 942.1,
+   "heat": 943.9,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
-   "venue": "",
-   "score": 68
-  },
-  {
-   "id": "hukd-5059439",
-   "source": "hukd",
-   "title": "2-for-1 Cinderella Tickets (Select Performances) W/Code",
-   "subtitle": "Octagon Theatre Bolton",
-   "category": "theatre",
-   "kind": "voucher",
-   "badges": [
-    "7°",
-    "50% off"
-   ],
-   "merchant": "Octagon Theatre Bolton",
-   "url": "https://www.hotukdeals.com/vouchers/2-for-1-cinderella-tickets-select-performances-5059439",
-   "image": "https://images.hotukdeals.com/threads/raw/sqNyF/5059439_1/re/768x768/qt/60/5059439_1.jpg",
-   "price": null,
-   "priceText": "",
-   "discount": 50,
-   "code": "",
-   "heat": 6.6,
-   "rating": null,
-   "published": "2026-12-08T17:19:34Z",
-   "expires": null,
    "venue": "",
    "score": 68
   },
@@ -3140,6 +2990,31 @@
    "expires": null,
    "venue": "",
    "score": 68
+  },
+  {
+   "id": "hukd-5059439",
+   "source": "hukd",
+   "title": "2-for-1 Cinderella Tickets (Select Performances) W/Code",
+   "subtitle": "Octagon Theatre Bolton",
+   "category": "theatre",
+   "kind": "voucher",
+   "badges": [
+    "7°",
+    "50% off"
+   ],
+   "merchant": "Octagon Theatre Bolton",
+   "url": "https://www.hotukdeals.com/vouchers/2-for-1-cinderella-tickets-select-performances-5059439",
+   "image": "https://images.hotukdeals.com/threads/raw/sqNyF/5059439_1/re/768x768/qt/60/5059439_1.jpg",
+   "price": null,
+   "priceText": "",
+   "discount": 50,
+   "code": "",
+   "heat": 6.6,
+   "rating": null,
+   "published": "2026-12-08T17:19:34Z",
+   "expires": null,
+   "venue": "",
+   "score": 67
   },
   {
    "id": "hukd-5016365",
@@ -3536,7 +3411,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "335°",
+    "337°",
     "20% off"
    ],
    "merchant": "Tesco Gift Cards",
@@ -3546,7 +3421,7 @@
    "priceText": "£8",
    "discount": 20,
    "code": "",
-   "heat": 335.1,
+   "heat": 336.9,
    "rating": null,
    "published": "2026-12-07T10:17:40Z",
    "expires": "2026-12-20T23:59:00Z",
@@ -3615,8 +3490,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/47065-into-the-woods",
    "image": "https://images.ctfassets.net/6pezt69ih962/3fVdkuh5FVogPEO5zA2Us8/303cc067475df2d65585ea5d083f6020/ITW26_Q4_017_TTG_post_opening_assets_1080x1080_AW.jpg?w=400&h=400&fit=fill",
-   "price": 23.0,
-   "priceText": "from £23",
+   "price": 33.0,
+   "priceText": "from £33",
    "discount": 19,
    "code": "",
    "heat": null,
@@ -3867,30 +3742,6 @@
    "score": 62
   },
   {
-   "id": "hukd-5024934",
-   "source": "hukd",
-   "title": "Gulliver's Theme Park 2027 Family Gift Ticket for Matlock Bath - 2, 3 or 4 people from £22 (MK / Rother Valley / Warrington from £27)",
-   "subtitle": "Wowcher",
-   "category": "comedy",
-   "kind": "deal",
-   "badges": [
-    "407°"
-   ],
-   "merchant": "Wowcher",
-   "url": "https://www.hotukdeals.com/deals/gullivers-theme-park-2027-family-gift-ticket-for-matlock-bath-2-3-or-4-people-from-ps22-mk-rother-valley-warrington-from-ps27-5024934",
-   "image": "https://images.hotukdeals.com/threads/raw/5ku2n/5024934_1/re/768x768/qt/60/5024934_1.jpg",
-   "price": 22,
-   "priceText": "£22",
-   "discount": null,
-   "code": "",
-   "heat": 407.3,
-   "rating": null,
-   "published": "2026-11-06T15:49:52Z",
-   "expires": "2026-12-31T23:59:00Z",
-   "venue": "",
-   "score": 61
-  },
-  {
    "id": "hukd-4989981",
    "source": "hukd",
    "title": "Up to 40% Off The Cinema Society Cinema Tickets Using Code via Lidl Plus App (Partners Section) - Selected Accounts",
@@ -3914,6 +3765,30 @@
    "expires": "2027-03-30T22:59:00Z",
    "venue": "",
    "score": 61
+  },
+  {
+   "id": "hukd-5024934",
+   "source": "hukd",
+   "title": "Gulliver's Theme Park 2027 Family Gift Ticket for Matlock Bath - 2, 3 or 4 people from £22 (MK / Rother Valley / Warrington from £27)",
+   "subtitle": "Wowcher",
+   "category": "comedy",
+   "kind": "deal",
+   "badges": [
+    "407°"
+   ],
+   "merchant": "Wowcher",
+   "url": "https://www.hotukdeals.com/deals/gullivers-theme-park-2027-family-gift-ticket-for-matlock-bath-2-3-or-4-people-from-ps22-mk-rother-valley-warrington-from-ps27-5024934",
+   "image": "https://images.hotukdeals.com/threads/raw/5ku2n/5024934_1/re/768x768/qt/60/5024934_1.jpg",
+   "price": 22,
+   "priceText": "£22",
+   "discount": null,
+   "code": "",
+   "heat": 407.3,
+   "rating": null,
+   "published": "2026-11-06T15:49:52Z",
+   "expires": "2026-12-31T23:59:00Z",
+   "venue": "",
+   "score": 60
   },
   {
    "id": "hukd-5034629",
