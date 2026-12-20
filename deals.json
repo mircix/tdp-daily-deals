@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T23:55:04Z",
+ "generatedAt": "2026-12-20T05:17:52Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 27,
+   "count": 29,
    "errors": []
   },
   {
@@ -17,7 +17,7 @@
    "url": "https://www.todaytix.com/london",
    "about": "A major official ticket seller — discounts, daily £ Rush seats, Lottery tickets and no-fee offers.",
    "ok": true,
-   "count": 97,
+   "count": 96,
    "errors": []
   },
   {
@@ -88,6 +88,31 @@
    "score": 90
   },
   {
+   "id": "olt-witness-for-the-prosecution-397188",
+   "source": "olt",
+   "title": "Witness For The Prosecution",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 65%",
+    "From £20"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
+   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
+   "price": 20.0,
+   "priceText": "from £20",
+   "discount": 65,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-09-19T23:59:00Z",
+   "venue": "London",
+   "score": 90
+  },
+  {
    "id": "hukd-5055749",
    "source": "hukd",
    "title": "Free tickets - Science Museum 20/01/27 —Celebrate 50 years of Star Wars with iconic Lates event to start - Full event 20th Jan to 31st Aug",
@@ -111,6 +136,31 @@
    "expires": null,
    "venue": "",
    "score": 89
+  },
+  {
+   "id": "hukd-5068881",
+   "source": "hukd",
+   "title": "2 x Free Hyde Park Winter Wonderland Tickets - Via O2 Priority",
+   "subtitle": "O2 Priority",
+   "category": "comedy",
+   "kind": "free",
+   "badges": [
+    "302°",
+    "FREE"
+   ],
+   "merchant": "O2 Priority",
+   "url": "https://www.hotukdeals.com/deals/free-hyde-park-winter-wonderland-tickets-via-o2-priority-5068881",
+   "image": "https://images.hotukdeals.com/threads/raw/fXWgJ/5068881_1/re/768x768/qt/60/5068881_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
+   "code": "",
+   "heat": 302.5,
+   "rating": null,
+   "published": "2026-12-18T20:14:47Z",
+   "expires": "2026-12-31T23:59:00Z",
+   "venue": "",
+   "score": 88
   },
   {
    "id": "olt-jack-and-the-beanstalk-111477429",
@@ -161,31 +211,6 @@
    "expires": "2026-12-22T23:59:00Z",
    "venue": "London",
    "score": 88
-  },
-  {
-   "id": "hukd-5068881",
-   "source": "hukd",
-   "title": "2 x Free Hyde Park Winter Wonderland Tickets - Via O2 Priority",
-   "subtitle": "O2 Priority",
-   "category": "comedy",
-   "kind": "free",
-   "badges": [
-    "289°",
-    "FREE"
-   ],
-   "merchant": "O2 Priority",
-   "url": "https://www.hotukdeals.com/deals/free-hyde-park-winter-wonderland-tickets-via-o2-priority-5068881",
-   "image": "https://images.hotukdeals.com/threads/raw/fXWgJ/5068881_1/re/768x768/qt/60/5068881_1.jpg",
-   "price": null,
-   "priceText": "FREE",
-   "discount": null,
-   "code": "",
-   "heat": 289.2,
-   "rating": null,
-   "published": "2026-12-18T20:14:47Z",
-   "expires": "2026-12-31T23:59:00Z",
-   "venue": "",
-   "score": 87
   },
   {
    "id": "todaytix-45407",
@@ -244,7 +269,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "237°",
+    "241°",
     "FREE"
    ],
    "merchant": "Cinematik",
@@ -254,7 +279,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 237.3,
+   "heat": 241.1,
    "rating": null,
    "published": "2026-12-17T16:12:32Z",
    "expires": "2027-01-19T23:59:00Z",
@@ -1268,6 +1293,31 @@
    "score": 78
   },
   {
+   "id": "olt-speculations-111477147",
+   "source": "olt",
+   "title": "Speculations",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 39%",
+    "From £13.65"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
+   "price": 13.65,
+   "priceText": "from £13.65",
+   "discount": 39,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-17T23:59:00Z",
+   "venue": "London",
+   "score": 78
+  },
+  {
    "id": "hukd-5016507",
    "source": "hukd",
    "title": "\"Discover\" films (incl Godzilla Minus: Zero) now free for Picturehouse Cinema Members",
@@ -2086,30 +2136,6 @@
    "published": null,
    "expires": "2026-12-23T23:59:00Z",
    "venue": "Phoenix Theatre, London",
-   "score": 75
-  },
-  {
-   "id": "todaytix-45692",
-   "source": "todaytix",
-   "title": "The Afronauts",
-   "subtitle": "Royal Court",
-   "category": "theatre",
-   "kind": "rush",
-   "badges": [
-    "£25 Rush tickets"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/45692-the-afronauts",
-   "image": "https://images.ctfassets.net/6pezt69ih962/6h7roaUml4yPN76ILPI0Of/4a5bb229c7cc5ec457b8ff9d06ebeed6/1080x1080____.png?w=400&h=400&fit=fill",
-   "price": 25.0,
-   "priceText": "from £25",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-19T23:59:00Z",
-   "venue": "Royal Court, London",
    "score": 75
   },
   {
@@ -2974,7 +3000,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "925°",
+    "933°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -2984,7 +3010,7 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 925.1,
+   "heat": 932.8,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -3799,7 +3825,7 @@
    "category": "theatre",
    "kind": "deal",
    "badges": [
-    "69°"
+    "73°"
    ],
    "merchant": "ATG Tickets",
    "url": "https://www.hotukdeals.com/deals/wicked-theatre-tickets-apollo-victoria-theatre-london-monday-friday-performances-5068635",
@@ -3808,7 +3834,7 @@
    "priceText": "£25",
    "discount": null,
    "code": "",
-   "heat": 69.4,
+   "heat": 73.2,
    "rating": null,
    "published": "2026-12-18T15:13:09Z",
    "expires": null,
