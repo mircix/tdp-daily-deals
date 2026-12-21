@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T10:53:02Z",
+ "generatedAt": "2026-12-21T21:10:00Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 26,
+   "count": 30,
    "errors": []
   },
   {
@@ -17,7 +17,7 @@
    "url": "https://www.todaytix.com/london",
    "about": "A major official ticket seller — discounts, daily £ Rush seats, Lottery tickets and no-fee offers.",
    "ok": true,
-   "count": 96,
+   "count": 97,
    "errors": []
   },
   {
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "errors": []
   }
  ],
@@ -120,7 +120,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "346°",
+    "371°",
     "FREE"
    ],
    "merchant": "O2 Priority",
@@ -130,7 +130,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 345.9,
+   "heat": 370.9,
    "rating": null,
    "published": "2026-12-18T20:14:47Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -183,7 +183,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-22T23:59:00Z",
+   "expires": "2026-12-23T23:59:00Z",
    "venue": "London",
    "score": 88
   },
@@ -237,31 +237,6 @@
    "score": 87
   },
   {
-   "id": "hukd-5067761",
-   "source": "hukd",
-   "title": "Free cinema tickets to The Education of Jane Cumming - 128 venues on Mon 18th + Tue 19th Jan",
-   "subtitle": "Cinematik",
-   "category": "cinema",
-   "kind": "free",
-   "badges": [
-    "239°",
-    "FREE"
-   ],
-   "merchant": "Cinematik",
-   "url": "https://www.hotukdeals.com/deals/free-cinema-tickets-to-the-education-of-jane-cumming-128-venues-on-mon-18th-tue-19th-jan-5067761",
-   "image": "https://images.hotukdeals.com/threads/raw/TKwAk/5067761_1/re/768x768/qt/60/5067761_1.jpg",
-   "price": null,
-   "priceText": "FREE",
-   "discount": null,
-   "code": "",
-   "heat": 239.3,
-   "rating": null,
-   "published": "2026-12-17T16:12:32Z",
-   "expires": "2027-01-19T23:59:00Z",
-   "venue": "",
-   "score": 87
-  },
-  {
    "id": "todaytix-48548",
    "source": "todaytix",
    "title": "Jack and the Beanstalk",
@@ -284,6 +259,31 @@
    "published": null,
    "expires": "2027-01-10T23:59:00Z",
    "venue": "Emerald Theatre, London",
+   "score": 87
+  },
+  {
+   "id": "olt-oliver-111446304",
+   "source": "olt",
+   "title": "Oliver!",
+   "subtitle": "Musical, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 55%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
+   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 55,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-23T23:59:00Z",
+   "venue": "London",
    "score": 87
   },
   {
@@ -380,8 +380,33 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-27T23:59:00Z",
+   "expires": "2026-12-28T23:59:00Z",
    "venue": "London",
+   "score": 86
+  },
+  {
+   "id": "hukd-5067761",
+   "source": "hukd",
+   "title": "Free cinema tickets to The Education of Jane Cumming - 128 venues on Mon 18th + Tue 19th Jan",
+   "subtitle": "Cinematik",
+   "category": "cinema",
+   "kind": "free",
+   "badges": [
+    "239°",
+    "FREE"
+   ],
+   "merchant": "Cinematik",
+   "url": "https://www.hotukdeals.com/deals/free-cinema-tickets-to-the-education-of-jane-cumming-128-venues-on-mon-18th-tue-19th-jan-5067761",
+   "image": "https://images.hotukdeals.com/threads/raw/TKwAk/5067761_1/re/768x768/qt/60/5067761_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
+   "code": "",
+   "heat": 239.3,
+   "rating": null,
+   "published": "2026-12-17T16:12:32Z",
+   "expires": "2027-01-19T23:59:00Z",
+   "venue": "",
    "score": 86
   },
   {
@@ -528,7 +553,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-23T23:59:00Z",
+   "expires": "2026-12-24T23:59:00Z",
    "venue": "London",
    "score": 84
   },
@@ -554,31 +579,6 @@
    "published": null,
    "expires": "2027-01-24T23:59:00Z",
    "venue": "London Coliseum, London",
-   "score": 84
-  },
-  {
-   "id": "olt-the-mousetrap-92715",
-   "source": "olt",
-   "title": "The Mousetrap",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 49%",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-mousetrap-92715/",
-   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MT-SEPT26-SOLT-1200x600px-copy-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 49,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-22T23:59:00Z",
-   "venue": "London",
    "score": 84
   },
   {
@@ -668,8 +668,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/47964-matthew-bournes-new-adventures-cinderella",
    "image": "https://images.ctfassets.net/6pezt69ih962/304PCr8LCtsACvBnA0cdBx/44301693485f6eff64ba16770b5a54cf/8429_40_CIND_Social_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 35.0,
-   "priceText": "from £35",
+   "price": 18.0,
+   "priceText": "from £18",
    "discount": 53,
    "code": "",
    "heat": null,
@@ -827,6 +827,31 @@
    "score": 80
   },
   {
+   "id": "olt-choir-of-man-tickets-111429032",
+   "source": "olt",
+   "title": "The Choir Of Man",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 42%",
+    "From £24"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/choir-of-man-tickets-111429032/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/09/8797_01_COM_1200x600-768x384.jpg",
+   "price": 24.0,
+   "priceText": "from £24",
+   "discount": 42,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-03-05T23:59:00Z",
+   "venue": "London",
+   "score": 80
+  },
+  {
    "id": "olt-devil-wears-prada-111442287",
    "source": "olt",
    "title": "The Devil Wears Prada",
@@ -847,7 +872,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-26T23:59:00Z",
+   "expires": "2026-12-27T23:59:00Z",
    "venue": "London",
    "score": 80
   },
@@ -1101,7 +1126,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "635°",
+    "637°",
     "50% off"
    ],
    "merchant": "Compare The Market",
@@ -1111,7 +1136,7 @@
    "priceText": "",
    "discount": 50,
    "code": "",
-   "heat": 634.8,
+   "heat": 636.6,
    "rating": null,
    "published": "2026-11-10T15:59:41Z",
    "expires": "2027-07-19T22:59:00Z",
@@ -1215,6 +1240,31 @@
    "published": null,
    "expires": "2027-07-17T23:59:00Z",
    "venue": "Young Vic (Main House), London",
+   "score": 77
+  },
+  {
+   "id": "olt-high-school-musical-111473306",
+   "source": "olt",
+   "title": "High School Musical",
+   "subtitle": "Family, Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 38%",
+    "From £43.40"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
+   "price": 43.4,
+   "priceText": "from £43.40",
+   "discount": 38,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-24T23:59:00Z",
+   "venue": "London",
    "score": 77
   },
   {
@@ -1519,7 +1569,7 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/47801-the-choir-of-man",
    "image": "https://images.ctfassets.net/6pezt69ih962/1EdA1OUE7wf1OIYBQJARPR/1c81af3659da06830bd9a5030d4314a4/8797_02_COM_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 25,
+   "price": 25.0,
    "priceText": "from £25",
    "discount": 41,
    "code": "",
@@ -1553,6 +1603,30 @@
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Queen Elizabeth Hall - Southbank Centre, London",
    "score": 76
+  },
+  {
+   "id": "todaytix-46386",
+   "source": "todaytix",
+   "title": "Bill Bailey: Vaudevillean",
+   "subtitle": "Theatre Royal Haymarket",
+   "category": "theatre",
+   "kind": "rush",
+   "badges": [
+    "£30 Rush tickets"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/46386-bill-bailey-vaudevillean",
+   "image": "https://images.ctfassets.net/6pezt69ih962/6yx5CfJ0i9i4Mya3O1KEkL/74fc29598afbfd344e02b8651d9a0ad8/BillBaileyTTG_1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 30.0,
+   "priceText": "from £30",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-02-06T23:59:00Z",
+   "venue": "Theatre Royal Haymarket, London",
+   "score": 75
   },
   {
    "id": "olt-cabaret-111429752",
@@ -2051,8 +2125,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/333-mousetrap",
    "image": "https://images.ctfassets.net/6pezt69ih962/2siJpAEYFgc7ZmX4SHN621/80d547cb1b8e0e13b5715b26dea56a4a/MT-NOV26-META-1080X1080-4cast__2_.jpg?w=400&h=400&fit=fill",
-   "price": 25,
-   "priceText": "from £25",
+   "price": 18,
+   "priceText": "from £18",
    "discount": 37,
    "code": "",
    "heat": null,
@@ -2281,6 +2355,31 @@
    "score": 73
   },
   {
+   "id": "olt-jesus-christ-superstar-111470377",
+   "source": "olt",
+   "title": "Jesus Christ Superstar",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £40"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/jesus-christ-superstar-111470377/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/03/8490_82_JCS_OLT_1200x600-768x384.jpg",
+   "price": 40.0,
+   "priceText": "from £40",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-mamma-mia-148257",
    "source": "olt",
    "title": "Mamma Mia!",
@@ -2306,6 +2405,31 @@
    "score": 73
   },
   {
+   "id": "olt-matilda-the-musical-116048",
+   "source": "olt",
+   "title": "Matilda The Musical",
+   "subtitle": "Musical, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/matilda-the-musical-116048/",
+   "image": "https://officiallondontheatre.com/app/uploads/2011/05/1200-x-600-1-768x384.png",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-moulin-rouge-the-musical-tickets-111421793",
    "source": "olt",
    "title": "Moulin Rouge! The Musical",
@@ -2313,7 +2437,7 @@
    "category": "theatre",
    "kind": "offer",
    "badges": [
-    "Special offer",
+    "Save up to 31%",
     "From £32.27"
    ],
    "merchant": "Official London Theatre",
@@ -2321,12 +2445,12 @@
    "image": "https://officiallondontheatre.com/app/uploads/2020/02/MR-JAN25-BBs-SOLT-1200x600-2-768x384.jpg",
    "price": 32.27,
    "priceText": "from £32.27",
-   "discount": null,
+   "discount": 31,
    "code": "",
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": null,
+   "expires": "2027-02-11T23:59:00Z",
    "venue": "London",
    "score": 73
   },
@@ -2421,31 +2545,6 @@
    "image": "https://officiallondontheatre.com/app/uploads/2026/05/6a0740e541c80e555922bed5_RENT_ATG_ON-SALE-ASSETS-MAY26_1920x1080-TITLE-TREATMENT-768x432.jpg",
    "price": 22.51,
    "priceText": "from £22.51",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
-   "score": 73
-  },
-  {
-   "id": "olt-showstopper-111424735",
-   "source": "olt",
-   "title": "Showstopper! The Improvised Musical",
-   "subtitle": "Entertainment, Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Special offer",
-    "From £21.60"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/showstopper-111424735/",
-   "image": "https://officiallondontheatre.com/app/uploads/2020/10/1200x600_osh9mo-1-1-768x384.jpg",
-   "price": 21.6,
-   "priceText": "from £21.60",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2603,31 +2702,6 @@
    "score": 72
   },
   {
-   "id": "hukd-5059489",
-   "source": "hukd",
-   "title": "50% off - Jack Whitehall - Cheltenham racecourse from £20.50 + booking fee - 29th December",
-   "subtitle": "Ticketmaster UK",
-   "category": "music",
-   "kind": "deal",
-   "badges": [
-    "18°",
-    "50% off"
-   ],
-   "merchant": "Ticketmaster UK",
-   "url": "https://www.hotukdeals.com/deals/50-off-jack-whitehall-cheltenham-racecourse-from-ps2050-295lth-december-5059489",
-   "image": "https://images.hotukdeals.com/threads/raw/KWv84/5059489_1/re/768x768/qt/60/5059489_1.jpg",
-   "price": 20.5,
-   "priceText": "£20.50",
-   "discount": 50,
-   "code": "",
-   "heat": 17.6,
-   "rating": null,
-   "published": "2026-12-08T18:18:57Z",
-   "expires": null,
-   "venue": "",
-   "score": 71
-  },
-  {
    "id": "hukd-4962031",
    "source": "hukd",
    "title": "Hyde Park Winter Wonderland Tickets - November-January Dates",
@@ -2747,6 +2821,31 @@
    "expires": null,
    "venue": "",
    "score": 71
+  },
+  {
+   "id": "hukd-5059489",
+   "source": "hukd",
+   "title": "50% off - Jack Whitehall - Cheltenham racecourse from £20.50 + booking fee - 29th December",
+   "subtitle": "Ticketmaster UK",
+   "category": "music",
+   "kind": "deal",
+   "badges": [
+    "18°",
+    "50% off"
+   ],
+   "merchant": "Ticketmaster UK",
+   "url": "https://www.hotukdeals.com/deals/50-off-jack-whitehall-cheltenham-racecourse-from-ps2050-295lth-december-5059489",
+   "image": "https://images.hotukdeals.com/threads/raw/KWv84/5059489_1/re/768x768/qt/60/5059489_1.jpg",
+   "price": 20.5,
+   "priceText": "£20.50",
+   "discount": 50,
+   "code": "",
+   "heat": 17.6,
+   "rating": null,
+   "published": "2026-12-08T18:18:57Z",
+   "expires": null,
+   "venue": "",
+   "score": 70
   },
   {
    "id": "todaytix-47594",
@@ -2876,7 +2975,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "961°",
+    "968°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -2886,7 +2985,7 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 960.9,
+   "heat": 968.2,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -2968,6 +3067,31 @@
    "score": 68
   },
   {
+   "id": "olt-showstopper-111424735",
+   "source": "olt",
+   "title": "Showstopper! The Improvised Musical",
+   "subtitle": "Entertainment, Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 21%",
+    "From £21.60"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/showstopper-111424735/",
+   "image": "https://officiallondontheatre.com/app/uploads/2020/10/1200x600_osh9mo-1-1-768x384.jpg",
+   "price": 21.6,
+   "priceText": "from £21.60",
+   "discount": 21,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-02-22T23:59:00Z",
+   "venue": "London",
+   "score": 68
+  },
+  {
    "id": "hukd-5059439",
    "source": "hukd",
    "title": "2-for-1 Cinderella Tickets (Select Performances) W/Code",
@@ -2988,30 +3112,6 @@
    "heat": 6.6,
    "rating": null,
    "published": "2026-12-08T17:19:34Z",
-   "expires": null,
-   "venue": "",
-   "score": 67
-  },
-  {
-   "id": "hukd-5016365",
-   "source": "hukd",
-   "title": "Cineworld Adult Ticket Via Three Rewards location dependant",
-   "subtitle": "Three",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "169°"
-   ],
-   "merchant": "Three",
-   "url": "https://www.hotukdeals.com/deals/cineworld-ps5-ticket-via-three-rewards-5016365",
-   "image": "https://images.hotukdeals.com/threads/raw/cen8L/5016365_1/re/768x768/qt/60/5016365_1.jpg",
-   "price": 5,
-   "priceText": "£5",
-   "discount": null,
-   "code": "",
-   "heat": 168.8,
-   "rating": null,
-   "published": "2026-10-28T17:17:03Z",
    "expires": null,
    "venue": "",
    "score": 67
@@ -3038,30 +3138,6 @@
    "published": null,
    "expires": "2027-01-13T23:59:00Z",
    "venue": "Lyttelton Theatre, London",
-   "score": 67
-  },
-  {
-   "id": "hukd-5062207",
-   "source": "hukd",
-   "title": "London Theatre Tickets Under £20 in December 2026",
-   "subtitle": "London Theatre Direct",
-   "category": "theatre",
-   "kind": "deal",
-   "badges": [
-    "439°"
-   ],
-   "merchant": "London Theatre Direct",
-   "url": "https://www.hotukdeals.com/deals/london-theatres-tickets-under-ps20-in-december-2026-5062207",
-   "image": "https://images.hotukdeals.com/threads/raw/Cj5iR/5062207_1/re/768x768/qt/60/5062207_1.jpg",
-   "price": 19,
-   "priceText": "£19",
-   "discount": null,
-   "code": "",
-   "heat": 439.4,
-   "rating": null,
-   "published": "2026-12-11T12:58:26Z",
-   "expires": "2026-12-31T23:59:00Z",
-   "venue": "",
    "score": 67
   },
   {
@@ -3137,6 +3213,30 @@
    "score": 67
   },
   {
+   "id": "hukd-5016365",
+   "source": "hukd",
+   "title": "Cineworld Adult Ticket Via Three Rewards location dependant",
+   "subtitle": "Three",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "169°"
+   ],
+   "merchant": "Three",
+   "url": "https://www.hotukdeals.com/deals/cineworld-ps5-ticket-via-three-rewards-5016365",
+   "image": "https://images.hotukdeals.com/threads/raw/cen8L/5016365_1/re/768x768/qt/60/5016365_1.jpg",
+   "price": 5,
+   "priceText": "£5",
+   "discount": null,
+   "code": "",
+   "heat": 168.8,
+   "rating": null,
+   "published": "2026-10-28T17:17:03Z",
+   "expires": null,
+   "venue": "",
+   "score": 66
+  },
+  {
    "id": "todaytix-48062",
    "source": "todaytix",
    "title": "Gentlemen Prefer Blondes",
@@ -3158,6 +3258,30 @@
    "published": null,
    "expires": "2027-03-27T23:59:00Z",
    "venue": "London Palladium, London",
+   "score": 66
+  },
+  {
+   "id": "hukd-5062207",
+   "source": "hukd",
+   "title": "London Theatre Tickets Under £20 in December 2026",
+   "subtitle": "London Theatre Direct",
+   "category": "theatre",
+   "kind": "deal",
+   "badges": [
+    "439°"
+   ],
+   "merchant": "London Theatre Direct",
+   "url": "https://www.hotukdeals.com/deals/london-theatres-tickets-under-ps20-in-december-2026-5062207",
+   "image": "https://images.hotukdeals.com/threads/raw/Cj5iR/5062207_1/re/768x768/qt/60/5062207_1.jpg",
+   "price": 19,
+   "priceText": "£19",
+   "discount": null,
+   "code": "",
+   "heat": 439.4,
+   "rating": null,
+   "published": "2026-12-11T12:58:26Z",
+   "expires": "2026-12-31T23:59:00Z",
+   "venue": "",
    "score": 66
   },
   {
@@ -3184,30 +3308,6 @@
    "expires": "2026-12-23T23:59:00Z",
    "venue": "London",
    "score": 66
-  },
-  {
-   "id": "hukd-5019107",
-   "source": "hukd",
-   "title": "Cinema tickets at Showcase Cinema de Lux Paisley or Coatbridge",
-   "subtitle": "itison",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "82°"
-   ],
-   "merchant": "itison",
-   "url": "https://www.hotukdeals.com/deals/showcase-paisley-or-coatbridge-cinema-tickets-ps5-5019107",
-   "image": "https://images.hotukdeals.com/threads/raw/yv9fi/5019107_1/re/768x768/qt/60/5019107_1.jpg",
-   "price": 5.49,
-   "priceText": "£5.49",
-   "discount": null,
-   "code": "",
-   "heat": 82.0,
-   "rating": null,
-   "published": "2026-10-31T20:35:38Z",
-   "expires": "2026-12-31T23:59:00Z",
-   "venue": "",
-   "score": 65
   },
   {
    "id": "todaytix-48862",
@@ -3306,6 +3406,30 @@
    "score": 65
   },
   {
+   "id": "hukd-5019107",
+   "source": "hukd",
+   "title": "Cinema tickets at Showcase Cinema de Lux Paisley or Coatbridge",
+   "subtitle": "itison",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "82°"
+   ],
+   "merchant": "itison",
+   "url": "https://www.hotukdeals.com/deals/showcase-paisley-or-coatbridge-cinema-tickets-ps5-5019107",
+   "image": "https://images.hotukdeals.com/threads/raw/yv9fi/5019107_1/re/768x768/qt/60/5019107_1.jpg",
+   "price": 5.49,
+   "priceText": "£5.49",
+   "discount": null,
+   "code": "",
+   "heat": 82.0,
+   "rating": null,
+   "published": "2026-10-31T20:35:38Z",
+   "expires": "2026-12-31T23:59:00Z",
+   "venue": "",
+   "score": 64
+  },
+  {
    "id": "hukd-5066955",
    "source": "hukd",
    "title": "Race Across The World: The Experience for Two In London's West End - W/Code",
@@ -3326,31 +3450,6 @@
    "heat": 51.4,
    "rating": null,
    "published": "2026-12-16T20:17:53Z",
-   "expires": null,
-   "venue": "",
-   "score": 64
-  },
-  {
-   "id": "hukd-5068858",
-   "source": "hukd",
-   "title": "£50 Cinema Gift Voucher - W/Code",
-   "subtitle": "BuyAGift",
-   "category": "cinema",
-   "kind": "voucher",
-   "badges": [
-    "43°",
-    "Code MERRY25"
-   ],
-   "merchant": "BuyAGift",
-   "url": "https://www.hotukdeals.com/deals/ps50-cinema-gift-voucher-ps3750-wcode-5068858",
-   "image": "https://images.hotukdeals.com/threads/raw/5AhqF/5068858_1/re/768x768/qt/60/5068858_1.jpg",
-   "price": 37.5,
-   "priceText": "£37.50",
-   "discount": null,
-   "code": "MERRY25",
-   "heat": 42.6,
-   "rating": null,
-   "published": "2026-12-18T19:26:51Z",
    "expires": null,
    "venue": "",
    "score": 64
@@ -3549,28 +3648,29 @@
    "score": 63
   },
   {
-   "id": "hukd-5068611",
+   "id": "hukd-5068858",
    "source": "hukd",
-   "title": "Beetlejuice The Musical West End Tickets - Prince Edward Theatre",
-   "subtitle": "TodayTix",
-   "category": "theatre",
-   "kind": "deal",
+   "title": "£50 Cinema Gift Voucher - W/Code",
+   "subtitle": "BuyAGift",
+   "category": "cinema",
+   "kind": "voucher",
    "badges": [
-    "68°"
+    "43°",
+    "Code MERRY25"
    ],
-   "merchant": "TodayTix",
-   "url": "https://www.hotukdeals.com/deals/beetlejuice-the-musical-west-end-tickets-5068611",
-   "image": "https://images.hotukdeals.com/threads/raw/U46Ho/5068611_1/re/768x768/qt/60/5068611_1.jpg",
-   "price": 25,
-   "priceText": "£25",
+   "merchant": "BuyAGift",
+   "url": "https://www.hotukdeals.com/deals/ps50-cinema-gift-voucher-ps3750-wcode-5068858",
+   "image": "https://images.hotukdeals.com/threads/raw/5AhqF/5068858_1/re/768x768/qt/60/5068858_1.jpg",
+   "price": 37.5,
+   "priceText": "£37.50",
    "discount": null,
-   "code": "",
-   "heat": 68.5,
+   "code": "MERRY25",
+   "heat": 42.6,
    "rating": null,
-   "published": "2026-12-18T14:39:45Z",
-   "expires": "2027-01-02T23:59:00Z",
+   "published": "2026-12-18T19:26:51Z",
+   "expires": null,
    "venue": "",
-   "score": 62
+   "score": 63
   },
   {
    "id": "hukd-4982531",
@@ -3669,6 +3769,30 @@
    "score": 62
   },
   {
+   "id": "hukd-5068611",
+   "source": "hukd",
+   "title": "Beetlejuice The Musical West End Tickets - Prince Edward Theatre",
+   "subtitle": "TodayTix",
+   "category": "theatre",
+   "kind": "deal",
+   "badges": [
+    "68°"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.hotukdeals.com/deals/beetlejuice-the-musical-west-end-tickets-5068611",
+   "image": "https://images.hotukdeals.com/threads/raw/U46Ho/5068611_1/re/768x768/qt/60/5068611_1.jpg",
+   "price": 25,
+   "priceText": "£25",
+   "discount": null,
+   "code": "",
+   "heat": 68.5,
+   "rating": null,
+   "published": "2026-12-18T14:39:45Z",
+   "expires": "2027-01-02T23:59:00Z",
+   "venue": "",
+   "score": 61
+  },
+  {
    "id": "hukd-4989981",
    "source": "hukd",
    "title": "Up to 40% Off The Cinema Society Cinema Tickets Using Code via Lidl Plus App (Partners Section) - Selected Accounts",
@@ -3739,7 +3863,7 @@
    "published": "2026-11-16T11:01:45Z",
    "expires": "2027-01-14T23:59:00Z",
    "venue": "",
-   "score": 57
+   "score": 56
   },
   {
    "id": "hukd-5041626",
@@ -3764,6 +3888,30 @@
    "expires": null,
    "venue": "",
    "score": 55
+  },
+  {
+   "id": "news-royal-variety-performance-sees-thousands-rush-to-buy-show-tickets",
+   "source": "news",
+   "title": "Royal Variety performance sees thousands rush to buy show tickets",
+   "subtitle": "Liverpool Echo",
+   "category": "theatre",
+   "kind": "news",
+   "badges": [
+    "Liverpool Echo"
+   ],
+   "merchant": "Liverpool Echo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdjdkNGk3dTh5UVlJZnNtTmZXRFVORWFEVWVhMFNVdXZmcjROTGZqNmVaWlBnd3pSZE1YaEpPcWhBUDgwbWpHYUdiVFg0UURXMi1yOG8wenU4S1lPcEszSmNVRnVWczU0ZHczOUtpR2ZiSXcyZlFlbFRUQk92Yi1uaG1PMWZfcjNQZ0Z6RjJycEFKNXFXX0tYMWh3OWo0LVhnQl81NlRLaG1NQdIBrwFBVV95cUxQYzlON1hxN0VxUGNiTS12b0l4U0k1ejhhblhlczRxUWNvaC1NNlFrM29uWVZyWC1FbmlvZExYakMwY0dGeXdsd0c4N1JYcXZic3drX1RQVmNwSXluekNzMU0tVXl4VWpqbFFKTFg2ZjRhb0Y2U0VkR21JbEd1WU9SOFBYQ3gtT29lb095YWZDTEFHMlJSMFctRlliaFNwSkJET3VqejFSU1RnUVNrLXNj?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-20T19:42:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 49
   }
  ]
 }
