@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T21:10:00Z",
+ "generatedAt": "2026-12-22T02:44:25Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 30,
+   "count": 33,
    "errors": []
   },
   {
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "errors": []
   }
  ],
@@ -70,7 +70,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "2360°",
+    "2368°",
     "FREE"
    ],
    "merchant": "Tesco",
@@ -80,11 +80,36 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 2359.8,
+   "heat": 2367.7,
    "rating": null,
    "published": "2026-11-24T17:33:53Z",
    "expires": null,
    "venue": "",
+   "score": 90
+  },
+  {
+   "id": "olt-witness-for-the-prosecution-397188",
+   "source": "olt",
+   "title": "Witness For The Prosecution",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 65%",
+    "From £20"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
+   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
+   "price": 20.0,
+   "priceText": "from £20",
+   "discount": 65,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-09-19T23:59:00Z",
+   "venue": "London",
    "score": 90
   },
   {
@@ -582,6 +607,31 @@
    "score": 84
   },
   {
+   "id": "olt-the-mousetrap-92715",
+   "source": "olt",
+   "title": "The Mousetrap",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 49%",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-mousetrap-92715/",
+   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MT-SEPT26-SOLT-1200x600px-copy-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 49,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-22T23:59:00Z",
+   "venue": "London",
+   "score": 84
+  },
+  {
    "id": "todaytix-25118",
    "source": "todaytix",
    "title": "ABBA Voyage",
@@ -824,31 +874,6 @@
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
    "venue": "",
-   "score": 80
-  },
-  {
-   "id": "olt-choir-of-man-tickets-111429032",
-   "source": "olt",
-   "title": "The Choir Of Man",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 42%",
-    "From £24"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/choir-of-man-tickets-111429032/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/09/8797_01_COM_1200x600-768x384.jpg",
-   "price": 24.0,
-   "priceText": "from £24",
-   "discount": 42,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-03-05T23:59:00Z",
-   "venue": "London",
    "score": 80
   },
   {
@@ -1166,6 +1191,56 @@
    "published": null,
    "expires": null,
    "venue": "Trafalgar Theatre, London",
+   "score": 78
+  },
+  {
+   "id": "olt-speculations-111477147",
+   "source": "olt",
+   "title": "Speculations",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 39%",
+    "From £13.65"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
+   "price": 13.65,
+   "priceText": "from £13.65",
+   "discount": 39,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-17T23:59:00Z",
+   "venue": "London",
+   "score": 78
+  },
+  {
+   "id": "olt-choir-of-man-tickets-111429032",
+   "source": "olt",
+   "title": "The Choir Of Man",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 39%",
+    "From £24"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/choir-of-man-tickets-111429032/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/09/8797_01_COM_1200x600-768x384.jpg",
+   "price": 24.0,
+   "priceText": "from £24",
+   "discount": 39,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-27T23:59:00Z",
+   "venue": "London",
    "score": 78
   },
   {
@@ -1853,8 +1928,7 @@
    "category": "theatre",
    "kind": "rush",
    "badges": [
-    "£30 Rush tickets",
-    "Special Prices"
+    "£30 Rush tickets"
    ],
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/46996-jesus-christ-superstar-theatre-royal-drury-lane",
@@ -2617,8 +2691,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/46768-cirque-alice",
    "image": "https://images.ctfassets.net/6pezt69ih962/Wfc18vm0rWbC5NLxqxiEi/0fb77731bd53966c9711f0811862bfa1/CIRQUE_ALICE_2026_TTG_KEYART_WEBSITE_1080x1080_01.png?w=400&h=400&fit=fill",
-   "price": 35.0,
-   "priceText": "from £35",
+   "price": 20.0,
+   "priceText": "from £20",
    "discount": 34,
    "code": "",
    "heat": null,
@@ -3912,6 +3986,30 @@
    "expires": null,
    "venue": "",
    "score": 49
+  },
+  {
+   "id": "news-how-to-get-ella-langley-tickets-for-2027-uk-tour-as-final-pre-sale-goes-live",
+   "source": "news",
+   "title": "How to get Ella Langley tickets for 2027 UK tour as final pre-sale goes live",
+   "subtitle": "Radio Times",
+   "category": "music",
+   "kind": "news",
+   "badges": [
+    "Radio Times"
+   ],
+   "merchant": "Radio Times",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1acjR0WmRaMzZFeDdKei1Ud2J5R2tTRWJMdnMyZzdtdlkxYWlkRE8xNXNNZkVvcDJDRDIzQ2stMDBIV1h6dWVLdjNXYUtGTTRnd1RpNDRKcW9sSnRuN3UyY2pONHpDRVJMaEtvVGZhUlZjemhyZEdmS1NQaw?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-10T08:00:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 47
   }
  ]
 }
