@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22T02:44:25Z",
+ "generatedAt": "2026-12-22T10:29:20Z",
  "sources": [
   {
    "id": "olt",
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "errors": []
   }
  ],
@@ -145,7 +145,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "371°",
+    "373°",
     "FREE"
    ],
    "merchant": "O2 Priority",
@@ -155,7 +155,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 370.9,
+   "heat": 372.7,
    "rating": null,
    "published": "2026-12-18T20:14:47Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -2691,8 +2691,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/46768-cirque-alice",
    "image": "https://images.ctfassets.net/6pezt69ih962/Wfc18vm0rWbC5NLxqxiEi/0fb77731bd53966c9711f0811862bfa1/CIRQUE_ALICE_2026_TTG_KEYART_WEBSITE_1080x1080_01.png?w=400&h=400&fit=fill",
-   "price": 20.0,
-   "priceText": "from £20",
+   "price": 35.0,
+   "priceText": "from £35",
    "discount": 34,
    "code": "",
    "heat": null,
@@ -3826,7 +3826,7 @@
    "category": "theatre",
    "kind": "deal",
    "badges": [
-    "85°"
+    "89°"
    ],
    "merchant": "ATG Tickets",
    "url": "https://www.hotukdeals.com/deals/wicked-theatre-tickets-apollo-victoria-theatre-london-monday-friday-performances-5068635",
@@ -3835,7 +3835,7 @@
    "priceText": "£25",
    "discount": null,
    "code": "",
-   "heat": 85.2,
+   "heat": 89.3,
    "rating": null,
    "published": "2026-12-18T15:13:09Z",
    "expires": null,
@@ -3986,30 +3986,6 @@
    "expires": null,
    "venue": "",
    "score": 49
-  },
-  {
-   "id": "news-how-to-get-ella-langley-tickets-for-2027-uk-tour-as-final-pre-sale-goes-live",
-   "source": "news",
-   "title": "How to get Ella Langley tickets for 2027 UK tour as final pre-sale goes live",
-   "subtitle": "Radio Times",
-   "category": "music",
-   "kind": "news",
-   "badges": [
-    "Radio Times"
-   ],
-   "merchant": "Radio Times",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1acjR0WmRaMzZFeDdKei1Ud2J5R2tTRWJMdnMyZzdtdlkxYWlkRE8xNXNNZkVvcDJDRDIzQ2stMDBIV1h6dWVLdjNXYUtGTTRnd1RpNDRKcW9sSnRuN3UyY2pONHpDRVJMaEtvVGZhUlZjemhyZEdmS1NQaw?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-10T08:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 47
   }
  ]
 }
