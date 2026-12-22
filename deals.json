@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22T10:29:20Z",
+ "generatedAt": "2026-12-22T19:27:49Z",
  "sources": [
   {
    "id": "olt",
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "errors": []
   }
  ],
@@ -85,32 +85,7 @@
    "published": "2026-11-24T17:33:53Z",
    "expires": null,
    "venue": "",
-   "score": 90
-  },
-  {
-   "id": "olt-witness-for-the-prosecution-397188",
-   "source": "olt",
-   "title": "Witness For The Prosecution",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 65%",
-    "From £20"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
-   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
-   "price": 20.0,
-   "priceText": "from £20",
-   "discount": 65,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-09-19T23:59:00Z",
-   "venue": "London",
-   "score": 90
+   "score": 89
   },
   {
    "id": "hukd-5055749",
@@ -145,7 +120,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "373°",
+    "374°",
     "FREE"
    ],
    "merchant": "O2 Priority",
@@ -155,7 +130,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 372.7,
+   "heat": 374.5,
    "rating": null,
    "published": "2026-12-18T20:14:47Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -186,56 +161,6 @@
    "expires": "2027-01-10T23:59:00Z",
    "venue": "London",
    "score": 88
-  },
-  {
-   "id": "olt-sinatra-the-musical-111469026",
-   "source": "olt",
-   "title": "Sinatra The Musical",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 56%",
-    "From £35"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/sinatra-the-musical-111469026/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/02/SIN26_Q3_010_Post-Opening-Tickets-Agent-buttons_SOLT_1200x600px_AW-768x384.jpg",
-   "price": 35.0,
-   "priceText": "from £35",
-   "discount": 56,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-23T23:59:00Z",
-   "venue": "London",
-   "score": 88
-  },
-  {
-   "id": "todaytix-45407",
-   "source": "todaytix",
-   "title": "Beetlejuice",
-   "subtitle": "Prince Edward Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 60%",
-    "£30 Rush tickets"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/45407-beetlejuice-the-musical",
-   "image": "https://images.ctfassets.net/6pezt69ih962/7tLPMJqA9wBrcqyhLuslPX/076e861a1b2546361b5dc4963c930db8/BJ-2026-09-b_b-NewCreative-62401SGA-TTG-1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 25.0,
-   "priceText": "from £25",
-   "discount": 60,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-02T23:59:00Z",
-   "venue": "Prince Edward Theatre, London",
-   "score": 87
   },
   {
    "id": "todaytix-46933",
@@ -405,7 +330,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-28T23:59:00Z",
+   "expires": "2026-12-30T23:59:00Z",
    "venue": "London",
    "score": 86
   },
@@ -443,13 +368,13 @@
    "kind": "offer",
    "badges": [
     "Save up to 52%",
-    "From £18"
+    "From £23"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/into-the-woods-111473840/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/06/ITW26_Q3_036_Updated-ticket-buttons_SOLT_1200x600px_AW-768x384.jpg",
-   "price": 18.0,
-   "priceText": "from £18",
+   "price": 23.0,
+   "priceText": "from £23",
    "discount": 52,
    "code": "",
    "heat": null,
@@ -483,6 +408,31 @@
    "expires": "2027-01-17T23:59:00Z",
    "venue": "London",
    "score": 86
+  },
+  {
+   "id": "todaytix-45407",
+   "source": "todaytix",
+   "title": "Beetlejuice",
+   "subtitle": "Prince Edward Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 57%",
+    "£30 Rush tickets"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/45407-beetlejuice-the-musical",
+   "image": "https://images.ctfassets.net/6pezt69ih962/7tLPMJqA9wBrcqyhLuslPX/076e861a1b2546361b5dc4963c930db8/BJ-2026-09-b_b-NewCreative-62401SGA-TTG-1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": 57,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-02T23:59:00Z",
+   "venue": "Prince Edward Theatre, London",
+   "score": 85
   },
   {
    "id": "todaytix-12634",
@@ -607,27 +557,27 @@
    "score": 84
   },
   {
-   "id": "olt-the-mousetrap-92715",
+   "id": "olt-sinatra-the-musical-111469026",
    "source": "olt",
-   "title": "The Mousetrap",
-   "subtitle": "Drama, Plays",
+   "title": "Sinatra The Musical",
+   "subtitle": "Musical",
    "category": "theatre",
    "kind": "offer",
    "badges": [
     "Save up to 49%",
-    "From £28"
+    "From £35"
    ],
    "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-mousetrap-92715/",
-   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MT-SEPT26-SOLT-1200x600px-copy-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
+   "url": "https://officiallondontheatre.com/show/sinatra-the-musical-111469026/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/02/SIN26_Q3_010_Post-Opening-Tickets-Agent-buttons_SOLT_1200x600px_AW-768x384.jpg",
+   "price": 35.0,
+   "priceText": "from £35",
    "discount": 49,
    "code": "",
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-22T23:59:00Z",
+   "expires": "2026-12-23T23:59:00Z",
    "venue": "London",
    "score": 84
   },
@@ -751,6 +701,31 @@
    "published": null,
    "expires": "2027-01-17T23:59:00Z",
    "venue": "Alexandra Palace, London",
+   "score": 83
+  },
+  {
+   "id": "olt-the-hunger-games-on-stage-111466358",
+   "source": "olt",
+   "title": "The Hunger Games: On Stage",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 47%",
+    "From £25"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-hunger-games-on-stage-111466358/",
+   "image": "https://officiallondontheatre.com/app/uploads/2025/11/THG_OLT-DIGI-ASSETS_NOV25_1200x600-1-768x384.jpg",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": 47,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-23T23:59:00Z",
+   "venue": "London",
    "score": 83
   },
   {
@@ -1144,28 +1119,28 @@
    "score": 78
   },
   {
-   "id": "hukd-5028472",
-   "source": "hukd",
-   "title": "Meerkat Movies – 2 for 1 Cinema Tickets Every Tuesday or Wednesday (No Purchase Required / via App)",
-   "subtitle": "Compare The Market",
-   "category": "cinema",
-   "kind": "deal",
+   "id": "olt-high-school-musical-111473306",
+   "source": "olt",
+   "title": "High School Musical",
+   "subtitle": "Family, Musical",
+   "category": "theatre",
+   "kind": "offer",
    "badges": [
-    "637°",
-    "50% off"
+    "Save up to 39%",
+    "From £43.40"
    ],
-   "merchant": "Compare The Market",
-   "url": "https://www.hotukdeals.com/deals/meerkat-movies-2-for-1-cinema-tickets-every-tuesday-or-wednesday-no-purchase-required-via-app-5028472",
-   "image": "https://images.hotukdeals.com/threads/raw/aiYzo/5028472_1/re/768x768/qt/60/5028472_1.jpg",
-   "price": null,
-   "priceText": "",
-   "discount": 50,
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
+   "price": 43.4,
+   "priceText": "from £43.40",
+   "discount": 39,
    "code": "",
-   "heat": 636.6,
+   "heat": null,
    "rating": null,
-   "published": "2026-11-10T15:59:41Z",
-   "expires": "2027-07-19T22:59:00Z",
-   "venue": "",
+   "published": null,
+   "expires": "2026-12-26T23:59:00Z",
+   "venue": "London",
    "score": 78
   },
   {
@@ -1191,31 +1166,6 @@
    "published": null,
    "expires": null,
    "venue": "Trafalgar Theatre, London",
-   "score": 78
-  },
-  {
-   "id": "olt-speculations-111477147",
-   "source": "olt",
-   "title": "Speculations",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 39%",
-    "From £13.65"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
-   "price": 13.65,
-   "priceText": "from £13.65",
-   "discount": 39,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-17T23:59:00Z",
-   "venue": "London",
    "score": 78
   },
   {
@@ -1318,31 +1268,6 @@
    "score": 77
   },
   {
-   "id": "olt-high-school-musical-111473306",
-   "source": "olt",
-   "title": "High School Musical",
-   "subtitle": "Family, Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 38%",
-    "From £43.40"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
-   "price": 43.4,
-   "priceText": "from £43.40",
-   "discount": 38,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-24T23:59:00Z",
-   "venue": "London",
-   "score": 77
-  },
-  {
    "id": "todaytix-48604",
    "source": "todaytix",
    "title": "Julie",
@@ -1391,6 +1316,31 @@
    "score": 77
   },
   {
+   "id": "hukd-5028472",
+   "source": "hukd",
+   "title": "Meerkat Movies – 2 for 1 Cinema Tickets Every Tuesday or Wednesday (No Purchase Required / via App)",
+   "subtitle": "Compare The Market",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "637°",
+    "50% off"
+   ],
+   "merchant": "Compare The Market",
+   "url": "https://www.hotukdeals.com/deals/meerkat-movies-2-for-1-cinema-tickets-every-tuesday-or-wednesday-no-purchase-required-via-app-5028472",
+   "image": "https://images.hotukdeals.com/threads/raw/aiYzo/5028472_1/re/768x768/qt/60/5028472_1.jpg",
+   "price": null,
+   "priceText": "",
+   "discount": 50,
+   "code": "",
+   "heat": 636.6,
+   "rating": null,
+   "published": "2026-11-10T15:59:41Z",
+   "expires": "2027-07-19T22:59:00Z",
+   "venue": "",
+   "score": 77
+  },
+  {
    "id": "todaytix-48119",
    "source": "todaytix",
    "title": "Miss Bennet: Christmas at Pemberley",
@@ -1427,8 +1377,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/23350-moulin-rouge-the-musical",
    "image": "https://images.ctfassets.net/6pezt69ih962/5HEjkirOrUFjdQq5xIaJDm/182a58a79ea363d878bf8f6d5895b845/MR-JAN25-BBs-TTG-1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 33.0,
-   "priceText": "from £33",
+   "price": 28.0,
+   "priceText": "from £28",
    "discount": null,
    "code": "",
    "heat": null,
@@ -1460,6 +1410,31 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Gillian Lynne Theatre, London",
+   "score": 77
+  },
+  {
+   "id": "olt-rent-111473523",
+   "source": "olt",
+   "title": "Rent",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 38%",
+    "From £22.51"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/rent-111473523/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/05/6a0740e541c80e555922bed5_RENT_ATG_ON-SALE-ASSETS-MAY26_1920x1080-TITLE-TREATMENT-768x432.jpg",
+   "price": 22.51,
+   "priceText": "from £22.51",
+   "discount": 38,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-23T23:59:00Z",
+   "venue": "London",
    "score": 77
   },
   {
@@ -1701,31 +1676,6 @@
    "published": null,
    "expires": "2027-02-06T23:59:00Z",
    "venue": "Theatre Royal Haymarket, London",
-   "score": 75
-  },
-  {
-   "id": "olt-cabaret-111429752",
-   "source": "olt",
-   "title": "Cabaret",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 34%",
-    "From £37.15"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/cabaret-111429752/",
-   "image": "https://officiallondontheatre.com/app/uploads/2021/11/1200x600-2-1-768x384.jpg",
-   "price": 37.15,
-   "priceText": "from £37.15",
-   "discount": 34,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-24T23:59:00Z",
-   "venue": "London",
    "score": 75
   },
   {
@@ -2260,6 +2210,31 @@
    "score": 75
   },
   {
+   "id": "olt-cabaret-111429752",
+   "source": "olt",
+   "title": "Cabaret",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 32%",
+    "From £37.15"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/cabaret-111429752/",
+   "image": "https://officiallondontheatre.com/app/uploads/2021/11/1200x600-2-1-768x384.jpg",
+   "price": 37.15,
+   "priceText": "from £37.15",
+   "discount": 32,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-24T23:59:00Z",
+   "venue": "London",
+   "score": 74
+  },
+  {
    "id": "todaytix-46825",
    "source": "todaytix",
    "title": "La Distance",
@@ -2604,27 +2579,52 @@
    "score": 73
   },
   {
-   "id": "olt-rent-111473523",
+   "id": "olt-the-mousetrap-92715",
    "source": "olt",
-   "title": "Rent",
-   "subtitle": "Musical",
+   "title": "The Mousetrap",
+   "subtitle": "Drama, Plays",
    "category": "theatre",
    "kind": "offer",
    "badges": [
     "Special offer",
-    "From £22.51"
+    "From £28"
    ],
    "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/rent-111473523/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/05/6a0740e541c80e555922bed5_RENT_ATG_ON-SALE-ASSETS-MAY26_1920x1080-TITLE-TREATMENT-768x432.jpg",
-   "price": 22.51,
-   "priceText": "from £22.51",
+   "url": "https://officiallondontheatre.com/show/the-mousetrap-92715/",
+   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MT-SEPT26-SOLT-1200x600px-copy-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
    "discount": null,
    "code": "",
    "heat": null,
    "rating": null,
    "published": null,
    "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
+   "id": "olt-titanique-111446286",
+   "source": "olt",
+   "title": "Titaníque",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 31%",
+    "From £27"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/titanique-111446286/",
+   "image": "https://officiallondontheatre.com/app/uploads/2024/09/TQE516-AgentClosingAsset-1200x600-1-768x384.jpg",
+   "price": 27.0,
+   "priceText": "from £27",
+   "discount": 31,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-24T23:59:00Z",
    "venue": "London",
    "score": 73
   },
@@ -2747,7 +2747,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2027-01-07T23:59:00Z",
+   "expires": "2027-01-28T23:59:00Z",
    "venue": "London",
    "score": 72
   },
@@ -3986,6 +3986,30 @@
    "expires": null,
    "venue": "",
    "score": 49
+  },
+  {
+   "id": "news-how-to-get-ella-langley-tickets-for-2027-uk-tour-as-final-pre-sale-goes-live",
+   "source": "news",
+   "title": "How to get Ella Langley tickets for 2027 UK tour as final pre-sale goes live",
+   "subtitle": "Radio Times",
+   "category": "music",
+   "kind": "news",
+   "badges": [
+    "Radio Times"
+   ],
+   "merchant": "Radio Times",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1acjR0WmRaMzZFeDdKei1Ud2J5R2tTRWJMdnMyZzdtdlkxYWlkRE8xNXNNZkVvcDJDRDIzQ2stMDBIV1h6dWVLdjNXYUtGTTRnd1RpNDRKcW9sSnRuN3UyY2pONHpDRVJMaEtvVGZhUlZjemhyZEdmS1NQaw?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-10T08:00:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 47
   }
  ]
 }
