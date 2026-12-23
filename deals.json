@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T10:26:12Z",
+ "generatedAt": "2026-12-23T19:08:17Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 35,
+   "count": 34,
    "errors": []
   },
   {
@@ -17,7 +17,7 @@
    "url": "https://www.todaytix.com/london",
    "about": "A major official ticket seller — discounts, daily £ Rush seats, Lottery tickets and no-fee offers.",
    "ok": true,
-   "count": 97,
+   "count": 98,
    "errors": []
   },
   {
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 31,
+   "count": 32,
    "errors": []
   },
   {
@@ -145,7 +145,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "374°",
+    "384°",
     "FREE"
    ],
    "merchant": "O2 Priority",
@@ -155,7 +155,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 374.5,
+   "heat": 383.9,
    "rating": null,
    "published": "2026-12-18T20:14:47Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -184,6 +184,31 @@
    "rating": null,
    "published": null,
    "expires": "2027-01-10T23:59:00Z",
+   "venue": "London",
+   "score": 88
+  },
+  {
+   "id": "olt-sinatra-the-musical-111469026",
+   "source": "olt",
+   "title": "Sinatra The Musical",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 56%",
+    "From £35"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/sinatra-the-musical-111469026/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/02/SIN26_Q3_010_Post-Opening-Tickets-Agent-buttons_SOLT_1200x600px_AW-768x384.jpg",
+   "price": 35.0,
+   "priceText": "from £35",
+   "discount": 56,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-28T23:59:00Z",
    "venue": "London",
    "score": 88
   },
@@ -234,6 +259,55 @@
    "published": null,
    "expires": "2027-01-10T23:59:00Z",
    "venue": "Emerald Theatre, London",
+   "score": 87
+  },
+  {
+   "id": "todaytix-48252",
+   "source": "todaytix",
+   "title": "Little Dancer: A New Musical",
+   "subtitle": "Theatre Royal Haymarket",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 64%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/48252-little-dancer-a-new-musical",
+   "image": "https://images.ctfassets.net/6pezt69ih962/7ieoGx38if5FNzYmYPuC8O/80811de7900818081f0f4b25ffeadfa3/MM_LD_2026010_TTG_Digital_Assets1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 64,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-03-27T23:59:00Z",
+   "venue": "Theatre Royal Haymarket, London",
+   "score": 87
+  },
+  {
+   "id": "olt-oliver-111446304",
+   "source": "olt",
+   "title": "Oliver!",
+   "subtitle": "Musical, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 55%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
+   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 55,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-23T23:59:00Z",
+   "venue": "London",
    "score": 87
   },
   {
@@ -508,31 +582,6 @@
    "score": 84
   },
   {
-   "id": "olt-les-miserables-76782",
-   "source": "olt",
-   "title": "Les Misérables",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 50%",
-    "From £28"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/les-miserables-76782/",
-   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MIS_Updated-Ticket-Agent_1200x600_1_AW-2-1-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 50,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-24T23:59:00Z",
-   "venue": "London",
-   "score": 84
-  },
-  {
    "id": "todaytix-47034",
    "source": "todaytix",
    "title": "Romeo & Juliet - English National Ballet",
@@ -554,31 +603,6 @@
    "published": null,
    "expires": "2027-01-24T23:59:00Z",
    "venue": "London Coliseum, London",
-   "score": 84
-  },
-  {
-   "id": "olt-sinatra-the-musical-111469026",
-   "source": "olt",
-   "title": "Sinatra The Musical",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 49%",
-    "From £35"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/sinatra-the-musical-111469026/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/02/SIN26_Q3_010_Post-Opening-Tickets-Agent-buttons_SOLT_1200x600px_AW-768x384.jpg",
-   "price": 35.0,
-   "priceText": "from £35",
-   "discount": 49,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-23T23:59:00Z",
-   "venue": "London",
    "score": 84
   },
   {
@@ -704,31 +728,6 @@
    "score": 83
   },
   {
-   "id": "olt-the-hunger-games-on-stage-111466358",
-   "source": "olt",
-   "title": "The Hunger Games: On Stage",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 47%",
-    "From £25"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-hunger-games-on-stage-111466358/",
-   "image": "https://officiallondontheatre.com/app/uploads/2025/11/THG_OLT-DIGI-ASSETS_NOV25_1200x600-1-768x384.jpg",
-   "price": 25.0,
-   "priceText": "from £25",
-   "discount": 47,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-23T23:59:00Z",
-   "venue": "London",
-   "score": 83
-  },
-  {
    "id": "olt-the-nutcracker-and-the-mouse-king-111478695",
    "source": "olt",
    "title": "The Nutcracker And The Mouse King",
@@ -752,6 +751,80 @@
    "expires": "2027-01-03T23:59:00Z",
    "venue": "London",
    "score": 83
+  },
+  {
+   "id": "olt-father-christmas-needs-a-wee-111445732",
+   "source": "olt",
+   "title": "Father Christmas Needs A Wee!",
+   "subtitle": "Christmas, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 46%",
+    "From £15"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/father-christmas-needs-a-wee-111445732/",
+   "image": "https://officiallondontheatre.com/app/uploads/2024/07/1200w_x_600h_FCNAW_vgxmos-1-768x384.jpg",
+   "price": 15.0,
+   "priceText": "from £15",
+   "discount": 46,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-24T23:59:00Z",
+   "venue": "London",
+   "score": 82
+  },
+  {
+   "id": "hukd-5072265",
+   "source": "hukd",
+   "title": "£2 tickets for selected Christmas family films (adult must accompany a child)",
+   "subtitle": "Cineworld",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "1125°"
+   ],
+   "merchant": "Cineworld",
+   "url": "https://www.hotukdeals.com/deals/ps2-tickets-for-selected-christmas-family-films-at-cineworld-adult-must-accompany-a-child-5072265",
+   "image": "https://images.hotukdeals.com/threads/raw/0nfTG/5072265_1/re/768x768/qt/60/5072265_1.jpg",
+   "price": 2,
+   "priceText": "£2",
+   "discount": null,
+   "code": "",
+   "heat": 1125.0,
+   "rating": null,
+   "published": "2026-12-23T07:09:24Z",
+   "expires": null,
+   "venue": "",
+   "score": 82
+  },
+  {
+   "id": "olt-les-miserables-76782",
+   "source": "olt",
+   "title": "Les Misérables",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 44%",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/les-miserables-76782/",
+   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MIS_Updated-Ticket-Agent_1200x600_1_AW-2-1-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 44,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-24T23:59:00Z",
+   "venue": "London",
+   "score": 81
   },
   {
    "id": "todaytix-34706",
@@ -896,7 +969,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-27T23:59:00Z",
+   "expires": "2026-12-30T23:59:00Z",
    "venue": "London",
    "score": 80
   },
@@ -996,31 +1069,6 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Shaftesbury Theatre, London",
-   "score": 79
-  },
-  {
-   "id": "olt-oliver-111446304",
-   "source": "olt",
-   "title": "Oliver!",
-   "subtitle": "Musical, Family",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 40%",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
-   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
-   "price": 23.0,
-   "priceText": "from £23",
-   "discount": 40,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-23T23:59:00Z",
-   "venue": "London",
    "score": 79
   },
   {
@@ -1152,19 +1200,19 @@
    "kind": "offer",
    "badges": [
     "Save up to 39%",
-    "From £43.40"
+    "From £31.40"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
-   "price": 43.4,
-   "priceText": "from £43.40",
+   "price": 31.4,
+   "priceText": "from £31.40",
    "discount": 39,
    "code": "",
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-26T23:59:00Z",
+   "expires": "2026-12-27T23:59:00Z",
    "venue": "London",
    "score": 78
   },
@@ -1239,7 +1287,32 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-27T23:59:00Z",
+   "expires": "2026-12-30T23:59:00Z",
+   "venue": "London",
+   "score": 78
+  },
+  {
+   "id": "olt-the-hunger-games-on-stage-111466358",
+   "source": "olt",
+   "title": "The Hunger Games: On Stage",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 39%",
+    "From £25"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-hunger-games-on-stage-111466358/",
+   "image": "https://officiallondontheatre.com/app/uploads/2025/11/THG_OLT-DIGI-ASSETS_NOV25_1200x600-1-768x384.jpg",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": 39,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-23T23:59:00Z",
    "venue": "London",
    "score": 78
   },
@@ -1427,8 +1500,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/23350-moulin-rouge-the-musical",
    "image": "https://images.ctfassets.net/6pezt69ih962/5HEjkirOrUFjdQq5xIaJDm/182a58a79ea363d878bf8f6d5895b845/MR-JAN25-BBs-TTG-1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 33.0,
-   "priceText": "from £33",
+   "price": 23.0,
+   "priceText": "from £23",
    "discount": null,
    "code": "",
    "heat": null,
@@ -1460,31 +1533,6 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Gillian Lynne Theatre, London",
-   "score": 77
-  },
-  {
-   "id": "olt-rent-111473523",
-   "source": "olt",
-   "title": "Rent",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 38%",
-    "From £22.51"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/rent-111473523/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/05/6a0740e541c80e555922bed5_RENT_ATG_ON-SALE-ASSETS-MAY26_1920x1080-TITLE-TREATMENT-768x432.jpg",
-   "price": 22.51,
-   "priceText": "from £22.51",
-   "discount": 38,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
    "score": 77
   },
   {
@@ -1678,30 +1726,6 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Queen Elizabeth Hall - Southbank Centre, London",
-   "score": 76
-  },
-  {
-   "id": "hukd-5072265",
-   "source": "hukd",
-   "title": "£2 tickets for selected Christmas family films (adult must accompany a child)",
-   "subtitle": "Cineworld",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "184°"
-   ],
-   "merchant": "Cineworld",
-   "url": "https://www.hotukdeals.com/deals/ps2-tickets-for-selected-christmas-family-films-at-cineworld-adult-must-accompany-a-child-5072265",
-   "image": "https://images.hotukdeals.com/threads/raw/0nfTG/5072265_1/re/768x768/qt/60/5072265_1.jpg",
-   "price": 2,
-   "priceText": "£2",
-   "discount": null,
-   "code": "",
-   "heat": 183.5,
-   "rating": null,
-   "published": "2026-12-23T07:09:24Z",
-   "expires": null,
-   "venue": "",
    "score": 76
   },
   {
@@ -2137,55 +2161,6 @@
    "score": 75
   },
   {
-   "id": "olt-the-book-of-mormon-157833",
-   "source": "olt",
-   "title": "The Book Of Mormon",
-   "subtitle": "Comedy, Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 34%",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-book-of-mormon-157833/",
-   "image": "https://officiallondontheatre.com/app/uploads/2012/10/679593575-bom_nov24_solt_socialassets_saleslisting_1200x600-2-1-768x384.jpg",
-   "price": 23.0,
-   "priceText": "from £23",
-   "discount": 34,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-23T23:59:00Z",
-   "venue": "London",
-   "score": 75
-  },
-  {
-   "id": "todaytix-36456",
-   "source": "todaytix",
-   "title": "The Hunger Games: On Stage",
-   "subtitle": "Troubadour Canary Wharf Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 40%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/36456-the-hunger-games",
-   "image": "https://images.ctfassets.net/6pezt69ih962/5AsPwIDheKTDPr9x3y0Yt0/9a7a947fde78926696ecaaa6cbb429ee/THG_TTG_KATNISS_ASSETS_1080x1080_Social.jpg?w=400&h=400&fit=fill",
-   "price": 29.0,
-   "priceText": "from £29",
-   "discount": 40,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "Troubadour Canary Wharf Theatre, London",
-   "score": 75
-  },
-  {
    "id": "todaytix-43642",
    "source": "todaytix",
    "title": "The Magicians Table",
@@ -2304,7 +2279,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-24T23:59:00Z",
+   "expires": "2027-03-20T23:59:00Z",
    "venue": "London",
    "score": 74
   },
@@ -2321,8 +2296,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/46825-la-distance",
    "image": "https://images.ctfassets.net/6pezt69ih962/1gu95vBE8dxn25yEVFxC26/7b12c9eb0f0770ed3f5bb3ae3992b9e5/EC_YoungVic_LaDistance_Facebook_1080x1080px_WithTitle.jpg?w=400&h=400&fit=fill",
-   "price": 25.0,
-   "priceText": "from £25",
+   "price": 35.0,
+   "priceText": "from £35",
    "discount": 38,
    "code": "",
    "heat": null,
@@ -2429,55 +2404,6 @@
    "score": 73
   },
   {
-   "id": "todaytix-48724",
-   "source": "todaytix",
-   "title": "Desire Under the Elms",
-   "subtitle": "Almeida Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 36%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/48724-desire-under-the-elms",
-   "image": "https://images.ctfassets.net/6pezt69ih962/2Ed7H2Fk0drB2FiJyX27kj/ecbc70642cafbf94bd96f55e19fea9de/Almeida_DUTE_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 25.0,
-   "priceText": "from £25",
-   "discount": 36,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-23T23:59:00Z",
-   "venue": "Almeida Theatre, London",
-   "score": 73
-  },
-  {
-   "id": "olt-father-christmas-needs-a-wee-111445732",
-   "source": "olt",
-   "title": "Father Christmas Needs A Wee!",
-   "subtitle": "Christmas, Family",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Special offer",
-    "From £20.10"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/father-christmas-needs-a-wee-111445732/",
-   "image": "https://officiallondontheatre.com/app/uploads/2024/07/1200w_x_600h_FCNAW_vgxmos-1-768x384.jpg",
-   "price": 20.1,
-   "priceText": "from £20.10",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "London",
-   "score": 73
-  },
-  {
    "id": "olt-jesus-christ-superstar-111470377",
    "source": "olt",
    "title": "Jesus Christ Superstar",
@@ -2486,13 +2412,13 @@
    "kind": "offer",
    "badges": [
     "Special offer",
-    "From £40"
+    "From £28"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/jesus-christ-superstar-111470377/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/03/8490_82_JCS_OLT_1200x600-768x384.jpg",
-   "price": 40.0,
-   "priceText": "from £40",
+   "price": 28.0,
+   "priceText": "from £28",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2643,6 +2569,31 @@
    "image": "https://officiallondontheatre.com/app/uploads/2026/02/PRIDE26_Q4_040_Post-Opening-Ticket-Agent-Buttons_SOLT_1200x600-768x384.jpg",
    "price": 24.0,
    "priceText": "from £24",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
+   "id": "olt-showstopper-111424735",
+   "source": "olt",
+   "title": "Showstopper! The Improvised Musical",
+   "subtitle": "Entertainment, Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £21.60"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/showstopper-111424735/",
+   "image": "https://officiallondontheatre.com/app/uploads/2020/10/1200x600_osh9mo-1-1-768x384.jpg",
+   "price": 21.6,
+   "priceText": "from £21.60",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2851,30 +2802,6 @@
    "score": 72
   },
   {
-   "id": "hukd-5063777",
-   "source": "hukd",
-   "title": "Odeon Classic movies Start £3, most £5. Various days/times eg Die Hard, It's a Wonderful Life, Home Alone, Elf - Lee Valley (+ national)",
-   "subtitle": "ODEON",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "83°"
-   ],
-   "merchant": "ODEON",
-   "url": "https://www.hotukdeals.com/deals/odeon-classic-movies-starting-ps3-most-ps5-various-daystimes-eg-die-hard-its-a-wonderful-life-home-alone-elf-lee-valley-national-5063777",
-   "image": "https://images.hotukdeals.com/threads/raw/18IW1/5063777_1/re/768x768/qt/60/5063777_1.jpg",
-   "price": 5,
-   "priceText": "£5",
-   "discount": null,
-   "code": "",
-   "heat": 83.0,
-   "rating": null,
-   "published": "2026-12-13T12:05:09Z",
-   "expires": null,
-   "venue": "",
-   "score": 72
-  },
-  {
    "id": "hukd-4962031",
    "source": "hukd",
    "title": "Hyde Park Winter Wonderland Tickets - November-January Dates",
@@ -2923,6 +2850,30 @@
    "score": 71
   },
   {
+   "id": "hukd-5063777",
+   "source": "hukd",
+   "title": "Odeon Classic movies Start £3, most £5. Various days/times eg Die Hard, It's a Wonderful Life, Home Alone, Elf - Lee Valley (+ national)",
+   "subtitle": "ODEON",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "83°"
+   ],
+   "merchant": "ODEON",
+   "url": "https://www.hotukdeals.com/deals/odeon-classic-movies-starting-ps3-most-ps5-various-daystimes-eg-die-hard-its-a-wonderful-life-home-alone-elf-lee-valley-national-5063777",
+   "image": "https://images.hotukdeals.com/threads/raw/18IW1/5063777_1/re/768x768/qt/60/5063777_1.jpg",
+   "price": 5,
+   "priceText": "£5",
+   "discount": null,
+   "code": "",
+   "heat": 83.0,
+   "rating": null,
+   "published": "2026-12-13T12:05:09Z",
+   "expires": null,
+   "venue": "",
+   "score": 71
+  },
+  {
    "id": "todaytix-26881",
    "source": "todaytix",
    "title": "Potted Panto",
@@ -2944,6 +2895,30 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Apollo Theatre, London",
+   "score": 71
+  },
+  {
+   "id": "todaytix-36456",
+   "source": "todaytix",
+   "title": "The Hunger Games: On Stage",
+   "subtitle": "Troubadour Canary Wharf Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 32%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/36456-the-hunger-games",
+   "image": "https://images.ctfassets.net/6pezt69ih962/5AsPwIDheKTDPr9x3y0Yt0/9a7a947fde78926696ecaaa6cbb429ee/THG_TTG_KATNISS_ASSETS_1080x1080_Social.jpg?w=400&h=400&fit=fill",
+   "price": 29.0,
+   "priceText": "from £29",
+   "discount": 32,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "Troubadour Canary Wharf Theatre, London",
    "score": 71
   },
   {
@@ -3045,6 +3020,30 @@
    "score": 70
   },
   {
+   "id": "todaytix-26120",
+   "source": "todaytix",
+   "title": "Cirque du Soleil - Kurios",
+   "subtitle": "Royal Albert Hall",
+   "category": "comedy",
+   "kind": "offer",
+   "badges": [
+    "Save 30%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/26120-cirque-du-soleil-kurios",
+   "image": "https://images.ctfassets.net/6pezt69ih962/1AjY4hTzAkRjHXaiTiGi3K/3aac27da808c6e0df7b864620f915708/KURIOS_TTG_ASSETS_SEP26_AW_1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 45.0,
+   "priceText": "from £45",
+   "discount": 30,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-02-28T23:59:00Z",
+   "venue": "Royal Albert Hall, London",
+   "score": 70
+  },
+  {
    "id": "todaytix-48392",
    "source": "todaytix",
    "title": "Lee Mead: Twenty Years in Technicolour",
@@ -3066,6 +3065,31 @@
    "published": null,
    "expires": "2027-07-11T23:59:00Z",
    "venue": "Adelphi Theatre, London",
+   "score": 70
+  },
+  {
+   "id": "olt-the-book-of-mormon-157833",
+   "source": "olt",
+   "title": "The Book Of Mormon",
+   "subtitle": "Comedy, Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 26%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-book-of-mormon-157833/",
+   "image": "https://officiallondontheatre.com/app/uploads/2012/10/679593575-bom_nov24_solt_socialassets_saleslisting_1200x600-2-1-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 26,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-23T23:59:00Z",
+   "venue": "London",
    "score": 70
   },
   {
@@ -3124,7 +3148,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "979°",
+    "992°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -3134,7 +3158,7 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 979.3,
+   "heat": 991.9,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -3213,31 +3237,6 @@
    "published": "2026-10-25T06:40:38Z",
    "expires": null,
    "venue": "",
-   "score": 68
-  },
-  {
-   "id": "olt-showstopper-111424735",
-   "source": "olt",
-   "title": "Showstopper! The Improvised Musical",
-   "subtitle": "Entertainment, Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 21%",
-    "From £21.60"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/showstopper-111424735/",
-   "image": "https://officiallondontheatre.com/app/uploads/2020/10/1200x600_osh9mo-1-1-768x384.jpg",
-   "price": 21.6,
-   "priceText": "from £21.60",
-   "discount": 21,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-02-22T23:59:00Z",
-   "venue": "London",
    "score": 68
   },
   {
@@ -3640,8 +3639,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/47065-into-the-woods",
    "image": "https://images.ctfassets.net/6pezt69ih962/3fVdkuh5FVogPEO5zA2Us8/303cc067475df2d65585ea5d083f6020/ITW26_Q4_017_TTG_post_opening_assets_1080x1080_AW.jpg?w=400&h=400&fit=fill",
-   "price": 23.0,
-   "priceText": "from £23",
+   "price": 18,
+   "priceText": "from £18",
    "discount": 19,
    "code": "",
    "heat": null,
@@ -3925,7 +3924,7 @@
    "category": "theatre",
    "kind": "deal",
    "badges": [
-    "68°"
+    "77°"
    ],
    "merchant": "TodayTix",
    "url": "https://www.hotukdeals.com/deals/beetlejuice-the-musical-west-end-tickets-5068611",
@@ -3934,7 +3933,7 @@
    "priceText": "£25",
    "discount": null,
    "code": "",
-   "heat": 68.5,
+   "heat": 77.0,
    "rating": null,
    "published": "2026-12-18T14:39:45Z",
    "expires": "2027-01-02T23:59:00Z",
@@ -3965,6 +3964,31 @@
    "expires": "2027-03-30T22:59:00Z",
    "venue": "",
    "score": 61
+  },
+  {
+   "id": "hukd-5072581",
+   "source": "hukd",
+   "title": "20% off Cineworld eGift Cards + Unlimited - With Code",
+   "subtitle": "Cineworld",
+   "category": "cinema",
+   "kind": "voucher",
+   "badges": [
+    "81°",
+    "20% off"
+   ],
+   "merchant": "Cineworld",
+   "url": "https://www.hotukdeals.com/vouchers/20-off-cineworld-gift-cards-unlimited-5072581",
+   "image": "https://images.hotukdeals.com/threads/raw/jompd/5072581_1/re/768x768/qt/60/5072581_1.jpg",
+   "price": null,
+   "priceText": "",
+   "discount": 20,
+   "code": "",
+   "heat": 81.0,
+   "rating": null,
+   "published": "2026-12-23T13:18:58Z",
+   "expires": "2026-12-23T23:59:00Z",
+   "venue": "",
+   "score": 60
   },
   {
    "id": "hukd-5024934",
