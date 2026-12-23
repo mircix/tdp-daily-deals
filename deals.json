@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T01:28:15Z",
+ "generatedAt": "2026-12-23T10:26:12Z",
  "sources": [
   {
    "id": "olt",
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 30,
+   "count": 31,
    "errors": []
   },
   {
@@ -34,11 +34,9 @@
    "name": "News",
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
-   "ok": false,
-   "count": 0,
-   "errors": [
-    "headlines: HTTP Error 429: Too Many Requests"
-   ]
+   "ok": true,
+   "count": 2,
+   "errors": []
   }
  ],
  "categories": [
@@ -382,7 +380,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-23T23:59:00Z",
+   "expires": "2026-12-27T23:59:00Z",
    "venue": "London",
    "score": 86
   },
@@ -670,8 +668,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/47964-matthew-bournes-new-adventures-cinderella",
    "image": "https://images.ctfassets.net/6pezt69ih962/304PCr8LCtsACvBnA0cdBx/44301693485f6eff64ba16770b5a54cf/8429_40_CIND_Social_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 18.0,
-   "priceText": "from £18",
+   "price": 35.0,
+   "priceText": "from £35",
    "discount": 53,
    "code": "",
    "heat": null,
@@ -754,6 +752,30 @@
    "expires": "2027-01-03T23:59:00Z",
    "venue": "London",
    "score": 83
+  },
+  {
+   "id": "todaytix-34706",
+   "source": "todaytix",
+   "title": "The Devil Wears Prada",
+   "subtitle": "Dominion Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 49%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/34706-the-devil-wears-prada",
+   "image": "https://images.ctfassets.net/6pezt69ih962/5jG7BK43fAunWigytWCJHo/b942a936ab103b2a5d4c9f51d5225466/DWP-2026-10-TeriHatcherMiranda-BBs-TTG-1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 49,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "Dominion Theatre, London",
+   "score": 81
   },
   {
    "id": "olt-avenue-q-111466206",
@@ -1461,7 +1483,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-23T23:59:00Z",
+   "expires": null,
    "venue": "London",
    "score": 77
   },
@@ -1487,30 +1509,6 @@
    "published": null,
    "expires": null,
    "venue": "Vaudeville Theatre, London",
-   "score": 77
-  },
-  {
-   "id": "todaytix-48394",
-   "source": "todaytix",
-   "title": "Spitfire Girls",
-   "subtitle": "Park Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 42%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/48394-spitfire-girls",
-   "image": "https://images.ctfassets.net/6pezt69ih962/3ZmU4EDR3stkonQsGcT5eu/c033552ecb6aa80d472c331e41701512/Spitfire_Girls__1080x1080_.jpg?w=400&h=400&fit=fill",
-   "price": 25.0,
-   "priceText": "from £25",
-   "discount": 42,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-02-27T23:59:00Z",
-   "venue": "Park Theatre, London",
    "score": 77
   },
   {
@@ -1680,6 +1678,30 @@
    "published": null,
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Queen Elizabeth Hall - Southbank Centre, London",
+   "score": 76
+  },
+  {
+   "id": "hukd-5072265",
+   "source": "hukd",
+   "title": "£2 tickets for selected Christmas family films (adult must accompany a child)",
+   "subtitle": "Cineworld",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "184°"
+   ],
+   "merchant": "Cineworld",
+   "url": "https://www.hotukdeals.com/deals/ps2-tickets-for-selected-christmas-family-films-at-cineworld-adult-must-accompany-a-child-5072265",
+   "image": "https://images.hotukdeals.com/threads/raw/0nfTG/5072265_1/re/768x768/qt/60/5072265_1.jpg",
+   "price": 2,
+   "priceText": "£2",
+   "discount": null,
+   "code": "",
+   "heat": 183.5,
+   "rating": null,
+   "published": "2026-12-23T07:09:24Z",
+   "expires": null,
+   "venue": "",
    "score": 76
   },
   {
@@ -2067,27 +2089,27 @@
    "score": 75
   },
   {
-   "id": "todaytix-46142",
+   "id": "todaytix-48394",
    "source": "todaytix",
-   "title": "Sinatra The Musical",
-   "subtitle": "Aldwych Theatre",
+   "title": "Spitfire Girls",
+   "subtitle": "Park Theatre",
    "category": "theatre",
-   "kind": "rush",
+   "kind": "offer",
    "badges": [
-    "£30 Rush tickets"
+    "Save 40%"
    ],
    "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/46142-sinatra-the-musical",
-   "image": "https://images.ctfassets.net/6pezt69ih962/3R1ThZTvj3mlBY8a8C68gD/270cdf226b5529f3f07b7f09579ebe1a/Sinatra_Sq.png?w=400&h=400&fit=fill",
-   "price": 30.0,
-   "priceText": "from £30",
-   "discount": null,
+   "url": "https://www.todaytix.com/london/shows/48394-spitfire-girls",
+   "image": "https://images.ctfassets.net/6pezt69ih962/3ZmU4EDR3stkonQsGcT5eu/c033552ecb6aa80d472c331e41701512/Spitfire_Girls__1080x1080_.jpg?w=400&h=400&fit=fill",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": 40,
    "code": "",
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2027-04-10T23:59:00Z",
-   "venue": "Aldwych Theatre, London",
+   "expires": "2027-02-27T23:59:00Z",
+   "venue": "Park Theatre, London",
    "score": 75
   },
   {
@@ -2631,6 +2653,31 @@
    "score": 73
   },
   {
+   "id": "todaytix-46142",
+   "source": "todaytix",
+   "title": "Sinatra The Musical",
+   "subtitle": "Aldwych Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 36%",
+    "£30 Rush tickets"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/46142-sinatra-the-musical",
+   "image": "https://images.ctfassets.net/6pezt69ih962/3R1ThZTvj3mlBY8a8C68gD/270cdf226b5529f3f07b7f09579ebe1a/Sinatra_Sq.png?w=400&h=400&fit=fill",
+   "price": 25.0,
+   "priceText": "from £25",
+   "discount": 36,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-04-10T23:59:00Z",
+   "venue": "Aldwych Theatre, London",
+   "score": 73
+  },
+  {
    "id": "olt-the-mousetrap-92715",
    "source": "olt",
    "title": "The Mousetrap",
@@ -3022,30 +3069,6 @@
    "score": 70
   },
   {
-   "id": "todaytix-47170",
-   "source": "todaytix",
-   "title": "Scrooge: Cirque Extravaganza",
-   "subtitle": "Excel London",
-   "category": "comedy",
-   "kind": "offer",
-   "badges": [
-    "Pay No Fees"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/47170-scrooge-a-cirque-extravaganza",
-   "image": "https://images.ctfassets.net/6pezt69ih962/7IENc4YdhPpquxr9rkrO7S/7720468e4583787c8abfd750cdae8033/TTG1.jpg?w=400&h=400&fit=fill",
-   "price": 29.99,
-   "priceText": "from £29.99",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-28T23:59:00Z",
-   "venue": "Excel London, London",
-   "score": 70
-  },
-  {
    "id": "todaytix-48672",
    "source": "todaytix",
    "title": "The Captain",
@@ -3101,7 +3124,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "971°",
+    "979°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -3111,7 +3134,7 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 971.2,
+   "heat": 979.3,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -4014,6 +4037,54 @@
    "expires": null,
    "venue": "",
    "score": 55
+  },
+  {
+   "id": "news-royal-variety-performance-sees-thousands-rush-to-buy-show-tickets",
+   "source": "news",
+   "title": "Royal Variety performance sees thousands rush to buy show tickets",
+   "subtitle": "Liverpool Echo",
+   "category": "theatre",
+   "kind": "news",
+   "badges": [
+    "Liverpool Echo"
+   ],
+   "merchant": "Liverpool Echo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdjdkNGk3dTh5UVlJZnNtTmZXRFVORWFEVWVhMFNVdXZmcjROTGZqNmVaWlBnd3pSZE1YaEpPcWhBUDgwbWpHYUdiVFg0UURXMi1yOG8wenU4S1lPcEszSmNVRnVWczU0ZHczOUtpR2ZiSXcyZlFlbFRUQk92Yi1uaG1PMWZfcjNQZ0Z6RjJycEFKNXFXX0tYMWh3OWo0LVhnQl81NlRLaG1NQdIBrwFBVV95cUxQYzlON1hxN0VxUGNiTS12b0l4U0k1ejhhblhlczRxUWNvaC1NNlFrM29uWVZyWC1FbmlvZExYakMwY0dGeXdsd0c4N1JYcXZic3drX1RQVmNwSXluekNzMU0tVXl4VWpqbFFKTFg2ZjRhb0Y2U0VkR21JbEd1WU9SOFBYQ3gtT29lb095YWZDTEFHMlJSMFctRlliaFNwSkJET3VqejFSU1RnUVNrLXNj?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-20T19:42:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 48
+  },
+  {
+   "id": "news-how-to-get-ella-langley-tickets-for-2027-uk-tour-as-final-pre-sale-goes-live",
+   "source": "news",
+   "title": "How to get Ella Langley tickets for 2027 UK tour as final pre-sale goes live",
+   "subtitle": "Radio Times",
+   "category": "music",
+   "kind": "news",
+   "badges": [
+    "Radio Times"
+   ],
+   "merchant": "Radio Times",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1acjR0WmRaMzZFeDdKei1Ud2J5R2tTRWJMdnMyZzdtdlkxYWlkRE8xNXNNZkVvcDJDRDIzQ2stMDBIV1h6dWVLdjNXYUtGTTRnd1RpNDRKcW9sSnRuN3UyY2pONHpDRVJMaEtvVGZhUlZjemhyZEdmS1NQaw?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-10T08:00:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 47
   }
  ]
 }
