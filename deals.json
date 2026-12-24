@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T01:34:24Z",
+ "generatedAt": "2026-12-24T10:40:49Z",
  "sources": [
   {
    "id": "olt",
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 31,
+   "count": 32,
    "errors": []
   },
   {
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "errors": []
   }
  ],
@@ -120,7 +120,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "1143°",
+    "1147°",
     "FREE"
    ],
    "merchant": "Science Museum",
@@ -130,7 +130,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 1142.7,
+   "heat": 1146.8,
    "rating": null,
    "published": "2026-12-03T19:49:56Z",
    "expires": null,
@@ -145,7 +145,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "384°",
+    "386°",
     "FREE"
    ],
    "merchant": "O2 Priority",
@@ -155,7 +155,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 383.9,
+   "heat": 385.7,
    "rating": null,
    "published": "2026-12-18T20:14:47Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -409,6 +409,31 @@
    "score": 86
   },
   {
+   "id": "olt-into-the-woods-111473840",
+   "source": "olt",
+   "title": "Into The Woods",
+   "subtitle": "Musical",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 52%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/into-the-woods-111473840/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/06/ITW26_Q3_036_Updated-ticket-buttons_SOLT_1200x600px_AW-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 52,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2026-12-27T23:59:00Z",
+   "venue": "London",
+   "score": 86
+  },
+  {
    "id": "olt-matthew-bournes-cinderella-111476743",
    "source": "olt",
    "title": "Matthew Bourne’s Cinderella",
@@ -447,8 +472,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/45407-beetlejuice-the-musical",
    "image": "https://images.ctfassets.net/6pezt69ih962/7tLPMJqA9wBrcqyhLuslPX/076e861a1b2546361b5dc4963c930db8/BJ-2026-09-b_b-NewCreative-62401SGA-TTG-1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 33.0,
-   "priceText": "from £33",
+   "price": 28.0,
+   "priceText": "from £28",
    "discount": 57,
    "code": "",
    "heat": null,
@@ -629,31 +654,6 @@
    "score": 83
   },
   {
-   "id": "olt-into-the-woods-111473840",
-   "source": "olt",
-   "title": "Into The Woods",
-   "subtitle": "Musical",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 47%",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/into-the-woods-111473840/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/06/ITW26_Q3_036_Updated-ticket-buttons_SOLT_1200x600px_AW-768x384.jpg",
-   "price": 23.0,
-   "priceText": "from £23",
-   "discount": 47,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2026-12-27T23:59:00Z",
-   "venue": "London",
-   "score": 83
-  },
-  {
    "id": "todaytix-47964",
    "source": "todaytix",
    "title": "Matthew Bourne’s New Adventures - Cinderella",
@@ -735,7 +735,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "1966°"
+    "2313°"
    ],
    "merchant": "Cineworld",
    "url": "https://www.hotukdeals.com/deals/ps2-tickets-for-selected-christmas-family-films-at-cineworld-adult-must-accompany-a-child-5072265",
@@ -744,7 +744,7 @@
    "priceText": "£2",
    "discount": null,
    "code": "",
-   "heat": 1966.2,
+   "heat": 2312.5,
    "rating": null,
    "published": "2026-12-23T07:09:24Z",
    "expires": null,
@@ -2439,13 +2439,13 @@
    "kind": "offer",
    "badges": [
     "Special offer",
-    "From £32.50"
+    "From £28"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/wicked-73606/",
    "image": "https://officiallondontheatre.com/app/uploads/2008/04/Wicked-2025-10-TKTSBanner-600x1200-56210SA-Vis2-1-1-1-768x384.jpg",
-   "price": 32.5,
-   "priceText": "from £32.50",
+   "price": 28.0,
+   "priceText": "from £28",
    "discount": null,
    "code": "",
    "heat": null,
@@ -2551,6 +2551,31 @@
    "published": null,
    "expires": "2027-01-28T23:59:00Z",
    "venue": "London",
+   "score": 72
+  },
+  {
+   "id": "hukd-5073081",
+   "source": "hukd",
+   "title": "Winter Sale - Up to 50% Off West End Tickets, From £15 (70+ Shows)",
+   "subtitle": "London Theatre Direct",
+   "category": "theatre",
+   "kind": "deal",
+   "badges": [
+    "16°",
+    "50% off"
+   ],
+   "merchant": "London Theatre Direct",
+   "url": "https://www.hotukdeals.com/deals/london-theatre-direct-winter-sale-up-to-50-off-west-end-tickets-from-ps15-70-shows-5073081",
+   "image": "https://images.hotukdeals.com/threads/raw/Ya5fx/5073081_1/re/768x768/qt/60/5073081_1.jpg",
+   "price": 15,
+   "priceText": "£15",
+   "discount": 50,
+   "code": "",
+   "heat": 15.9,
+   "rating": null,
+   "published": "2026-12-24T07:57:15Z",
+   "expires": null,
+   "venue": "",
    "score": 72
   },
   {
@@ -2875,7 +2900,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "1000°",
+    "1002°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -2885,35 +2910,10 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 1000.3,
+   "heat": 1002.1,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
-   "venue": "",
-   "score": 68
-  },
-  {
-   "id": "hukd-5055935",
-   "source": "hukd",
-   "title": "25% off Cineworld Unlimited 12 month membership w/ code (new members)",
-   "subtitle": "Cineworld",
-   "category": "cinema",
-   "kind": "voucher",
-   "badges": [
-    "859°",
-    "25% off"
-   ],
-   "merchant": "Cineworld",
-   "url": "https://www.hotukdeals.com/vouchers/25-off-cineworld-unlimited-12-month-membership-w-code-new-members-5055935",
-   "image": "https://images.hotukdeals.com/threads/raw/ai8ea/5055935_1/re/768x768/qt/60/5055935_1.jpg",
-   "price": null,
-   "priceText": "",
-   "discount": 25,
-   "code": "",
-   "heat": 858.6,
-   "rating": null,
-   "published": "2026-12-04T05:19:21Z",
-   "expires": "2026-12-25T23:59:00Z",
    "venue": "",
    "score": 68
   },
@@ -2950,7 +2950,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "332°"
+    "335°"
    ],
    "merchant": "ODEON",
    "url": "https://www.hotukdeals.com/deals/odeon-kids-screenings-ps090-when-you-book-online-and-in-cinema-as-a-extras-plus-member-5013201",
@@ -2959,7 +2959,7 @@
    "priceText": "£1",
    "discount": null,
    "code": "",
-   "heat": 331.7,
+   "heat": 334.7,
    "rating": null,
    "published": "2026-10-25T06:40:38Z",
    "expires": null,
@@ -2988,6 +2988,31 @@
    "rating": null,
    "published": "2026-12-08T17:19:34Z",
    "expires": null,
+   "venue": "",
+   "score": 67
+  },
+  {
+   "id": "hukd-5055935",
+   "source": "hukd",
+   "title": "25% off Cineworld Unlimited 12 month membership w/ code (new members)",
+   "subtitle": "Cineworld",
+   "category": "cinema",
+   "kind": "voucher",
+   "badges": [
+    "859°",
+    "25% off"
+   ],
+   "merchant": "Cineworld",
+   "url": "https://www.hotukdeals.com/vouchers/25-off-cineworld-unlimited-12-month-membership-w-code-new-members-5055935",
+   "image": "https://images.hotukdeals.com/threads/raw/ai8ea/5055935_1/re/768x768/qt/60/5055935_1.jpg",
+   "price": null,
+   "priceText": "",
+   "discount": 25,
+   "code": "",
+   "heat": 858.6,
+   "rating": null,
+   "published": "2026-12-04T05:19:21Z",
+   "expires": "2026-12-25T23:59:00Z",
    "venue": "",
    "score": 67
   },
@@ -3365,8 +3390,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/45247-jajas-african-hair-braiding",
    "image": "https://images.ctfassets.net/6pezt69ih962/60JI867iuowpUenH5CIOo5/fedcc246de2c259d99b61008c31c259e/1080_x_1080_2.jpg?w=400&h=400&fit=fill",
-   "price": 15.0,
-   "priceText": "from £15",
+   "price": 13.0,
+   "priceText": "from £13",
    "discount": 19,
    "code": "",
    "heat": null,
@@ -3762,30 +3787,6 @@
    "expires": null,
    "venue": "",
    "score": 48
-  },
-  {
-   "id": "news-how-to-get-ella-langley-tickets-for-2027-uk-tour-as-final-pre-sale-goes-live",
-   "source": "news",
-   "title": "How to get Ella Langley tickets for 2027 UK tour as final pre-sale goes live",
-   "subtitle": "Radio Times",
-   "category": "music",
-   "kind": "news",
-   "badges": [
-    "Radio Times"
-   ],
-   "merchant": "Radio Times",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1acjR0WmRaMzZFeDdKei1Ud2J5R2tTRWJMdnMyZzdtdlkxYWlkRE8xNXNNZkVvcDJDRDIzQ2stMDBIV1h6dWVLdjNXYUtGTTRnd1RpNDRKcW9sSnRuN3UyY2pONHpDRVJMaEtvVGZhUlZjemhyZEdmS1NQaw?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-10T08:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 47
   }
  ]
 }
