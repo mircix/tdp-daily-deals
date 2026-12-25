@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T10:48:04Z",
+ "generatedAt": "2026-12-25T18:49:59Z",
  "sources": [
   {
    "id": "olt",
@@ -685,7 +685,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2603°"
+    "2614°"
    ],
    "merchant": "Cineworld",
    "url": "https://www.hotukdeals.com/deals/ps2-tickets-for-selected-christmas-family-films-at-cineworld-adult-must-accompany-a-child-5072265",
@@ -694,7 +694,7 @@
    "priceText": "£2",
    "discount": null,
    "code": "",
-   "heat": 2603.4,
+   "heat": 2613.9,
    "rating": null,
    "published": "2026-12-23T07:09:24Z",
    "expires": null,
@@ -1075,13 +1075,13 @@
    "kind": "offer",
    "badges": [
     "Save up to 39%",
-    "From £31.40"
+    "From £43.40"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
-   "price": 31.4,
-   "priceText": "from £31.40",
+   "price": 43.4,
+   "priceText": "from £43.40",
    "discount": 39,
    "code": "",
    "heat": null,
@@ -1512,7 +1512,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "163°"
+    "184°"
    ],
    "merchant": "Amazon",
    "url": "https://www.hotukdeals.com/deals/2-x-standard-odeon-cinema-tickets-mon-to-thu-inc-online-booking-fee-prime-members-5073270",
@@ -1521,7 +1521,7 @@
    "priceText": "£10",
    "discount": null,
    "code": "",
-   "heat": 162.6,
+   "heat": 183.8,
    "rating": null,
    "published": "2026-12-24T11:11:55Z",
    "expires": null,
@@ -2809,8 +2809,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/26120-cirque-du-soleil-kurios",
    "image": "https://images.ctfassets.net/6pezt69ih962/1AjY4hTzAkRjHXaiTiGi3K/3aac27da808c6e0df7b864620f915708/KURIOS_TTG_ASSETS_SEP26_AW_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 44.0,
-   "priceText": "from £44",
+   "price": 45.0,
+   "priceText": "from £45",
    "discount": 30,
    "code": "",
    "heat": null,
@@ -2925,7 +2925,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "1019°",
+    "1026°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -2935,7 +2935,7 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 1019.1,
+   "heat": 1025.8,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -3741,30 +3741,6 @@
    "score": 55
   },
   {
-   "id": "news-how-to-get-free-tickets-for-sleeping-beauty-pantomime-in-manchester-this-christm",
-   "source": "news",
-   "title": "How to get free tickets for Sleeping Beauty pantomime in Manchester this Christmas",
-   "subtitle": "Manchester Evening News",
-   "category": "comedy",
-   "kind": "news",
-   "badges": [
-    "Manchester Evening News"
-   ],
-   "merchant": "Manchester Evening News",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSlBZaWVTMTB4WUJRRXhNS1RGQ3B3WC0zc3lzUXBBRElYaDV5U0c1LTdTRy1iakdfSkFWaDdlME5xbF9WMElVa3ZGNi04dkw0b0RtTnhERy1TeXgyNmtJMzBzUFpjaXR4VXpmSmU4eGlycWdwSWVPRGpFakRrQWRHSzBQMk81S3JaOVloSFBlVkJfQ0lH0gGaAUFVX3lxTFB5YkhPaHFKcUlwR0hua2hoeHFjSUtsY0hGUzVyb2RuNmo0Snp6SEk0MlFtN0xyWGtQRTNlNmVvUDA2YlRWTFFmQlpHQXhFc3NfOUNaSEJjNjByMGRDTFRWVmVucDg2TWR1NF94SkJCZF9LQXoxRjAtX0JHUERwb1VrUkpCcnUzNVc3NnQxY1pwZXp0NVdFQnpwOEE?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-17T16:46:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
-  },
-  {
    "id": "news-royal-variety-performance-sees-thousands-rush-to-buy-show-tickets",
    "source": "news",
    "title": "Royal Variety performance sees thousands rush to buy show tickets",
@@ -3787,6 +3763,30 @@
    "expires": null,
    "venue": "",
    "score": 48
+  },
+  {
+   "id": "news-how-to-get-free-tickets-for-sleeping-beauty-pantomime-in-manchester-this-christm",
+   "source": "news",
+   "title": "How to get free tickets for Sleeping Beauty pantomime in Manchester this Christmas",
+   "subtitle": "Manchester Evening News",
+   "category": "comedy",
+   "kind": "news",
+   "badges": [
+    "Manchester Evening News"
+   ],
+   "merchant": "Manchester Evening News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSlBZaWVTMTB4WUJRRXhNS1RGQ3B3WC0zc3lzUXBBRElYaDV5U0c1LTdTRy1iakdfSkFWaDdlME5xbF9WMElVa3ZGNi04dkw0b0RtTnhERy1TeXgyNmtJMzBzUFpjaXR4VXpmSmU4eGlycWdwSWVPRGpFakRrQWRHSzBQMk81S3JaOVloSFBlVkJfQ0lH0gGaAUFVX3lxTFB5YkhPaHFKcUlwR0hua2hoeHFjSUtsY0hGUzVyb2RuNmo0Snp6SEk0MlFtN0xyWGtQRTNlNmVvUDA2YlRWTFFmQlpHQXhFc3NfOUNaSEJjNjByMGRDTFRWVmVucDg2TWR1NF94SkJCZF9LQXoxRjAtX0JHUERwb1VrUkpCcnUzNVc3NnQxY1pwZXp0NVdFQnpwOEE?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-17T16:46:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 47
   }
  ]
 }
