@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T18:56:17Z",
+ "generatedAt": "2026-12-25T01:27:09Z",
  "sources": [
   {
    "id": "olt",
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 33,
+   "count": 32,
    "errors": []
   },
   {
@@ -186,31 +186,6 @@
    "expires": "2026-12-28T23:59:00Z",
    "venue": "London",
    "score": 88
-  },
-  {
-   "id": "todaytix-45407",
-   "source": "todaytix",
-   "title": "Beetlejuice",
-   "subtitle": "Prince Edward Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 60%",
-    "£30 Rush tickets"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/45407-beetlejuice-the-musical",
-   "image": "https://images.ctfassets.net/6pezt69ih962/7tLPMJqA9wBrcqyhLuslPX/076e861a1b2546361b5dc4963c930db8/BJ-2026-09-b_b-NewCreative-62401SGA-TTG-1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 60,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-02T23:59:00Z",
-   "venue": "Prince Edward Theatre, London",
-   "score": 87
   },
   {
    "id": "todaytix-46933",
@@ -459,6 +434,31 @@
    "score": 86
   },
   {
+   "id": "todaytix-45407",
+   "source": "todaytix",
+   "title": "Beetlejuice",
+   "subtitle": "Prince Edward Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 57%",
+    "£30 Rush tickets"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/45407-beetlejuice-the-musical",
+   "image": "https://images.ctfassets.net/6pezt69ih962/7tLPMJqA9wBrcqyhLuslPX/076e861a1b2546361b5dc4963c930db8/BJ-2026-09-b_b-NewCreative-62401SGA-TTG-1080x1080.jpg?w=400&h=400&fit=fill",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 57,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-02T23:59:00Z",
+   "venue": "Prince Edward Theatre, London",
+   "score": 85
+  },
+  {
    "id": "todaytix-12634",
    "source": "todaytix",
    "title": "La traviata - English National Opera",
@@ -685,7 +685,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2505°"
+    "2567°"
    ],
    "merchant": "Cineworld",
    "url": "https://www.hotukdeals.com/deals/ps2-tickets-for-selected-christmas-family-films-at-cineworld-adult-must-accompany-a-child-5072265",
@@ -694,7 +694,7 @@
    "priceText": "£2",
    "discount": null,
    "code": "",
-   "heat": 2505.4,
+   "heat": 2567.3,
    "rating": null,
    "published": "2026-12-23T07:09:24Z",
    "expires": null,
@@ -734,13 +734,13 @@
    "kind": "offer",
    "badges": [
     "Save up to 42%",
-    "From £28"
+    "From £35"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/avenue-q-111466206/",
    "image": "https://officiallondontheatre.com/app/uploads/2025/11/8782_02_AveQ_SOLT_1200x600px_OPT3-768x384.jpg",
-   "price": 28.0,
-   "priceText": "from £28",
+   "price": 35.0,
+   "priceText": "from £35",
    "discount": 42,
    "code": "",
    "heat": null,
@@ -1536,7 +1536,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "149°"
+    "161°"
    ],
    "merchant": "Amazon",
    "url": "https://www.hotukdeals.com/deals/2-x-standard-odeon-cinema-tickets-mon-to-thu-inc-online-booking-fee-prime-members-5073270",
@@ -1545,7 +1545,7 @@
    "priceText": "£10",
    "discount": null,
    "code": "",
-   "heat": 149.4,
+   "heat": 160.8,
    "rating": null,
    "published": "2026-12-24T11:11:55Z",
    "expires": null,
@@ -2918,30 +2918,6 @@
    "score": 68
   },
   {
-   "id": "hukd-5013201",
-   "source": "hukd",
-   "title": "Odeon Kids Screenings (£0.90 When You Book Online and in Cinema as a Extras Plus Member)",
-   "subtitle": "ODEON",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "335°"
-   ],
-   "merchant": "ODEON",
-   "url": "https://www.hotukdeals.com/deals/odeon-kids-screenings-ps090-when-you-book-online-and-in-cinema-as-a-extras-plus-member-5013201",
-   "image": "https://images.hotukdeals.com/threads/raw/ZSdou/5013201_1/re/768x768/qt/60/5013201_1.jpg",
-   "price": 1,
-   "priceText": "£1",
-   "discount": null,
-   "code": "",
-   "heat": 334.7,
-   "rating": null,
-   "published": "2026-10-25T06:40:38Z",
-   "expires": null,
-   "venue": "",
-   "score": 68
-  },
-  {
    "id": "hukd-5068758",
    "source": "hukd",
    "title": "2 Vue Cinema Tickets for £9 or 4 for £18 + 20% Off Food & Non-Alcoholic Drinks - Via O2 Priority",
@@ -3014,30 +2990,6 @@
    "published": "2026-12-04T05:19:21Z",
    "expires": "2026-12-25T23:59:00Z",
    "venue": "",
-   "score": 67
-  },
-  {
-   "id": "todaytix-44291",
-   "source": "todaytix",
-   "title": "Cloud 9",
-   "subtitle": "Lyttelton Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 26%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/44291-cloud-9",
-   "image": "https://images.ctfassets.net/6pezt69ih962/7LJ9wt3afW0XcBMTuetPHS/b3b26b55d26fbf020015f1826757d500/NTCS_NC_Cloud_9_TodayTix_OnSale_Rollout_1080_x_1080.jpg?w=400&h=400&fit=fill",
-   "price": 28.0,
-   "priceText": "from £28",
-   "discount": 26,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-13T23:59:00Z",
-   "venue": "Lyttelton Theatre, London",
    "score": 67
   },
   {
@@ -3134,6 +3086,30 @@
    "published": "2026-10-28T17:17:03Z",
    "expires": null,
    "venue": "",
+   "score": 66
+  },
+  {
+   "id": "todaytix-44291",
+   "source": "todaytix",
+   "title": "Cloud 9",
+   "subtitle": "Lyttelton Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 24%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/44291-cloud-9",
+   "image": "https://images.ctfassets.net/6pezt69ih962/7LJ9wt3afW0XcBMTuetPHS/b3b26b55d26fbf020015f1826757d500/NTCS_NC_Cloud_9_TodayTix_OnSale_Rollout_1080_x_1080.jpg?w=400&h=400&fit=fill",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 24,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-13T23:59:00Z",
+   "venue": "Lyttelton Theatre, London",
    "score": 66
   },
   {
