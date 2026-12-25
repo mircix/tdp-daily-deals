@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T01:27:09Z",
+ "generatedAt": "2026-12-25T10:48:04Z",
  "sources": [
   {
    "id": "olt",
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "errors": []
   }
  ],
@@ -685,7 +685,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2567°"
+    "2603°"
    ],
    "merchant": "Cineworld",
    "url": "https://www.hotukdeals.com/deals/ps2-tickets-for-selected-christmas-family-films-at-cineworld-adult-must-accompany-a-child-5072265",
@@ -694,7 +694,7 @@
    "priceText": "£2",
    "discount": null,
    "code": "",
-   "heat": 2567.3,
+   "heat": 2603.4,
    "rating": null,
    "published": "2026-12-23T07:09:24Z",
    "expires": null,
@@ -1231,7 +1231,7 @@
    "priceText": "",
    "discount": 50,
    "code": "",
-   "heat": 636.6,
+   "heat": 636.5,
    "rating": null,
    "published": "2026-11-10T15:59:41Z",
    "expires": "2027-07-19T22:59:00Z",
@@ -1456,30 +1456,6 @@
    "score": 76
   },
   {
-   "id": "hukd-5056768",
-   "source": "hukd",
-   "title": "Cineworld £5 Tuesdays for Tesco Clubcard members. Up to four £5 tickets per transaction",
-   "subtitle": "Tesco",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "471°"
-   ],
-   "merchant": "Tesco",
-   "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
-   "image": "https://images.hotukdeals.com/threads/raw/Z5ylW/5056768_1/re/768x768/qt/60/5056768_1.jpg",
-   "price": 5,
-   "priceText": "£5",
-   "discount": null,
-   "code": "",
-   "heat": 471.1,
-   "rating": null,
-   "published": "2026-12-05T10:13:17Z",
-   "expires": null,
-   "venue": "",
-   "score": 76
-  },
-  {
    "id": "todaytix-47801",
    "source": "todaytix",
    "title": "The Choir of Man",
@@ -1536,7 +1512,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "161°"
+    "163°"
    ],
    "merchant": "Amazon",
    "url": "https://www.hotukdeals.com/deals/2-x-standard-odeon-cinema-tickets-mon-to-thu-inc-online-booking-fee-prime-members-5073270",
@@ -1545,7 +1521,7 @@
    "priceText": "£10",
    "discount": null,
    "code": "",
-   "heat": 160.8,
+   "heat": 162.6,
    "rating": null,
    "published": "2026-12-24T11:11:55Z",
    "expires": null,
@@ -1574,6 +1550,30 @@
    "published": null,
    "expires": "2027-02-06T23:59:00Z",
    "venue": "Theatre Royal Haymarket, London",
+   "score": 75
+  },
+  {
+   "id": "hukd-5056768",
+   "source": "hukd",
+   "title": "Cineworld £5 Tuesdays for Tesco Clubcard members. Up to four £5 tickets per transaction",
+   "subtitle": "Tesco",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "471°"
+   ],
+   "merchant": "Tesco",
+   "url": "https://www.hotukdeals.com/deals/cineworld-ps5-tuesdays-for-tesco-clubcard-members-up-to-four-ps5-tickets-per-transaction-5056768",
+   "image": "https://images.hotukdeals.com/threads/raw/Z5ylW/5056768_1/re/768x768/qt/60/5056768_1.jpg",
+   "price": 5,
+   "priceText": "£5",
+   "discount": null,
+   "code": "",
+   "heat": 471.1,
+   "rating": null,
+   "published": "2026-12-05T10:13:17Z",
+   "expires": null,
+   "venue": "",
    "score": 75
   },
   {
@@ -2109,30 +2109,6 @@
    "score": 74
   },
   {
-   "id": "hukd-5057258",
-   "source": "hukd",
-   "title": "The ARC Cinema - Family Pass - Great Yarmouth",
-   "subtitle": "Planet Offers",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "238°"
-   ],
-   "merchant": "Planet Offers",
-   "url": "https://www.hotukdeals.com/deals/the-arc-cinema-family-pass-the-arc-cinema-family-pass-5057258",
-   "image": "https://images.hotukdeals.com/threads/raw/PHia9/5057258_1/re/768x768/qt/60/5057258_1.jpg",
-   "price": 9.9,
-   "priceText": "£9.90",
-   "discount": null,
-   "code": "",
-   "heat": 238.3,
-   "rating": null,
-   "published": "2026-12-06T08:25:41Z",
-   "expires": null,
-   "venue": "",
-   "score": 74
-  },
-  {
    "id": "todaytix-345",
    "source": "todaytix",
    "title": "The Play That Goes Wrong",
@@ -2427,6 +2403,30 @@
    "published": null,
    "expires": "2027-04-10T23:59:00Z",
    "venue": "Aldwych Theatre, London",
+   "score": 73
+  },
+  {
+   "id": "hukd-5057258",
+   "source": "hukd",
+   "title": "The ARC Cinema - Family Pass - Great Yarmouth",
+   "subtitle": "Planet Offers",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "238°"
+   ],
+   "merchant": "Planet Offers",
+   "url": "https://www.hotukdeals.com/deals/the-arc-cinema-family-pass-the-arc-cinema-family-pass-5057258",
+   "image": "https://images.hotukdeals.com/threads/raw/PHia9/5057258_1/re/768x768/qt/60/5057258_1.jpg",
+   "price": 9.9,
+   "priceText": "£9.90",
+   "discount": null,
+   "code": "",
+   "heat": 238.3,
+   "rating": null,
+   "published": "2026-12-06T08:25:41Z",
+   "expires": null,
+   "venue": "",
    "score": 73
   },
   {
@@ -2809,8 +2809,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/26120-cirque-du-soleil-kurios",
    "image": "https://images.ctfassets.net/6pezt69ih962/1AjY4hTzAkRjHXaiTiGi3K/3aac27da808c6e0df7b864620f915708/KURIOS_TTG_ASSETS_SEP26_AW_1080x1080.jpg?w=400&h=400&fit=fill",
-   "price": 45.0,
-   "priceText": "from £45",
+   "price": 44.0,
+   "priceText": "from £44",
    "discount": 30,
    "code": "",
    "heat": null,
@@ -2935,7 +2935,7 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 1019.2,
+   "heat": 1019.1,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -3739,6 +3739,30 @@
    "expires": null,
    "venue": "",
    "score": 55
+  },
+  {
+   "id": "news-how-to-get-free-tickets-for-sleeping-beauty-pantomime-in-manchester-this-christm",
+   "source": "news",
+   "title": "How to get free tickets for Sleeping Beauty pantomime in Manchester this Christmas",
+   "subtitle": "Manchester Evening News",
+   "category": "comedy",
+   "kind": "news",
+   "badges": [
+    "Manchester Evening News"
+   ],
+   "merchant": "Manchester Evening News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSlBZaWVTMTB4WUJRRXhNS1RGQ3B3WC0zc3lzUXBBRElYaDV5U0c1LTdTRy1iakdfSkFWaDdlME5xbF9WMElVa3ZGNi04dkw0b0RtTnhERy1TeXgyNmtJMzBzUFpjaXR4VXpmSmU4eGlycWdwSWVPRGpFakRrQWRHSzBQMk81S3JaOVloSFBlVkJfQ0lH0gGaAUFVX3lxTFB5YkhPaHFKcUlwR0hua2hoeHFjSUtsY0hGUzVyb2RuNmo0Snp6SEk0MlFtN0xyWGtQRTNlNmVvUDA2YlRWTFFmQlpHQXhFc3NfOUNaSEJjNjByMGRDTFRWVmVucDg2TWR1NF94SkJCZF9LQXoxRjAtX0JHUERwb1VrUkpCcnUzNVc3NnQxY1pwZXp0NVdFQnpwOEE?oc=5",
+   "image": "",
+   "price": null,
+   "priceText": "",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": "2026-12-17T16:46:00Z",
+   "expires": null,
+   "venue": "",
+   "score": 48
   },
   {
    "id": "news-royal-variety-performance-sees-thousands-rush-to-buy-show-tickets",
