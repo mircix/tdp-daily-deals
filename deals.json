@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T01:20:19Z",
+ "generatedAt": "2026-12-26T10:18:34Z",
  "sources": [
   {
    "id": "olt",
@@ -685,7 +685,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2622°"
+    "2642°"
    ],
    "merchant": "Cineworld",
    "url": "https://www.hotukdeals.com/deals/ps2-tickets-for-selected-christmas-family-films-at-cineworld-adult-must-accompany-a-child-5072265",
@@ -694,7 +694,7 @@
    "priceText": "£2",
    "discount": null,
    "code": "",
-   "heat": 2622.1,
+   "heat": 2642.2,
    "rating": null,
    "published": "2026-12-23T07:09:24Z",
    "expires": null,
@@ -807,7 +807,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2553°"
+    "2559°"
    ],
    "merchant": "Octopus Energy",
    "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
@@ -816,7 +816,7 @@
    "priceText": "£8",
    "discount": null,
    "code": "",
-   "heat": 2553.4,
+   "heat": 2558.5,
    "rating": null,
    "published": "2026-12-01T17:53:02Z",
    "expires": null,
@@ -1075,13 +1075,13 @@
    "kind": "offer",
    "badges": [
     "Save up to 39%",
-    "From £43.40"
+    "From £31.40"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/high-school-musical-111473306/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/05/1200x600_SOLT-768x384.jpg",
-   "price": 43.4,
-   "priceText": "from £43.40",
+   "price": 31.4,
+   "priceText": "from £31.40",
    "discount": 39,
    "code": "",
    "heat": null,
@@ -1717,7 +1717,7 @@
    "heat": null,
    "rating": null,
    "published": null,
-   "expires": "2026-12-27T23:59:00Z",
+   "expires": null,
    "venue": "London",
    "score": 75
   },
@@ -2925,7 +2925,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "1033°",
+    "1035°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -2935,7 +2935,7 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 1032.9,
+   "heat": 1034.7,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -3713,7 +3713,7 @@
    "published": "2026-11-21T10:03:10Z",
    "expires": null,
    "venue": "",
-   "score": 55
+   "score": 54
   },
   {
    "id": "news-royal-variety-performance-sees-thousands-rush-to-buy-show-tickets",
