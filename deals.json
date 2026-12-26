@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T18:49:59Z",
+ "generatedAt": "2026-12-26T01:20:19Z",
  "sources": [
   {
    "id": "olt",
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 32,
+   "count": 31,
    "errors": []
   },
   {
@@ -113,31 +113,6 @@
    "score": 89
   },
   {
-   "id": "hukd-5068881",
-   "source": "hukd",
-   "title": "2 x Free Hyde Park Winter Wonderland Tickets - Via O2 Priority",
-   "subtitle": "O2 Priority",
-   "category": "comedy",
-   "kind": "free",
-   "badges": [
-    "386°",
-    "FREE"
-   ],
-   "merchant": "O2 Priority",
-   "url": "https://www.hotukdeals.com/deals/free-hyde-park-winter-wonderland-tickets-via-o2-priority-5068881",
-   "image": "https://images.hotukdeals.com/threads/raw/fXWgJ/5068881_1/re/768x768/qt/60/5068881_1.jpg",
-   "price": null,
-   "priceText": "FREE",
-   "discount": null,
-   "code": "",
-   "heat": 385.7,
-   "rating": null,
-   "published": "2026-12-18T20:14:47Z",
-   "expires": "2026-12-31T23:59:00Z",
-   "venue": "",
-   "score": 88
-  },
-  {
    "id": "olt-jack-and-the-beanstalk-111477429",
    "source": "olt",
    "title": "Jack And The Beanstalk",
@@ -186,6 +161,31 @@
    "expires": "2026-12-28T23:59:00Z",
    "venue": "London",
    "score": 88
+  },
+  {
+   "id": "hukd-5068881",
+   "source": "hukd",
+   "title": "2 x Free Hyde Park Winter Wonderland Tickets - Via O2 Priority",
+   "subtitle": "O2 Priority",
+   "category": "comedy",
+   "kind": "free",
+   "badges": [
+    "386°",
+    "FREE"
+   ],
+   "merchant": "O2 Priority",
+   "url": "https://www.hotukdeals.com/deals/free-hyde-park-winter-wonderland-tickets-via-o2-priority-5068881",
+   "image": "https://images.hotukdeals.com/threads/raw/fXWgJ/5068881_1/re/768x768/qt/60/5068881_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
+   "code": "",
+   "heat": 385.7,
+   "rating": null,
+   "published": "2026-12-18T20:14:47Z",
+   "expires": "2026-12-31T23:59:00Z",
+   "venue": "",
+   "score": 87
   },
   {
    "id": "todaytix-46933",
@@ -685,7 +685,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2614°"
+    "2622°"
    ],
    "merchant": "Cineworld",
    "url": "https://www.hotukdeals.com/deals/ps2-tickets-for-selected-christmas-family-films-at-cineworld-adult-must-accompany-a-child-5072265",
@@ -694,7 +694,7 @@
    "priceText": "£2",
    "discount": null,
    "code": "",
-   "heat": 2613.9,
+   "heat": 2622.1,
    "rating": null,
    "published": "2026-12-23T07:09:24Z",
    "expires": null,
@@ -1456,6 +1456,30 @@
    "score": 76
   },
   {
+   "id": "hukd-5073270",
+   "source": "hukd",
+   "title": "2 x Standard Odeon Cinema Tickets Mon to Thu inc online booking fee - Prime Members",
+   "subtitle": "Amazon",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "193°"
+   ],
+   "merchant": "Amazon",
+   "url": "https://www.hotukdeals.com/deals/2-x-standard-odeon-cinema-tickets-mon-to-thu-inc-online-booking-fee-prime-members-5073270",
+   "image": "https://images.hotukdeals.com/threads/raw/5PO7i/5073270_1/re/768x768/qt/60/5073270_1.jpg",
+   "price": 10,
+   "priceText": "£10",
+   "discount": null,
+   "code": "",
+   "heat": 193.1,
+   "rating": null,
+   "published": "2026-12-24T11:11:55Z",
+   "expires": null,
+   "venue": "",
+   "score": 76
+  },
+  {
    "id": "todaytix-47801",
    "source": "todaytix",
    "title": "The Choir of Man",
@@ -1503,30 +1527,6 @@
    "expires": "2027-01-03T23:59:00Z",
    "venue": "Queen Elizabeth Hall - Southbank Centre, London",
    "score": 76
-  },
-  {
-   "id": "hukd-5073270",
-   "source": "hukd",
-   "title": "2 x Standard Odeon Cinema Tickets Mon to Thu inc online booking fee - Prime Members",
-   "subtitle": "Amazon",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "184°"
-   ],
-   "merchant": "Amazon",
-   "url": "https://www.hotukdeals.com/deals/2-x-standard-odeon-cinema-tickets-mon-to-thu-inc-online-booking-fee-prime-members-5073270",
-   "image": "https://images.hotukdeals.com/threads/raw/5PO7i/5073270_1/re/768x768/qt/60/5073270_1.jpg",
-   "price": 10,
-   "priceText": "£10",
-   "discount": null,
-   "code": "",
-   "heat": 183.8,
-   "rating": null,
-   "published": "2026-12-24T11:11:55Z",
-   "expires": null,
-   "venue": "",
-   "score": 75
   },
   {
    "id": "todaytix-46386",
@@ -2925,7 +2925,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "1026°",
+    "1033°",
     "20% off"
    ],
    "merchant": "Vue",
@@ -2935,7 +2935,7 @@
    "priceText": "£9",
    "discount": 20,
    "code": "",
-   "heat": 1025.8,
+   "heat": 1032.9,
    "rating": null,
    "published": "2026-12-18T17:43:48Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -2964,31 +2964,6 @@
    "rating": null,
    "published": "2026-12-08T17:19:34Z",
    "expires": null,
-   "venue": "",
-   "score": 67
-  },
-  {
-   "id": "hukd-5055935",
-   "source": "hukd",
-   "title": "25% off Cineworld Unlimited 12 month membership w/ code (new members)",
-   "subtitle": "Cineworld",
-   "category": "cinema",
-   "kind": "voucher",
-   "badges": [
-    "859°",
-    "25% off"
-   ],
-   "merchant": "Cineworld",
-   "url": "https://www.hotukdeals.com/vouchers/25-off-cineworld-unlimited-12-month-membership-w-code-new-members-5055935",
-   "image": "https://images.hotukdeals.com/threads/raw/ai8ea/5055935_1/re/768x768/qt/60/5055935_1.jpg",
-   "price": null,
-   "priceText": "",
-   "discount": 25,
-   "code": "",
-   "heat": 858.6,
-   "rating": null,
-   "published": "2026-12-04T05:19:21Z",
-   "expires": "2026-12-25T23:59:00Z",
    "venue": "",
    "score": 67
   },
@@ -3101,8 +3076,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/44291-cloud-9",
    "image": "https://images.ctfassets.net/6pezt69ih962/7LJ9wt3afW0XcBMTuetPHS/b3b26b55d26fbf020015f1826757d500/NTCS_NC_Cloud_9_TodayTix_OnSale_Rollout_1080_x_1080.jpg?w=400&h=400&fit=fill",
-   "price": 28.0,
-   "priceText": "from £28",
+   "price": 35.0,
+   "priceText": "from £35",
    "discount": 24,
    "code": "",
    "heat": null,
@@ -3506,7 +3481,7 @@
    "category": "cinema",
    "kind": "voucher",
    "badges": [
-    "43°",
+    "41°",
     "Code MERRY25"
    ],
    "merchant": "BuyAGift",
@@ -3516,7 +3491,7 @@
    "priceText": "£37.50",
    "discount": null,
    "code": "MERRY25",
-   "heat": 42.6,
+   "heat": 41.0,
    "rating": null,
    "published": "2026-12-18T19:26:51Z",
    "expires": null,
