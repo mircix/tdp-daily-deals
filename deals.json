@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T19:52:16Z",
+ "generatedAt": "2026-12-28T01:21:03Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 19,
+   "count": 22,
    "errors": []
   },
   {
@@ -26,7 +26,7 @@
    "url": "https://www.hotukdeals.com/tag/cinema",
    "about": "The UK's biggest deal community — every deal is voted on (°), checked by members and marked when it expires. Only active deals are used.",
    "ok": true,
-   "count": 33,
+   "count": 31,
    "errors": []
   },
   {
@@ -35,7 +35,7 @@
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "errors": []
   }
  ],
@@ -62,6 +62,31 @@
   }
  ],
  "deals": [
+  {
+   "id": "olt-witness-for-the-prosecution-397188",
+   "source": "olt",
+   "title": "Witness For The Prosecution",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 65%",
+    "From £20"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
+   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
+   "price": 20.0,
+   "priceText": "from £20",
+   "discount": 65,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-09-19T23:59:00Z",
+   "venue": "London",
+   "score": 90
+  },
   {
    "id": "hukd-5045700",
    "source": "hukd",
@@ -140,12 +165,12 @@
   {
    "id": "hukd-5068881",
    "source": "hukd",
-   "title": "2 x Free Hyde Park Winter Wonderland Tickets - Via O2 Priority",
+   "title": "2 x Free Hyde Park, London Winter Wonderland Tickets - Via O2 Priority",
    "subtitle": "O2 Priority",
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "386°",
+    "429°",
     "FREE"
    ],
    "merchant": "O2 Priority",
@@ -155,7 +180,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 385.7,
+   "heat": 429.1,
    "rating": null,
    "published": "2026-12-18T20:14:47Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -506,6 +531,31 @@
    "score": 84
   },
   {
+   "id": "olt-the-mousetrap-92715",
+   "source": "olt",
+   "title": "The Mousetrap",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 49%",
+    "From £28"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/the-mousetrap-92715/",
+   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MT-SEPT26-SOLT-1200x600px-copy-768x384.jpg",
+   "price": 28.0,
+   "priceText": "from £28",
+   "discount": 49,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-02T23:59:00Z",
+   "venue": "London",
+   "score": 84
+  },
+  {
    "id": "todaytix-25118",
    "source": "todaytix",
    "title": "ABBA Voyage",
@@ -660,7 +710,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "2676°"
+    "2681°"
    ],
    "merchant": "Cineworld",
    "url": "https://www.hotukdeals.com/deals/ps2-tickets-for-selected-christmas-family-films-at-cineworld-adult-must-accompany-a-child-5072265",
@@ -669,7 +719,7 @@
    "priceText": "£2",
    "discount": null,
    "code": "",
-   "heat": 2676.4,
+   "heat": 2680.6,
    "rating": null,
    "published": "2026-12-23T07:09:24Z",
    "expires": null,
@@ -1067,6 +1117,31 @@
    "score": 78
   },
   {
+   "id": "olt-speculations-111477147",
+   "source": "olt",
+   "title": "Speculations",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 39%",
+    "From £13.65"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
+   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
+   "price": 13.65,
+   "priceText": "from £13.65",
+   "discount": 39,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-17T23:59:00Z",
+   "venue": "London",
+   "score": 78
+  },
+  {
    "id": "olt-choir-of-man-tickets-111429032",
    "source": "olt",
    "title": "The Choir Of Man",
@@ -1379,31 +1454,6 @@
    "expires": "2027-04-24T23:59:00Z",
    "venue": "Young Vic (Main House), London",
    "score": 77
-  },
-  {
-   "id": "hukd-5016507",
-   "source": "hukd",
-   "title": "\"Discover\" films (incl Godzilla Minus: Zero) now free for Picturehouse Cinema Members",
-   "subtitle": "Picturehouse Cinemas",
-   "category": "cinema",
-   "kind": "free",
-   "badges": [
-    "164°",
-    "FREE"
-   ],
-   "merchant": "Picturehouse Cinemas",
-   "url": "https://www.hotukdeals.com/deals/discover-films-incl-godzilla-minus-zero-now-free-for-picturehouse-cinema-members-5016507",
-   "image": "https://images.hotukdeals.com/threads/raw/281Oe/5016507_1/re/768x768/qt/60/5016507_1.jpg",
-   "price": null,
-   "priceText": "FREE",
-   "discount": null,
-   "code": "",
-   "heat": 163.8,
-   "rating": null,
-   "published": "2026-10-28T21:24:56Z",
-   "expires": null,
-   "venue": "",
-   "score": 76
   },
   {
    "id": "todaytix-47801",
@@ -2477,6 +2527,30 @@
    "score": 71
   },
   {
+   "id": "hukd-5075493",
+   "source": "hukd",
+   "title": "National Theatre Friday Rush £10 tickets (no booking fee) – next release Fri 8 Jan at 1pm",
+   "subtitle": "National Theatre",
+   "category": "theatre",
+   "kind": "deal",
+   "badges": [
+    "51°"
+   ],
+   "merchant": "National Theatre",
+   "url": "https://www.hotukdeals.com/deals/national-theatre-friday-rush-ps10-tickets-no-booking-fee-next-release-fri-8-jan-at-1pm-5075493",
+   "image": "https://images.hotukdeals.com/threads/raw/DcVQ0/5075493_1/re/768x768/qt/60/5075493_1.jpg",
+   "price": 10,
+   "priceText": "£10",
+   "discount": null,
+   "code": "",
+   "heat": 50.7,
+   "rating": null,
+   "published": "2026-12-27T16:06:26Z",
+   "expires": "2027-01-08T23:59:00Z",
+   "venue": "",
+   "score": 71
+  },
+  {
    "id": "hukd-5063777",
    "source": "hukd",
    "title": "Odeon Classic movies Start £3, most £5. Various days/times eg Die Hard, It's a Wonderful Life, Home Alone, Elf - Lee Valley (+ national)",
@@ -2618,30 +2692,6 @@
    "published": null,
    "expires": "2027-07-11T23:59:00Z",
    "venue": "Adelphi Theatre, London",
-   "score": 70
-  },
-  {
-   "id": "hukd-5075493",
-   "source": "hukd",
-   "title": "National Theatre Friday Rush £10 tickets (no booking fee) – next release Fri 8 Jan at 1pm",
-   "subtitle": "National Theatre",
-   "category": "theatre",
-   "kind": "deal",
-   "badges": [
-    "38°"
-   ],
-   "merchant": "National Theatre",
-   "url": "https://www.hotukdeals.com/deals/national-theatre-friday-rush-ps10-tickets-no-booking-fee-next-release-fri-8-jan-at-1pm-5075493",
-   "image": "https://images.hotukdeals.com/threads/raw/DcVQ0/5075493_1/re/768x768/qt/60/5075493_1.jpg",
-   "price": 10,
-   "priceText": "£10",
-   "discount": null,
-   "code": "",
-   "heat": 37.8,
-   "rating": null,
-   "published": "2026-12-27T16:06:26Z",
-   "expires": "2027-01-08T23:59:00Z",
-   "venue": "",
    "score": 70
   },
   {
@@ -2963,30 +3013,6 @@
    "score": 66
   },
   {
-   "id": "hukd-5016365",
-   "source": "hukd",
-   "title": "Cineworld Adult Ticket Via Three Rewards location dependant",
-   "subtitle": "Three",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "169°"
-   ],
-   "merchant": "Three",
-   "url": "https://www.hotukdeals.com/deals/cineworld-ps5-ticket-via-three-rewards-5016365",
-   "image": "https://images.hotukdeals.com/threads/raw/cen8L/5016365_1/re/768x768/qt/60/5016365_1.jpg",
-   "price": 5,
-   "priceText": "£5",
-   "discount": null,
-   "code": "",
-   "heat": 168.8,
-   "rating": null,
-   "published": "2026-10-28T17:17:03Z",
-   "expires": null,
-   "venue": "",
-   "score": 65
-  },
-  {
    "id": "hukd-5062207",
    "source": "hukd",
    "title": "London Theatre Tickets Under £20 in December 2026",
@@ -3107,30 +3133,6 @@
    "score": 65
   },
   {
-   "id": "hukd-5019107",
-   "source": "hukd",
-   "title": "Cinema tickets at Showcase Cinema de Lux Paisley or Coatbridge",
-   "subtitle": "itison",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "82°"
-   ],
-   "merchant": "itison",
-   "url": "https://www.hotukdeals.com/deals/showcase-paisley-or-coatbridge-cinema-tickets-ps5-5019107",
-   "image": "https://images.hotukdeals.com/threads/raw/yv9fi/5019107_1/re/768x768/qt/60/5019107_1.jpg",
-   "price": 5.49,
-   "priceText": "£5.49",
-   "discount": null,
-   "code": "",
-   "heat": 82.0,
-   "rating": null,
-   "published": "2026-10-31T20:35:38Z",
-   "expires": "2026-12-31T23:59:00Z",
-   "venue": "",
-   "score": 64
-  },
-  {
    "id": "todaytix-48572",
    "source": "todaytix",
    "title": "Before the Coffee Gets Cold",
@@ -3176,6 +3178,30 @@
    "published": null,
    "expires": "2027-06-05T23:59:00Z",
    "venue": "Lyric Hammersmith, London",
+   "score": 63
+  },
+  {
+   "id": "hukd-5019107",
+   "source": "hukd",
+   "title": "Cinema tickets at Showcase Cinema de Lux Paisley or Coatbridge",
+   "subtitle": "itison",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "82°"
+   ],
+   "merchant": "itison",
+   "url": "https://www.hotukdeals.com/deals/showcase-paisley-or-coatbridge-cinema-tickets-ps5-5019107",
+   "image": "https://images.hotukdeals.com/threads/raw/yv9fi/5019107_1/re/768x768/qt/60/5019107_1.jpg",
+   "price": 5.49,
+   "priceText": "£5.49",
+   "discount": null,
+   "code": "",
+   "heat": 82.0,
+   "rating": null,
+   "published": "2026-10-31T20:35:38Z",
+   "expires": "2026-12-31T23:59:00Z",
+   "venue": "",
    "score": 63
   },
   {
@@ -3349,31 +3375,6 @@
    "score": 63
   },
   {
-   "id": "hukd-5074974",
-   "source": "hukd",
-   "title": "1 Adult or Child Ticket - Winter Funland NEC Birmingham: All Rides, Circus & Motorbike Show, 1–3 Jan - With Code",
-   "subtitle": "Groupon",
-   "category": "comedy",
-   "kind": "voucher",
-   "badges": [
-    "22°",
-    "Code FAMFUN"
-   ],
-   "merchant": "Groupon",
-   "url": "https://www.hotukdeals.com/deals/winter-funland-nec-birmingham-all-rides-circus-motorbike-show-1-3-jan-31-off-5074974",
-   "image": "https://images.hotukdeals.com/threads/raw/Tizmo/5074974_1/re/768x768/qt/60/5074974_1.jpg",
-   "price": 22.9,
-   "priceText": "£22.90",
-   "discount": null,
-   "code": "FAMFUN",
-   "heat": 21.9,
-   "rating": null,
-   "published": "2026-12-26T20:28:55Z",
-   "expires": null,
-   "venue": "",
-   "score": 62
-  },
-  {
    "id": "hukd-4982531",
    "source": "hukd",
    "title": "College and university students tickets (Limited number - first come, first served basis)",
@@ -3469,6 +3470,31 @@
    "expires": null,
    "venue": "",
    "score": 62
+  },
+  {
+   "id": "hukd-5074974",
+   "source": "hukd",
+   "title": "1 Adult or Child Ticket - Winter Funland NEC Birmingham: All Rides, Circus & Motorbike Show, 1–3 Jan - With Code",
+   "subtitle": "Groupon",
+   "category": "comedy",
+   "kind": "voucher",
+   "badges": [
+    "22°",
+    "Code FAMFUN"
+   ],
+   "merchant": "Groupon",
+   "url": "https://www.hotukdeals.com/deals/winter-funland-nec-birmingham-all-rides-circus-motorbike-show-1-3-jan-31-off-5074974",
+   "image": "https://images.hotukdeals.com/threads/raw/Tizmo/5074974_1/re/768x768/qt/60/5074974_1.jpg",
+   "price": 22.9,
+   "priceText": "£22.90",
+   "discount": null,
+   "code": "FAMFUN",
+   "heat": 21.9,
+   "rating": null,
+   "published": "2026-12-26T20:28:55Z",
+   "expires": null,
+   "venue": "",
+   "score": 61
   },
   {
    "id": "hukd-5068611",
@@ -3614,30 +3640,6 @@
    "expires": null,
    "venue": "",
    "score": 54
-  },
-  {
-   "id": "news-national-theatre-deals",
-   "source": "news",
-   "title": "National Theatre deals",
-   "subtitle": "Money Saving Expert",
-   "category": "cinema",
-   "kind": "news",
-   "badges": [
-    "Money Saving Expert"
-   ],
-   "merchant": "Money Saving Expert",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44YmtOZHRXaF8yWWRJLUkzbGdEWTcyTjRoT3dJVjAxZTZfdVJwS3g4aG1vTXRTeGFHLXdUX0dUbWtXek8zS1otczdjdGFKSGJ5UTN6c2d3bzcyZUVhcjNCV2xRYzJ5d0NO?oc=5",
-   "image": "",
-   "price": null,
-   "priceText": "",
-   "discount": null,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": "2026-12-22T08:00:00Z",
-   "expires": null,
-   "venue": "",
-   "score": 48
   },
   {
    "id": "news-royal-variety-performance-sees-thousands-rush-to-buy-show-tickets",
