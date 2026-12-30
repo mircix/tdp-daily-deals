@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T17:08:29Z",
+ "generatedAt": "2026-12-30T23:46:13Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 22,
+   "count": 20,
    "errors": []
   },
   {
@@ -34,9 +34,11 @@
    "name": "News",
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "errors": []
+   "errors": [
+    "headlines: HTTP Error 429: Too Many Requests"
+   ]
   }
  ],
  "categories": [
@@ -145,7 +147,7 @@
    "category": "comedy",
    "kind": "free",
    "badges": [
-    "457°",
+    "461°",
     "FREE"
    ],
    "merchant": "O2 Priority",
@@ -155,7 +157,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 456.6,
+   "heat": 460.7,
    "rating": null,
    "published": "2026-12-18T20:14:47Z",
    "expires": "2026-12-31T23:59:00Z",
@@ -249,8 +251,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/44741-pinocchio-globe",
    "image": "https://images.ctfassets.net/6pezt69ih962/2P3QLjYGrP4QMBJNw6oEu6/46c800905c176134fcc6ef0767c21aad/TodayTix_1080x1080_Globe_Pinocchio_26.jpg?w=400&h=400&fit=fill",
-   "price": 8.0,
-   "priceText": "from £8",
+   "price": 13.0,
+   "priceText": "from £13",
    "discount": 65,
    "code": "",
    "heat": null,
@@ -366,7 +368,7 @@
    "category": "cinema",
    "kind": "free",
    "badges": [
-    "239°",
+    "243°",
     "FREE"
    ],
    "merchant": "Cinematik",
@@ -376,7 +378,7 @@
    "priceText": "FREE",
    "discount": null,
    "code": "",
-   "heat": 239.3,
+   "heat": 243.4,
    "rating": null,
    "published": "2026-12-17T16:12:32Z",
    "expires": "2027-01-19T23:59:00Z",
@@ -453,31 +455,6 @@
    "published": null,
    "expires": "2027-01-24T23:59:00Z",
    "venue": "London Coliseum, London",
-   "score": 84
-  },
-  {
-   "id": "olt-the-mousetrap-92715",
-   "source": "olt",
-   "title": "The Mousetrap",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 49%",
-    "From £18"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-mousetrap-92715/",
-   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MT-SEPT26-SOLT-1200x600px-copy-768x384.jpg",
-   "price": 18.0,
-   "priceText": "from £18",
-   "discount": 49,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-02T23:59:00Z",
-   "venue": "London",
    "score": 84
   },
   {
@@ -635,7 +612,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "1301°"
+    "1303°"
    ],
    "merchant": "Three",
    "url": "https://www.hotukdeals.com/deals/1-x-cineworld-4dx-ticket-via-three-rewards-for-ps1-5075736",
@@ -644,7 +621,7 @@
    "priceText": "£1",
    "discount": null,
    "code": "",
-   "heat": 1300.6,
+   "heat": 1303.4,
    "rating": null,
    "published": "2026-12-28T01:36:25Z",
    "expires": null,
@@ -733,13 +710,13 @@
    "kind": "offer",
    "badges": [
     "Save up to 42%",
-    "From £35"
+    "From £45"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/avenue-q-111466206/",
    "image": "https://officiallondontheatre.com/app/uploads/2025/11/8782_02_AveQ_SOLT_1200x600px_OPT3-768x384.jpg",
-   "price": 35.0,
-   "priceText": "from £35",
+   "price": 45.0,
+   "priceText": "from £45",
    "discount": 42,
    "code": "",
    "heat": null,
@@ -910,8 +887,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/45732-avenue-q",
    "image": "https://images.ctfassets.net/6pezt69ih962/Q1Xe467rLlJDwtEDLy7PJ/feb656bb19afe241ebcdfa9fb990d3fd/Ave_Q_8523_136_AveQ_LTW_1080x1080_v1.jpg?w=400&h=400&fit=fill",
-   "price": 48.0,
-   "priceText": "from £48",
+   "price": 55.0,
+   "priceText": "from £55",
    "discount": 47,
    "code": "",
    "heat": null,
@@ -1113,31 +1090,6 @@
    "published": null,
    "expires": null,
    "venue": "Trafalgar Theatre, London",
-   "score": 78
-  },
-  {
-   "id": "olt-speculations-111477147",
-   "source": "olt",
-   "title": "Speculations",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 39%",
-    "From £13.65"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/speculations-111477147/",
-   "image": "https://officiallondontheatre.com/app/uploads/2026/09/SPECULATIONS-new-artwork_1200-x-600-768x384.jpg",
-   "price": 13.65,
-   "priceText": "from £13.65",
-   "discount": 39,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-17T23:59:00Z",
-   "venue": "London",
    "score": 78
   },
   {
@@ -1986,6 +1938,30 @@
    "score": 75
   },
   {
+   "id": "todaytix-40903",
+   "source": "todaytix",
+   "title": "Titanique",
+   "subtitle": "Criterion Theatre",
+   "category": "theatre",
+   "kind": "rush",
+   "badges": [
+    "£30 Rush tickets"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/40903-titanique",
+   "image": "https://images.ctfassets.net/6pezt69ih962/4KqiYiRPKqrxr0vJQTPUCT/922a7e8a47d82a401b3a031e321fd690/TQE506-FullCast-TTGAsset-Sept26-1080x1080__1_.jpg?w=400&h=400&fit=fill",
+   "price": 30.0,
+   "priceText": "from £30",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-03T23:59:00Z",
+   "venue": "Criterion Theatre, London",
+   "score": 75
+  },
+  {
    "id": "todaytix-47269",
    "source": "todaytix",
    "title": "Wild About You",
@@ -2817,55 +2793,6 @@
    "score": 68
   },
   {
-   "id": "hukd-5068758",
-   "source": "hukd",
-   "title": "2 Vue Cinema Tickets for £9 or 4 for £18 + 20% Off Food & Non-Alcoholic Drinks - Via O2 Priority",
-   "subtitle": "Vue",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "1035°",
-    "20% off"
-   ],
-   "merchant": "Vue",
-   "url": "https://www.hotukdeals.com/deals/2-vue-cinema-tickets-for-ps9-or-4-for-ps18-20-off-food-non-alcoholic-drinks-via-o2-priority-5068758",
-   "image": "https://images.hotukdeals.com/threads/raw/kpyeV/5068758_1/re/768x768/qt/60/5068758_1.jpg",
-   "price": 9,
-   "priceText": "£9",
-   "discount": 20,
-   "code": "",
-   "heat": 1034.7,
-   "rating": null,
-   "published": "2026-12-18T17:43:48Z",
-   "expires": "2026-12-31T23:59:00Z",
-   "venue": "",
-   "score": 67
-  },
-  {
-   "id": "todaytix-44291",
-   "source": "todaytix",
-   "title": "Cloud 9",
-   "subtitle": "Lyttelton Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 26%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/44291-cloud-9",
-   "image": "https://images.ctfassets.net/6pezt69ih962/7LJ9wt3afW0XcBMTuetPHS/b3b26b55d26fbf020015f1826757d500/NTCS_NC_Cloud_9_TodayTix_OnSale_Rollout_1080_x_1080.jpg?w=400&h=400&fit=fill",
-   "price": 35.0,
-   "priceText": "from £35",
-   "discount": 26,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-13T23:59:00Z",
-   "venue": "Lyttelton Theatre, London",
-   "score": 67
-  },
-  {
    "id": "todaytix-40713",
    "source": "todaytix",
    "title": "Oliver!",
@@ -2938,6 +2865,31 @@
    "score": 67
   },
   {
+   "id": "hukd-5068758",
+   "source": "hukd",
+   "title": "2 Vue Cinema Tickets for £9 or 4 for £18 + 20% Off Food & Non-Alcoholic Drinks - Via O2 Priority",
+   "subtitle": "Vue",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "1035°",
+    "20% off"
+   ],
+   "merchant": "Vue",
+   "url": "https://www.hotukdeals.com/deals/2-vue-cinema-tickets-for-ps9-or-4-for-ps18-20-off-food-non-alcoholic-drinks-via-o2-priority-5068758",
+   "image": "https://images.hotukdeals.com/threads/raw/kpyeV/5068758_1/re/768x768/qt/60/5068758_1.jpg",
+   "price": 9,
+   "priceText": "£9",
+   "discount": 20,
+   "code": "",
+   "heat": 1034.7,
+   "rating": null,
+   "published": "2026-12-18T17:43:48Z",
+   "expires": "2026-12-31T23:59:00Z",
+   "venue": "",
+   "score": 66
+  },
+  {
    "id": "hukd-5059439",
    "source": "hukd",
    "title": "2-for-1 Cinderella Tickets (Select Performances) W/Code",
@@ -2960,6 +2912,30 @@
    "published": "2026-12-08T17:19:34Z",
    "expires": null,
    "venue": "",
+   "score": 66
+  },
+  {
+   "id": "todaytix-44291",
+   "source": "todaytix",
+   "title": "Cloud 9",
+   "subtitle": "Lyttelton Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 24%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/44291-cloud-9",
+   "image": "https://images.ctfassets.net/6pezt69ih962/7LJ9wt3afW0XcBMTuetPHS/b3b26b55d26fbf020015f1826757d500/NTCS_NC_Cloud_9_TodayTix_OnSale_Rollout_1080_x_1080.jpg?w=400&h=400&fit=fill",
+   "price": 35.0,
+   "priceText": "from £35",
+   "discount": 24,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-13T23:59:00Z",
+   "venue": "Lyttelton Theatre, London",
    "score": 66
   },
   {
@@ -3129,31 +3105,6 @@
    "expires": "2027-03-29T23:59:00Z",
    "venue": "Royal Albert Hall, London",
    "score": 65
-  },
-  {
-   "id": "todaytix-40903",
-   "source": "todaytix",
-   "title": "Titanique",
-   "subtitle": "Criterion Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 21%",
-    "£30 Rush tickets"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/40903-titanique",
-   "image": "https://images.ctfassets.net/6pezt69ih962/4KqiYiRPKqrxr0vJQTPUCT/922a7e8a47d82a401b3a031e321fd690/TQE506-FullCast-TTGAsset-Sept26-1080x1080__1_.jpg?w=400&h=400&fit=fill",
-   "price": 38.0,
-   "priceText": "from £38",
-   "discount": 21,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-03T23:59:00Z",
-   "venue": "Criterion Theatre, London",
-   "score": 64
   },
   {
    "id": "todaytix-48572",
