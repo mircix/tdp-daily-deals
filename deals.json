@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T23:46:13Z",
+ "generatedAt": "2026-12-31T06:49:56Z",
  "sources": [
   {
    "id": "olt",
@@ -8,7 +8,7 @@
    "url": "https://officiallondontheatre.com/offers/",
    "about": "The official site of the Society of London Theatre — West End discounts published by the theatres themselves.",
    "ok": true,
-   "count": 20,
+   "count": 21,
    "errors": []
   },
   {
@@ -34,11 +34,9 @@
    "name": "News",
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "errors": [
-    "headlines: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   }
  ],
  "categories": [
@@ -64,6 +62,31 @@
   }
  ],
  "deals": [
+  {
+   "id": "olt-witness-for-the-prosecution-397188",
+   "source": "olt",
+   "title": "Witness For The Prosecution",
+   "subtitle": "Drama, Plays",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 65%",
+    "From £20"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/witness-for-the-prosecution-397188/",
+   "image": "https://officiallondontheatre.com/app/uploads/2017/06/8320_116_WFTP_OLT_1200x600px-768x384.jpg",
+   "price": 20.0,
+   "priceText": "from £20",
+   "discount": 65,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-09-19T23:59:00Z",
+   "venue": "London",
+   "score": 90
+  },
   {
    "id": "hukd-5045700",
    "source": "hukd",
@@ -344,13 +367,13 @@
    "kind": "offer",
    "badges": [
     "Save up to 53%",
-    "From £18"
+    "From £25"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/matthew-bournes-cinderella-111476743/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/09/8429_120_CIND_NA_SOLT_1200x600px-768x384.jpg",
-   "price": 18.0,
-   "priceText": "from £18",
+   "price": 25.0,
+   "priceText": "from £25",
    "discount": 53,
    "code": "",
    "heat": null,
