@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T17:20:46Z",
+ "generatedAt": "2026-12-31T23:43:20Z",
  "sources": [
   {
    "id": "olt",
@@ -635,7 +635,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "1303°"
+    "1294°"
    ],
    "merchant": "Three",
    "url": "https://www.hotukdeals.com/deals/1-x-cineworld-4dx-ticket-via-three-rewards-for-ps1-5075736",
@@ -644,7 +644,7 @@
    "priceText": "£1",
    "discount": null,
    "code": "",
-   "heat": 1303.4,
+   "heat": 1293.9,
    "rating": null,
    "published": "2026-12-28T01:36:25Z",
    "expires": null,
@@ -846,30 +846,6 @@
    "score": 80
   },
   {
-   "id": "hukd-5053888",
-   "source": "hukd",
-   "title": "Octopus energy rewards (Smart customers) - 2 for £8 movie tickets - Vue, Picture House or Cineworld",
-   "subtitle": "Octopus Energy",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "2570°"
-   ],
-   "merchant": "Octopus Energy",
-   "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
-   "image": "https://images.hotukdeals.com/threads/raw/8y66p/5053888_1/re/768x768/qt/60/5053888_1.jpg",
-   "price": 8,
-   "priceText": "£8",
-   "discount": null,
-   "code": "",
-   "heat": 2569.7,
-   "rating": null,
-   "published": "2026-12-01T17:53:02Z",
-   "expires": null,
-   "venue": "",
-   "score": 79
-  },
-  {
    "id": "olt-oliver-111446304",
    "source": "olt",
    "title": "Oliver!",
@@ -892,6 +868,30 @@
    "published": null,
    "expires": "2027-01-02T23:59:00Z",
    "venue": "London",
+   "score": 79
+  },
+  {
+   "id": "todaytix-36456",
+   "source": "todaytix",
+   "title": "The Hunger Games: On Stage",
+   "subtitle": "Troubadour Canary Wharf Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 47%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/36456-the-hunger-games",
+   "image": "https://images.ctfassets.net/6pezt69ih962/5AsPwIDheKTDPr9x3y0Yt0/9a7a947fde78926696ecaaa6cbb429ee/THG_TTG_KATNISS_ASSETS_1080x1080_Social.jpg?w=400&h=400&fit=fill",
+   "price": 29.0,
+   "priceText": "from £29",
+   "discount": 47,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "Troubadour Canary Wharf Theatre, London",
    "score": 79
   },
   {
@@ -1012,6 +1012,30 @@
    "published": null,
    "expires": "2027-04-17T23:59:00Z",
    "venue": "Sadler's Wells, London",
+   "score": 78
+  },
+  {
+   "id": "hukd-5053888",
+   "source": "hukd",
+   "title": "Octopus energy rewards (Smart customers) - 2 for £8 movie tickets - Vue, Picture House or Cineworld",
+   "subtitle": "Octopus Energy",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "2570°"
+   ],
+   "merchant": "Octopus Energy",
+   "url": "https://www.hotukdeals.com/deals/octopus-energy-rewards-2-for-8ps-movie-tickets-vue-picture-house-or-cineworld-5053888",
+   "image": "https://images.hotukdeals.com/threads/raw/8y66p/5053888_1/re/768x768/qt/60/5053888_1.jpg",
+   "price": 8,
+   "priceText": "£8",
+   "discount": null,
+   "code": "",
+   "heat": 2569.7,
+   "rating": null,
+   "published": "2026-12-01T17:53:02Z",
+   "expires": null,
+   "venue": "",
    "score": 78
   },
   {
@@ -1337,7 +1361,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "643°",
+    "646°",
     "50% off"
    ],
    "merchant": "Compare The Market",
@@ -1347,7 +1371,7 @@
    "priceText": "",
    "discount": 50,
    "code": "",
-   "heat": 642.8,
+   "heat": 646.0,
    "rating": null,
    "published": "2026-11-10T15:59:41Z",
    "expires": "2027-07-19T22:59:00Z",
@@ -1834,30 +1858,6 @@
    "published": null,
    "expires": "2027-01-07T23:59:00Z",
    "venue": "London",
-   "score": 75
-  },
-  {
-   "id": "todaytix-36456",
-   "source": "todaytix",
-   "title": "The Hunger Games: On Stage",
-   "subtitle": "Troubadour Canary Wharf Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 40%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/36456-the-hunger-games",
-   "image": "https://images.ctfassets.net/6pezt69ih962/5AsPwIDheKTDPr9x3y0Yt0/9a7a947fde78926696ecaaa6cbb429ee/THG_TTG_KATNISS_ASSETS_1080x1080_Social.jpg?w=400&h=400&fit=fill",
-   "price": 29.0,
-   "priceText": "from £29",
-   "discount": 40,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": null,
-   "venue": "Troubadour Canary Wharf Theatre, London",
    "score": 75
   },
   {
@@ -2554,7 +2554,7 @@
    "category": "theatre",
    "kind": "deal",
    "badges": [
-    "58°"
+    "63°"
    ],
    "merchant": "National Theatre",
    "url": "https://www.hotukdeals.com/deals/national-theatre-friday-rush-ps10-tickets-no-booking-fee-next-release-fri-8-jan-at-1pm-5075493",
@@ -2563,7 +2563,7 @@
    "priceText": "£10",
    "discount": null,
    "code": "",
-   "heat": 58.2,
+   "heat": 62.8,
    "rating": null,
    "published": "2026-12-27T16:06:26Z",
    "expires": "2027-01-08T23:59:00Z",
@@ -2814,31 +2814,6 @@
    "score": 68
   },
   {
-   "id": "hukd-5068758",
-   "source": "hukd",
-   "title": "2 Vue Cinema Tickets for £9 or 4 for £18 + 20% Off Food & Non-Alcoholic Drinks - Via O2 Priority",
-   "subtitle": "Vue",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "1043°",
-    "20% off"
-   ],
-   "merchant": "Vue",
-   "url": "https://www.hotukdeals.com/deals/2-vue-cinema-tickets-for-ps9-or-4-for-ps18-20-off-food-non-alcoholic-drinks-via-o2-priority-5068758",
-   "image": "https://images.hotukdeals.com/threads/raw/kpyeV/5068758_1/re/768x768/qt/60/5068758_1.jpg",
-   "price": 9,
-   "priceText": "£9",
-   "discount": 20,
-   "code": "",
-   "heat": 1043.2,
-   "rating": null,
-   "published": "2026-12-18T17:43:48Z",
-   "expires": "2026-12-31T23:59:00Z",
-   "venue": "",
-   "score": 67
-  },
-  {
    "id": "todaytix-40713",
    "source": "todaytix",
    "title": "Oliver!",
@@ -2911,6 +2886,31 @@
    "score": 67
   },
   {
+   "id": "hukd-5068758",
+   "source": "hukd",
+   "title": "2 Vue Cinema Tickets for £9 or 4 for £18 + 20% Off Food & Non-Alcoholic Drinks - Via O2 Priority",
+   "subtitle": "Vue",
+   "category": "cinema",
+   "kind": "deal",
+   "badges": [
+    "1045°",
+    "20% off"
+   ],
+   "merchant": "Vue",
+   "url": "https://www.hotukdeals.com/deals/2-vue-cinema-tickets-for-ps9-or-4-for-ps18-20-off-food-non-alcoholic-drinks-via-o2-priority-5068758",
+   "image": "https://images.hotukdeals.com/threads/raw/kpyeV/5068758_1/re/768x768/qt/60/5068758_1.jpg",
+   "price": 9,
+   "priceText": "£9",
+   "discount": 20,
+   "code": "",
+   "heat": 1045.0,
+   "rating": null,
+   "published": "2026-12-18T17:43:48Z",
+   "expires": "2026-12-31T23:59:00Z",
+   "venue": "",
+   "score": 66
+  },
+  {
    "id": "hukd-5059439",
    "source": "hukd",
    "title": "2-for-1 Cinderella Tickets (Select Performances) W/Code",
@@ -2948,8 +2948,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/44291-cloud-9",
    "image": "https://images.ctfassets.net/6pezt69ih962/7LJ9wt3afW0XcBMTuetPHS/b3b26b55d26fbf020015f1826757d500/NTCS_NC_Cloud_9_TodayTix_OnSale_Rollout_1080_x_1080.jpg?w=400&h=400&fit=fill",
-   "price": 35.0,
-   "priceText": "from £35",
+   "price": 45.0,
+   "priceText": "from £45",
    "discount": 24,
    "code": "",
    "heat": null,
@@ -3237,8 +3237,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/45247-jajas-african-hair-braiding",
    "image": "https://images.ctfassets.net/6pezt69ih962/60JI867iuowpUenH5CIOo5/fedcc246de2c259d99b61008c31c259e/1080_x_1080_2.jpg?w=400&h=400&fit=fill",
-   "price": 13.0,
-   "priceText": "from £13",
+   "price": 15.0,
+   "priceText": "from £15",
    "discount": 19,
    "code": "",
    "heat": null,
