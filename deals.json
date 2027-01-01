@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T07:14:38Z",
+ "generatedAt": "2027-01-01T17:35:28Z",
  "sources": [
   {
    "id": "olt",
@@ -34,9 +34,11 @@
    "name": "News",
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "errors": []
+   "errors": [
+    "headlines: HTTP Error 503: Service Unavailable"
+   ]
   }
  ],
  "categories": [
@@ -159,6 +161,31 @@
    "published": null,
    "expires": "2027-02-25T23:59:00Z",
    "venue": "London Coliseum, London",
+   "score": 87
+  },
+  {
+   "id": "hukd-5078975",
+   "source": "hukd",
+   "title": "Great British Rail Sale - 4 million 50% off selected Advance and Off-Peak tickets for travel between 12 January and 24 March 2027",
+   "subtitle": "GOV.UK",
+   "category": "music",
+   "kind": "deal",
+   "badges": [
+    "1296°",
+    "50% off"
+   ],
+   "merchant": "GOV.UK",
+   "url": "https://www.hotukdeals.com/deals/great-british-rail-sale-4-million-50-off-selected-advance-and-off-peak-tickets-for-travel-between-12-january-and-24-march-2027-5078975",
+   "image": "https://images.hotukdeals.com/threads/raw/yLyoA/5078975_1/re/768x768/qt/60/5078975_1.jpg",
+   "price": null,
+   "priceText": "",
+   "discount": 50,
+   "code": "",
+   "heat": 1295.8,
+   "rating": null,
+   "published": "2027-01-01T00:13:08Z",
+   "expires": "2027-01-11T23:59:00Z",
+   "venue": "",
    "score": 87
   },
   {
@@ -431,31 +458,6 @@
    "score": 84
   },
   {
-   "id": "olt-the-mousetrap-92715",
-   "source": "olt",
-   "title": "The Mousetrap",
-   "subtitle": "Drama, Plays",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 49%",
-    "From £18"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/the-mousetrap-92715/",
-   "image": "https://officiallondontheatre.com/app/uploads/2008/04/MT-SEPT26-SOLT-1200x600px-copy-768x384.jpg",
-   "price": 18.0,
-   "priceText": "from £18",
-   "discount": 49,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-02T23:59:00Z",
-   "venue": "London",
-   "score": 84
-  },
-  {
    "id": "todaytix-25118",
    "source": "todaytix",
    "title": "ABBA Voyage",
@@ -501,31 +503,6 @@
    "published": null,
    "expires": null,
    "venue": "Kit Kat Club at the Playhouse Theatre, London",
-   "score": 83
-  },
-  {
-   "id": "hukd-5045684",
-   "source": "hukd",
-   "title": "Free Cinema screening for Dune part 3 at Cineworld via Tesco email invite selected accounts",
-   "subtitle": "Tesco",
-   "category": "cinema",
-   "kind": "free",
-   "badges": [
-    "414°",
-    "FREE"
-   ],
-   "merchant": "Tesco",
-   "url": "https://www.hotukdeals.com/deals/free-cinema-screening-for-dune-part-3-at-cineworld-via-tesco-email-invite-5045684",
-   "image": "https://images.hotukdeals.com/threads/raw/vtKYN/5045684_1/re/768x768/qt/60/5045684_1.jpg",
-   "price": null,
-   "priceText": "FREE",
-   "discount": null,
-   "code": "",
-   "heat": 413.8,
-   "rating": null,
-   "published": "2026-11-24T17:18:30Z",
-   "expires": null,
-   "venue": "",
    "score": 83
   },
   {
@@ -628,6 +605,31 @@
    "score": 83
   },
   {
+   "id": "hukd-5045684",
+   "source": "hukd",
+   "title": "Free Cinema screening for Dune part 3 at Cineworld via Tesco email invite selected accounts",
+   "subtitle": "Tesco",
+   "category": "cinema",
+   "kind": "free",
+   "badges": [
+    "414°",
+    "FREE"
+   ],
+   "merchant": "Tesco",
+   "url": "https://www.hotukdeals.com/deals/free-cinema-screening-for-dune-part-3-at-cineworld-via-tesco-email-invite-5045684",
+   "image": "https://images.hotukdeals.com/threads/raw/vtKYN/5045684_1/re/768x768/qt/60/5045684_1.jpg",
+   "price": null,
+   "priceText": "FREE",
+   "discount": null,
+   "code": "",
+   "heat": 413.8,
+   "rating": null,
+   "published": "2026-11-24T17:18:30Z",
+   "expires": null,
+   "venue": "",
+   "score": 82
+  },
+  {
    "id": "hukd-5072265",
    "source": "hukd",
    "title": "£2 tickets for selected Christmas family films (adult must accompany a child)",
@@ -644,36 +646,12 @@
    "priceText": "£2",
    "discount": null,
    "code": "",
-   "heat": 2736.5,
+   "heat": 2736.4,
    "rating": null,
    "published": "2026-12-23T07:09:24Z",
    "expires": null,
    "venue": "",
    "score": 82
-  },
-  {
-   "id": "hukd-5075736",
-   "source": "hukd",
-   "title": "1 x Cineworld 4DX Ticket via Three+ Rewards (Selected Locations)",
-   "subtitle": "Three",
-   "category": "cinema",
-   "kind": "deal",
-   "badges": [
-    "1294°"
-   ],
-   "merchant": "Three",
-   "url": "https://www.hotukdeals.com/deals/1-x-cineworld-4dx-ticket-via-three-rewards-for-ps1-5075736",
-   "image": "https://images.hotukdeals.com/threads/raw/O4yxq/5075736_1/re/768x768/qt/60/5075736_1.jpg",
-   "price": 1,
-   "priceText": "£1",
-   "discount": null,
-   "code": "",
-   "heat": 1293.9,
-   "rating": null,
-   "published": "2026-12-28T01:36:25Z",
-   "expires": null,
-   "venue": "",
-   "score": 81
   },
   {
    "id": "olt-sinatra-the-musical-111469026",
@@ -1435,7 +1413,7 @@
    "category": "cinema",
    "kind": "deal",
    "badges": [
-    "205°"
+    "210°"
    ],
    "merchant": "Amazon",
    "url": "https://www.hotukdeals.com/deals/2-x-standard-odeon-cinema-tickets-mon-to-thu-inc-online-booking-fee-prime-members-5073270",
@@ -1444,7 +1422,7 @@
    "priceText": "£10",
    "discount": null,
    "code": "",
-   "heat": 205.0,
+   "heat": 209.7,
    "rating": null,
    "published": "2026-12-24T11:11:55Z",
    "expires": null,
@@ -2019,8 +1997,8 @@
    "merchant": "TodayTix",
    "url": "https://www.todaytix.com/london/shows/46825-la-distance",
    "image": "https://images.ctfassets.net/6pezt69ih962/1gu95vBE8dxn25yEVFxC26/7b12c9eb0f0770ed3f5bb3ae3992b9e5/EC_YoungVic_LaDistance_Facebook_1080x1080px_WithTitle.jpg?w=400&h=400&fit=fill",
-   "price": 35.0,
-   "priceText": "from £35",
+   "price": 28.0,
+   "priceText": "from £28",
    "discount": 38,
    "code": "",
    "heat": null,
@@ -2202,6 +2180,31 @@
    "score": 73
   },
   {
+   "id": "olt-matilda-the-musical-116048",
+   "source": "olt",
+   "title": "Matilda The Musical",
+   "subtitle": "Musical, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Special offer",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/matilda-the-musical-116048/",
+   "image": "https://officiallondontheatre.com/app/uploads/2011/05/1200-x-600-1-768x384.png",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": null,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": null,
+   "venue": "London",
+   "score": 73
+  },
+  {
    "id": "olt-oh-mary-111465023",
    "source": "olt",
    "title": "Oh, Mary!",
@@ -2359,7 +2362,7 @@
    "category": "theatre",
    "kind": "deal",
    "badges": [
-    "31°",
+    "33°",
     "50% off"
    ],
    "merchant": "London Theatre Direct",
@@ -2369,7 +2372,7 @@
    "priceText": "£15",
    "discount": 50,
    "code": "",
-   "heat": 30.8,
+   "heat": 32.6,
    "rating": null,
    "published": "2026-12-24T07:57:15Z",
    "expires": null,
@@ -2886,31 +2889,6 @@
    "score": 67
   },
   {
-   "id": "hukd-5059439",
-   "source": "hukd",
-   "title": "2-for-1 Cinderella Tickets (Select Performances) W/Code",
-   "subtitle": "Octagon Theatre Bolton",
-   "category": "theatre",
-   "kind": "voucher",
-   "badges": [
-    "7°",
-    "50% off"
-   ],
-   "merchant": "Octagon Theatre Bolton",
-   "url": "https://www.hotukdeals.com/vouchers/2-for-1-cinderella-tickets-select-performances-5059439",
-   "image": "https://images.hotukdeals.com/threads/raw/sqNyF/5059439_1/re/768x768/qt/60/5059439_1.jpg",
-   "price": null,
-   "priceText": "",
-   "discount": 50,
-   "code": "",
-   "heat": 6.6,
-   "rating": null,
-   "published": "2026-12-08T17:19:34Z",
-   "expires": null,
-   "venue": "",
-   "score": 66
-  },
-  {
    "id": "todaytix-44291",
    "source": "todaytix",
    "title": "Cloud 9",
@@ -2957,6 +2935,31 @@
    "expires": "2027-03-27T23:59:00Z",
    "venue": "London Palladium, London",
    "score": 66
+  },
+  {
+   "id": "hukd-5059439",
+   "source": "hukd",
+   "title": "2-for-1 Cinderella Tickets (Select Performances) W/Code",
+   "subtitle": "Octagon Theatre Bolton",
+   "category": "theatre",
+   "kind": "voucher",
+   "badges": [
+    "7°",
+    "50% off"
+   ],
+   "merchant": "Octagon Theatre Bolton",
+   "url": "https://www.hotukdeals.com/vouchers/2-for-1-cinderella-tickets-select-performances-5059439",
+   "image": "https://images.hotukdeals.com/threads/raw/sqNyF/5059439_1/re/768x768/qt/60/5059439_1.jpg",
+   "price": null,
+   "priceText": "",
+   "discount": 50,
+   "code": "",
+   "heat": 6.6,
+   "rating": null,
+   "published": "2026-12-08T17:19:34Z",
+   "expires": null,
+   "venue": "",
+   "score": 65
   },
   {
    "id": "hukd-5016365",
@@ -3444,30 +3447,6 @@
    "score": 61
   },
   {
-   "id": "hukd-5068635",
-   "source": "hukd",
-   "title": "Wicked Theatre Tickets - Apollo Victoria Theatre, London (Monday-Friday Performances, from £25)",
-   "subtitle": "ATG Tickets",
-   "category": "theatre",
-   "kind": "deal",
-   "badges": [
-    "89°"
-   ],
-   "merchant": "ATG Tickets",
-   "url": "https://www.hotukdeals.com/deals/wicked-theatre-tickets-apollo-victoria-theatre-london-monday-friday-performances-5068635",
-   "image": "https://images.hotukdeals.com/threads/raw/qpEkU/5068635_1/re/768x768/qt/60/5068635_1.jpg",
-   "price": 25,
-   "priceText": "£25",
-   "discount": null,
-   "code": "",
-   "heat": 89.3,
-   "rating": null,
-   "published": "2026-12-18T15:13:09Z",
-   "expires": null,
-   "venue": "",
-   "score": 61
-  },
-  {
    "id": "hukd-5068611",
    "source": "hukd",
    "title": "Beetlejuice The Musical West End Tickets - Prince Edward Theatre",
@@ -3488,6 +3467,30 @@
    "rating": null,
    "published": "2026-12-18T14:39:45Z",
    "expires": "2027-01-02T23:59:00Z",
+   "venue": "",
+   "score": 60
+  },
+  {
+   "id": "hukd-5068635",
+   "source": "hukd",
+   "title": "Wicked Theatre Tickets - Apollo Victoria Theatre, London (Monday-Friday Performances, from £25)",
+   "subtitle": "ATG Tickets",
+   "category": "theatre",
+   "kind": "deal",
+   "badges": [
+    "89°"
+   ],
+   "merchant": "ATG Tickets",
+   "url": "https://www.hotukdeals.com/deals/wicked-theatre-tickets-apollo-victoria-theatre-london-monday-friday-performances-5068635",
+   "image": "https://images.hotukdeals.com/threads/raw/qpEkU/5068635_1/re/768x768/qt/60/5068635_1.jpg",
+   "price": 25,
+   "priceText": "£25",
+   "discount": null,
+   "code": "",
+   "heat": 89.3,
+   "rating": null,
+   "published": "2026-12-18T15:13:09Z",
+   "expires": null,
    "venue": "",
    "score": 60
   },
@@ -3537,7 +3540,7 @@
    "published": "2026-11-21T10:03:10Z",
    "expires": null,
    "venue": "",
-   "score": 54
+   "score": 53
   }
  ]
 }
