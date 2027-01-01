@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T17:35:28Z",
+ "generatedAt": "2027-01-01T23:51:05Z",
  "sources": [
   {
    "id": "olt",
@@ -34,11 +34,9 @@
    "name": "News",
    "url": "https://news.google.com/",
    "about": "Recent ticket-deal headlines from established UK publishers (BBC, Time Out, Evening Standard, MoneySavingExpert…).",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "errors": [
-    "headlines: HTTP Error 503: Service Unavailable"
-   ]
+   "errors": []
   }
  ],
  "categories": [
@@ -90,27 +88,27 @@
    "score": 88
   },
   {
-   "id": "hukd-5055749",
+   "id": "hukd-5078975",
    "source": "hukd",
-   "title": "Free tickets - Science Museum 20/01/27 —Celebrate 50 years of Star Wars with iconic Lates event to start - Full event 20th Jan to 31st Aug",
-   "subtitle": "Science Museum",
-   "category": "comedy",
-   "kind": "free",
+   "title": "Great British Rail Sale - 4 million 50% off selected Advance and Off-Peak tickets for travel between 12 January and 24 March 2027",
+   "subtitle": "GOV.UK",
+   "category": "music",
+   "kind": "deal",
    "badges": [
-    "1147°",
-    "FREE"
+    "1798°",
+    "50% off"
    ],
-   "merchant": "Science Museum",
-   "url": "https://www.hotukdeals.com/deals/science-museum-200127-free-ticket-all-star-wars-fans-join-to-celebrate-50-years-of-star-wars-with-an-iconic-lates-to-launch-season-5055749",
-   "image": "https://images.hotukdeals.com/threads/raw/AxAuw/5055749_1/re/768x768/qt/60/5055749_1.jpg",
+   "merchant": "GOV.UK",
+   "url": "https://www.hotukdeals.com/deals/great-british-rail-sale-4-million-50-off-selected-advance-and-off-peak-tickets-for-travel-between-12-january-and-24-march-2027-5078975",
+   "image": "https://images.hotukdeals.com/threads/raw/yLyoA/5078975_1/re/768x768/qt/60/5078975_1.jpg",
    "price": null,
-   "priceText": "FREE",
-   "discount": null,
+   "priceText": "",
+   "discount": 50,
    "code": "",
-   "heat": 1146.8,
+   "heat": 1797.6,
    "rating": null,
-   "published": "2026-12-03T19:49:56Z",
-   "expires": null,
+   "published": "2027-01-01T00:13:08Z",
+   "expires": "2027-01-11T23:59:00Z",
    "venue": "",
    "score": 88
   },
@@ -164,27 +162,27 @@
    "score": 87
   },
   {
-   "id": "hukd-5078975",
+   "id": "hukd-5055749",
    "source": "hukd",
-   "title": "Great British Rail Sale - 4 million 50% off selected Advance and Off-Peak tickets for travel between 12 January and 24 March 2027",
-   "subtitle": "GOV.UK",
-   "category": "music",
-   "kind": "deal",
+   "title": "Free tickets - Science Museum 20/01/27 —Celebrate 50 years of Star Wars with iconic Lates event to start - Full event 20th Jan to 31st Aug",
+   "subtitle": "Science Museum",
+   "category": "comedy",
+   "kind": "free",
    "badges": [
-    "1296°",
-    "50% off"
+    "1147°",
+    "FREE"
    ],
-   "merchant": "GOV.UK",
-   "url": "https://www.hotukdeals.com/deals/great-british-rail-sale-4-million-50-off-selected-advance-and-off-peak-tickets-for-travel-between-12-january-and-24-march-2027-5078975",
-   "image": "https://images.hotukdeals.com/threads/raw/yLyoA/5078975_1/re/768x768/qt/60/5078975_1.jpg",
+   "merchant": "Science Museum",
+   "url": "https://www.hotukdeals.com/deals/science-museum-200127-free-ticket-all-star-wars-fans-join-to-celebrate-50-years-of-star-wars-with-an-iconic-lates-to-launch-season-5055749",
+   "image": "https://images.hotukdeals.com/threads/raw/AxAuw/5055749_1/re/768x768/qt/60/5055749_1.jpg",
    "price": null,
-   "priceText": "",
-   "discount": 50,
+   "priceText": "FREE",
+   "discount": null,
    "code": "",
-   "heat": 1295.8,
+   "heat": 1146.8,
    "rating": null,
-   "published": "2027-01-01T00:13:08Z",
-   "expires": "2027-01-11T23:59:00Z",
+   "published": "2026-12-03T19:49:56Z",
+   "expires": null,
    "venue": "",
    "score": 87
   },
@@ -344,13 +342,13 @@
    "kind": "offer",
    "badges": [
     "Save up to 53%",
-    "From £18"
+    "From £25"
    ],
    "merchant": "Official London Theatre",
    "url": "https://officiallondontheatre.com/show/matthew-bournes-cinderella-111476743/",
    "image": "https://officiallondontheatre.com/app/uploads/2026/09/8429_120_CIND_NA_SOLT_1200x600px-768x384.jpg",
-   "price": 18.0,
-   "priceText": "from £18",
+   "price": 25.0,
+   "priceText": "from £25",
    "discount": 53,
    "code": "",
    "heat": null,
@@ -824,31 +822,6 @@
    "score": 80
   },
   {
-   "id": "olt-oliver-111446304",
-   "source": "olt",
-   "title": "Oliver!",
-   "subtitle": "Musical, Family",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save up to 40%",
-    "From £23"
-   ],
-   "merchant": "Official London Theatre",
-   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
-   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
-   "price": 23.0,
-   "priceText": "from £23",
-   "discount": 40,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-02T23:59:00Z",
-   "venue": "London",
-   "score": 79
-  },
-  {
    "id": "todaytix-36456",
    "source": "todaytix",
    "title": "The Hunger Games: On Stage",
@@ -1042,6 +1015,31 @@
    "score": 78
   },
   {
+   "id": "olt-oliver-111446304",
+   "source": "olt",
+   "title": "Oliver!",
+   "subtitle": "Musical, Family",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save up to 39%",
+    "From £23"
+   ],
+   "merchant": "Official London Theatre",
+   "url": "https://officiallondontheatre.com/show/oliver-111446304/",
+   "image": "https://officiallondontheatre.com/app/uploads/2024/09/Oliver-1200x600-1-768x384.jpg",
+   "price": 23.0,
+   "priceText": "from £23",
+   "discount": 39,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-02T23:59:00Z",
+   "venue": "London",
+   "score": 78
+  },
+  {
    "id": "olt-choir-of-man-tickets-111429032",
    "source": "olt",
    "title": "The Choir Of Man",
@@ -1136,30 +1134,6 @@
    "published": null,
    "expires": "2027-01-23T23:59:00Z",
    "venue": "Sadler's Wells East, London",
-   "score": 77
-  },
-  {
-   "id": "todaytix-48119",
-   "source": "todaytix",
-   "title": "Miss Bennet: Christmas at Pemberley",
-   "subtitle": "Park Theatre",
-   "category": "theatre",
-   "kind": "offer",
-   "badges": [
-    "Save 42%"
-   ],
-   "merchant": "TodayTix",
-   "url": "https://www.todaytix.com/london/shows/48119-miss-bennet-christmas-at-pemberley",
-   "image": "https://images.ctfassets.net/6pezt69ih962/10chv7La0RijpWXyA0zvq3/548c456ee093249e941c49d813b499d0/Miss_Bennet__1080x1080_.png?w=400&h=400&fit=fill",
-   "price": 21.0,
-   "priceText": "from £21",
-   "discount": 42,
-   "code": "",
-   "heat": null,
-   "rating": null,
-   "published": null,
-   "expires": "2027-01-10T23:59:00Z",
-   "venue": "Park Theatre, London",
    "score": 77
   },
   {
@@ -2202,6 +2176,30 @@
    "published": null,
    "expires": null,
    "venue": "London",
+   "score": 73
+  },
+  {
+   "id": "todaytix-48119",
+   "source": "todaytix",
+   "title": "Miss Bennet: Christmas at Pemberley",
+   "subtitle": "Park Theatre",
+   "category": "theatre",
+   "kind": "offer",
+   "badges": [
+    "Save 36%"
+   ],
+   "merchant": "TodayTix",
+   "url": "https://www.todaytix.com/london/shows/48119-miss-bennet-christmas-at-pemberley",
+   "image": "https://images.ctfassets.net/6pezt69ih962/10chv7La0RijpWXyA0zvq3/548c456ee093249e941c49d813b499d0/Miss_Bennet__1080x1080_.png?w=400&h=400&fit=fill",
+   "price": 21.0,
+   "priceText": "from £21",
+   "discount": 36,
+   "code": "",
+   "heat": null,
+   "rating": null,
+   "published": null,
+   "expires": "2027-01-10T23:59:00Z",
+   "venue": "Park Theatre, London",
    "score": 73
   },
   {
@@ -3372,31 +3370,6 @@
    "score": 62
   },
   {
-   "id": "hukd-5068858",
-   "source": "hukd",
-   "title": "£50 Cinema Gift Voucher - W/Code",
-   "subtitle": "BuyAGift",
-   "category": "cinema",
-   "kind": "voucher",
-   "badges": [
-    "41°",
-    "Code MERRY25"
-   ],
-   "merchant": "BuyAGift",
-   "url": "https://www.hotukdeals.com/deals/ps50-cinema-gift-voucher-ps3750-wcode-5068858",
-   "image": "https://images.hotukdeals.com/threads/raw/5AhqF/5068858_1/re/768x768/qt/60/5068858_1.jpg",
-   "price": 37.5,
-   "priceText": "£37.50",
-   "discount": null,
-   "code": "MERRY25",
-   "heat": 40.9,
-   "rating": null,
-   "published": "2026-12-18T19:26:51Z",
-   "expires": null,
-   "venue": "",
-   "score": 62
-  },
-  {
    "id": "hukd-5074974",
    "source": "hukd",
    "title": "1 Adult or Child Ticket - Winter Funland NEC Birmingham: All Rides, Circus & Motorbike Show, 1–3 Jan - With Code",
@@ -3443,6 +3416,31 @@
    "rating": null,
    "published": "2026-09-27T11:31:09Z",
    "expires": "2027-03-30T22:59:00Z",
+   "venue": "",
+   "score": 61
+  },
+  {
+   "id": "hukd-5068858",
+   "source": "hukd",
+   "title": "£50 Cinema Gift Voucher - W/Code",
+   "subtitle": "BuyAGift",
+   "category": "cinema",
+   "kind": "voucher",
+   "badges": [
+    "41°",
+    "Code MERRY25"
+   ],
+   "merchant": "BuyAGift",
+   "url": "https://www.hotukdeals.com/deals/ps50-cinema-gift-voucher-ps3750-wcode-5068858",
+   "image": "https://images.hotukdeals.com/threads/raw/5AhqF/5068858_1/re/768x768/qt/60/5068858_1.jpg",
+   "price": 37.5,
+   "priceText": "£37.50",
+   "discount": null,
+   "code": "MERRY25",
+   "heat": 40.9,
+   "rating": null,
+   "published": "2026-12-18T19:26:51Z",
+   "expires": null,
    "venue": "",
    "score": 61
   },
